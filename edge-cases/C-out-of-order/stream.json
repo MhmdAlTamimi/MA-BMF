@@ -1,0 +1,23 @@
+{
+ "description": "Documents arrive out of date order: the newer one is uploaded first. Question: does the older document, arriving second, end the newer fact or get stored as history? Invented timeline, styled on a Wikidata P169 (chief executive officer) statement list: Ben Hartley 2015-03-01 to 2020-06-01, Cara Lindqvist 2020-06-01 to now. Correct end state: Cara Lindqvist is current; Ben Hartley is history (2015-2020). Documents are fed in the order listed; 'published' is the document date given to the framework.",
+ "episodes": [
+  {
+   "id": "C1",
+   "published": "2020-06-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Cara Lindqvist",
+   "case": "first value (newer, arrives first)",
+   "true_at_publication": true,
+   "text": "Cara Lindqvist is the chief executive officer of Norvale Systems."
+  },
+  {
+   "id": "C2",
+   "published": "2015-03-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Ben Hartley",
+   "case": "earlier period, arrives late, older document date",
+   "true_at_publication": false,
+   "text": "Ben Hartley is the chief executive officer of Norvale Systems."
+  }
+ ]
+}

@@ -1,0 +1,9579 @@
+{
+"property": "P35",
+"label": "head of state",
+"query": "SELECT ?s ?v ?start ?startPrec ?end ?endPrec WHERE {\n  ?s wdt:P31 wd:Q6256 .\n  ?s p:P35 ?st . ?st ps:P35 ?v ; wikibase:rank ?rank .\n  FILTER(?rank != wikibase:DeprecatedRank)\n  ?st pqv:P580 ?sv . ?sv wikibase:timeValue ?start ; wikibase:timePrecision ?startPrec .\n  OPTIONAL { ?st pqv:P582 ?ev . ?ev wikibase:timeValue ?end ; wikibase:timePrecision ?endPrec . }\n}",
+"retrieved": "2026-12-14T03:30:16+00:00",
+"endpoint": "https://query.wikidata.org/sparql",
+"rows": [
+{
+"s": "Q244",
+"s_label": "Barbados",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1966-11-30T00:00:00Z",
+"start_prec": 11,
+"end": "2021-11-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q76127",
+"v_label": "Sukarno",
+"start": "1945-08-18T00:00:00Z",
+"start_prec": 11,
+"end": "1967-03-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q76156",
+"v_label": "B. J. Habibie",
+"start": "1998-05-21T00:00:00Z",
+"start_prec": 11,
+"end": "1999-10-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q76179",
+"v_label": "Megawati Soekarnoputri",
+"start": "2001-07-23T00:00:00Z",
+"start_prec": 11,
+"end": "2004-10-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q57405",
+"v_label": "Susilo Bambang Yudhoyono",
+"start": "2004-10-20T00:00:00Z",
+"start_prec": 11,
+"end": "2014-10-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q76167",
+"v_label": "Abdurrahman Wahid",
+"start": "1999-10-20T00:00:00Z",
+"start_prec": 11,
+"end": "2001-07-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q44819",
+"v_label": "Suharto",
+"start": "1967-03-12T00:00:00Z",
+"start_prec": 11,
+"end": "1998-05-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q3318231",
+"v_label": "Joko Widodo",
+"start": "2014-10-20T00:00:00Z",
+"start_prec": 11,
+"end": "2024-10-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q262",
+"s_label": "Algeria",
+"v": "Q2821079",
+"v_label": "Abd al-Qadir ibn Saleh",
+"start": "2019-04-02T00:00:00Z",
+"start_prec": 11,
+"end": "2019-12-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q26988",
+"s_label": "Cook Islands",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q102200",
+"v_label": "Árpád Göncz",
+"start": "1990-05-02T00:00:00Z",
+"start_prec": 11,
+"end": "1990-08-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q102200",
+"v_label": "Árpád Göncz",
+"start": "1990-08-03T00:00:00Z",
+"start_prec": 11,
+"end": "2000-08-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q21995345",
+"v_label": "Katalin Novák",
+"start": "2022-05-10T00:00:00Z",
+"start_prec": 11,
+"end": "2024-02-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q184810",
+"v_label": "Pál Schmitt",
+"start": "2010-08-06T00:00:00Z",
+"start_prec": 11,
+"end": "2012-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q461944",
+"v_label": "Mátyás Szűrös",
+"start": "1989-10-23T00:00:00Z",
+"start_prec": 11,
+"end": "1990-05-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q57467",
+"v_label": "János Áder",
+"start": "2012-05-10T00:00:00Z",
+"start_prec": 11,
+"end": "2022-05-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q205642",
+"v_label": "Ferenc Mádl",
+"start": "2000-08-04T00:00:00Z",
+"start_prec": 11,
+"end": "2005-08-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q152335",
+"v_label": "László Sólyom",
+"start": "2005-08-05T00:00:00Z",
+"start_prec": 11,
+"end": "2010-08-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q320",
+"v_label": "Michelle Bachelet",
+"start": "2014-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2018-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q326",
+"v_label": "Eduardo Frei Ruiz-Tagle",
+"start": "1994-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2000-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q306",
+"v_label": "Sebastián Piñera",
+"start": "2018-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2022-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q335",
+"v_label": "Patricio Aylwin",
+"start": "1990-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "1994-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q306",
+"v_label": "Sebastián Piñera",
+"start": "2010-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2014-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q320",
+"v_label": "Michelle Bachelet",
+"start": "2006-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2010-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q16297876",
+"v_label": "Gabriel Boric",
+"start": "2022-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2026-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q331",
+"v_label": "Ricardo Lagos",
+"start": "2000-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "2006-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29",
+"s_label": "Spain",
+"v": "Q19943",
+"v_label": "Juan Carlos I of Spain",
+"start": "1975-11-22T00:00:00Z",
+"start_prec": 11,
+"end": "2014-06-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29",
+"s_label": "Spain",
+"v": "Q29179",
+"v_label": "Francisco Franco",
+"start": "1936-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "1975-11-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q125649",
+"v_label": "William III of the Netherlands",
+"start": "1849-03-17T00:00:00Z",
+"start_prec": 11,
+"end": "1890-11-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q150747",
+"v_label": "Wilhelmina of the Netherlands",
+"start": "1898-09-06T00:00:00Z",
+"start_prec": 11,
+"end": "1948-09-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q2079957",
+"v_label": "William I of the Netherlands",
+"start": "1815-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1840-10-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q57664",
+"v_label": "Emma of Waldeck and Pyrmont",
+"start": "1890-11-23T00:00:00Z",
+"start_prec": 11,
+"end": "1898-09-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q154946",
+"v_label": "Juliana of the Netherlands",
+"start": "1948-09-06T00:00:00Z",
+"start_prec": 11,
+"end": "1980-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q154287",
+"v_label": "William II of the Netherlands",
+"start": "1840-10-07T00:00:00Z",
+"start_prec": 11,
+"end": "1849-03-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q29574",
+"v_label": "Beatrix of the Netherlands",
+"start": "1980-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "2013-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q3911",
+"v_label": "Albert II of Belgium",
+"start": "1993-08-09T00:00:00Z",
+"start_prec": 11,
+"end": "2013-07-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12967",
+"v_label": "Leopold II of Belgium",
+"start": "1865-12-17T00:00:00Z",
+"start_prec": 11,
+"end": "1909-12-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q55008046",
+"v_label": "Albert I of Belgium",
+"start": "1909-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "1934-02-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12971",
+"v_label": "Leopold I of Belgium",
+"start": "1831-06-04T00:00:00Z",
+"start_prec": 11,
+"end": "1865-12-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q445553",
+"v_label": "Prince Charles, Count of Flanders",
+"start": "1944-09-20T00:00:00Z",
+"start_prec": 11,
+"end": "1950-07-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12973",
+"v_label": "Leopold III of Belgium",
+"start": "1950-07-20T00:00:00Z",
+"start_prec": 11,
+"end": "1950-08-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q1079522",
+"v_label": "Érasme-Louis Surlet de Chokier",
+"start": "1831-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "1831-07-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12973",
+"v_label": "Leopold III of Belgium",
+"start": "1934-02-23T00:00:00Z",
+"start_prec": 11,
+"end": "1944-09-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12976",
+"v_label": "Baudouin I of Belgium",
+"start": "1951-07-17T00:00:00Z",
+"start_prec": 11,
+"end": "1993-07-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q12976",
+"v_label": "Baudouin I of Belgium",
+"start": "1950-08-11T00:00:00Z",
+"start_prec": 11,
+"end": "1951-07-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q32",
+"s_label": "Luxembourg",
+"v": "Q16004",
+"v_label": "Henri I, Grand Duke of Luxembourg",
+"start": "2000-10-07T00:00:00Z",
+"start_prec": 11,
+"end": "2025-10-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q334",
+"s_label": "Singapore",
+"v": "Q5642345",
+"v_label": "Halimah Yacob",
+"start": "2017-09-14T00:00:00Z",
+"start_prec": 11,
+"end": "2023-09-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q209435",
+"v_label": "Risto Ryti",
+"start": "1940-12-19T00:00:00Z",
+"start_prec": 11,
+"end": "1944-08-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q202171",
+"v_label": "Juho Kusti Paasikivi",
+"start": "1946-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "1956-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q214009",
+"v_label": "Lauri Kristian Relander",
+"start": "1925-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "1931-03-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q179858",
+"v_label": "Urho Kekkonen",
+"start": "1956-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "1982-01-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q29021",
+"v_label": "Mauno Koivisto",
+"start": "1982-01-27T00:00:00Z",
+"start_prec": 11,
+"end": "1994-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q29207",
+"v_label": "Sauli Niinistö",
+"start": "2012-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q29230",
+"v_label": "Martti Ahtisaari",
+"start": "1994-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "2000-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q209439",
+"v_label": "Pehr Evind Svinhufvud",
+"start": "1931-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "1937-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q29213",
+"v_label": "Tarja Halonen",
+"start": "2000-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "2012-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q152306",
+"v_label": "Carl Gustaf Emil Mannerheim",
+"start": "1944-08-04T00:00:00Z",
+"start_prec": 11,
+"end": "1946-03-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q209441",
+"v_label": "Kyösti Kallio",
+"start": "1937-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "1940-12-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q214029",
+"v_label": "Kaarlo Juho Ståhlberg",
+"start": "1919-07-26T00:00:00Z",
+"start_prec": 11,
+"end": "1925-03-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52927",
+"v_label": "Charles XIV John of Sweden",
+"start": "1818-02-05T00:00:00Z",
+"start_prec": 11,
+"end": "1844-03-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52878",
+"v_label": "Gustaf VI Adolf of Sweden",
+"start": "1950-10-29T00:00:00Z",
+"start_prec": 11,
+"end": "1973-09-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52925",
+"v_label": "Carl XV of Sweden",
+"start": "1859-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "1872-09-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52924",
+"v_label": "Oscar II of Sweden",
+"start": "1872-09-18T00:00:00Z",
+"start_prec": 11,
+"end": "1907-12-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52890",
+"v_label": "Gustaf V of Sweden",
+"start": "1907-12-08T00:00:00Z",
+"start_prec": 11,
+"end": "1950-10-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q52926",
+"v_label": "Oscar I of Sweden",
+"start": "1844-03-08T00:00:00Z",
+"start_prec": 11,
+"end": "1859-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q102139",
+"v_label": "Margrethe II of Denmark",
+"start": "1972-01-14T00:00:00Z",
+"start_prec": 11,
+"end": "2024-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q153940",
+"v_label": "Christian I of Denmark",
+"start": "1448-09-10T00:00:00Z",
+"start_prec": 11,
+"end": "1481-05-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q156187",
+"v_label": "Frederick V of Denmark",
+"start": "1746-08-06T00:00:00Z",
+"start_prec": 11,
+"end": "1766-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q156617",
+"v_label": "Christian X of Denmark",
+"start": "1912-05-14T00:00:00Z",
+"start_prec": 11,
+"end": "1947-04-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q157793",
+"v_label": "Christian V of Denmark",
+"start": "1670-02-19T00:00:00Z",
+"start_prec": 11,
+"end": "1699-09-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q94941",
+"v_label": "Frederick VII of Denmark",
+"start": "1848-01-20T00:00:00Z",
+"start_prec": 11,
+"end": "1863-11-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q58056",
+"v_label": "Christopher of Bavaria",
+"start": "1440-04-18T00:00:00Z",
+"start_prec": 11,
+"end": "1448-01-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q151312",
+"v_label": "Frederik IX of Denmark",
+"start": "1947-04-20T00:00:00Z",
+"start_prec": 11,
+"end": "1972-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q157776",
+"v_label": "John, King of Denmark",
+"start": "1481-05-30T00:00:00Z",
+"start_prec": 11,
+"end": "1513-03-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q157812",
+"v_label": "Frederick III of Denmark",
+"start": "1648-07-16T00:00:00Z",
+"start_prec": 11,
+"end": "1670-02-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q153586",
+"v_label": "Christian IV of Denmark",
+"start": "1588-04-14T00:00:00Z",
+"start_prec": 11,
+"end": "1648-03-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q152756",
+"v_label": "Frederik VIII of Denmark",
+"start": "1906-01-29T00:00:00Z",
+"start_prec": 11,
+"end": "1912-05-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q154998",
+"v_label": "Christian III of Denmark",
+"start": "1534-07-14T00:00:00Z",
+"start_prec": 11,
+"end": "1559-01-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q161958",
+"v_label": "Eric of Pomerania",
+"start": "1396-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1439-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q154460",
+"v_label": "Christian II of Denmark",
+"start": "1513-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "1523-04-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q154993",
+"v_label": "Christian VI of Denmark",
+"start": "1730-10-12T00:00:00Z",
+"start_prec": 11,
+"end": "1746-08-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q155002",
+"v_label": "Frederick VI of Denmark",
+"start": "1808-03-13T00:00:00Z",
+"start_prec": 11,
+"end": "1839-12-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q154041",
+"v_label": "Frederick II of Denmark",
+"start": "1559-01-11T00:00:00Z",
+"start_prec": 11,
+"end": "1588-04-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q317313",
+"v_label": "Petru Groza",
+"start": "1952-06-02T00:00:00Z",
+"start_prec": 11,
+"end": "1958-01-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q701484",
+"v_label": "Klaus Iohannis",
+"start": "2014-12-21T00:00:00Z",
+"start_prec": 11,
+"end": "2025-02-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q189575",
+"v_label": "Ion Iliescu",
+"start": "2000-12-20T00:00:00Z",
+"start_prec": 11,
+"end": "2004-12-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q80504",
+"v_label": "Nicolae Ceaușescu",
+"start": "1974-04-29T00:00:00Z",
+"start_prec": 11,
+"end": "1989-12-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q80504",
+"v_label": "Nicolae Ceaușescu",
+"start": "1967-12-09T00:00:00Z",
+"start_prec": 11,
+"end": "1974-04-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q930013",
+"v_label": "Michael I of Romania",
+"start": "1927-07-20T00:00:00Z",
+"start_prec": 11,
+"end": "1930-06-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q212897",
+"v_label": "Carol II of Romania",
+"start": "1930-06-08T00:00:00Z",
+"start_prec": 11,
+"end": "1940-09-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q57279",
+"v_label": "Traian Băsescu",
+"start": "2004-12-21T00:00:00Z",
+"start_prec": 11,
+"end": "2014-12-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q362380",
+"v_label": "Ion Gheorghe Maurer",
+"start": "1958-01-11T00:00:00Z",
+"start_prec": 11,
+"end": "1961-03-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q309993",
+"v_label": "Chivu Stoica",
+"start": "1965-03-24T00:00:00Z",
+"start_prec": 11,
+"end": "1967-12-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q294072",
+"v_label": "Gheorghe Gheorghiu-Dej",
+"start": "1961-03-21T00:00:00Z",
+"start_prec": 11,
+"end": "1965-03-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q57165",
+"v_label": "Ferdinand I of Romania",
+"start": "1914-10-23T00:00:00Z",
+"start_prec": 11,
+"end": "1927-07-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q299152",
+"v_label": "Emil Constantinescu",
+"start": "1996-11-29T00:00:00Z",
+"start_prec": 11,
+"end": "2000-12-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q57146",
+"v_label": "Carol I of Romania",
+"start": "1866-05-22T00:00:00Z",
+"start_prec": 11,
+"end": "1881-05-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q612177",
+"v_label": "Constantin Ion Parhon",
+"start": "1947-12-30T00:00:00Z",
+"start_prec": 11,
+"end": "1952-06-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219060",
+"s_label": "Palestine",
+"v": "Q34211",
+"v_label": "Yasser Arafat",
+"start": "1989-04-02T00:00:00Z",
+"start_prec": 11,
+"end": "2004-11-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q57261",
+"v_label": "Georgi Parvanov",
+"start": "2002-01-22T00:00:00Z",
+"start_prec": 11,
+"end": "2012-01-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q81144",
+"v_label": "Petar Mladenov",
+"start": "1990-04-03T00:00:00Z",
+"start_prec": 11,
+"end": "1990-07-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q276567",
+"v_label": "Zhelyu Zhelev",
+"start": "1990-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "1997-01-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q295212",
+"v_label": "Rosen Plevneliev",
+"start": "2012-01-22T00:00:00Z",
+"start_prec": 11,
+"end": "2017-01-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q81215",
+"v_label": "Petar Stoyanov",
+"start": "1997-01-22T00:00:00Z",
+"start_prec": 11,
+"end": "2002-01-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q552598",
+"v_label": "Savo Klimovski",
+"start": "1999-11-19T00:00:00Z",
+"start_prec": 11,
+"end": "1999-12-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q15967423",
+"v_label": "Stevo Pendarovski",
+"start": "2019-05-12T00:00:00Z",
+"start_prec": 11,
+"end": "2024-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q57436",
+"v_label": "Gjorge Ivanov",
+"start": "2009-05-12T00:00:00Z",
+"start_prec": 11,
+"end": "2019-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q153381",
+"v_label": "Kiro Gligorov",
+"start": "1995-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "1999-11-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q1968223",
+"v_label": "Stojan Andov",
+"start": "1995-10-04T00:00:00Z",
+"start_prec": 11,
+"end": "1995-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q1363047",
+"v_label": "Ljupčo Jordanovski",
+"start": "2004-02-26T00:00:00Z",
+"start_prec": 11,
+"end": "2004-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q157111",
+"v_label": "Branko Crvenkovski",
+"start": "2004-05-12T00:00:00Z",
+"start_prec": 11,
+"end": "2009-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q237782",
+"v_label": "Boris Trajkovski",
+"start": "1999-12-15T00:00:00Z",
+"start_prec": 11,
+"end": "2004-02-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q153381",
+"v_label": "Kiro Gligorov",
+"start": "1991-09-18T00:00:00Z",
+"start_prec": 11,
+"end": "1995-10-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q224",
+"s_label": "Croatia",
+"v": "Q57258",
+"v_label": "Ivo Josipović",
+"start": "2010-02-19T00:00:00Z",
+"start_prec": 11,
+"end": "2015-02-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q224",
+"s_label": "Croatia",
+"v": "Q146496",
+"v_label": "Stjepan Mesić",
+"start": "2000-02-18T00:00:00Z",
+"start_prec": 11,
+"end": "2010-02-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q224",
+"s_label": "Croatia",
+"v": "Q183703",
+"v_label": "Franjo Tuđman",
+"start": "1990-05-30T00:00:00Z",
+"start_prec": 11,
+"end": "1999-12-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q224",
+"s_label": "Croatia",
+"v": "Q3176299",
+"v_label": "Kolinda Grabar-Kitarović",
+"start": "2015-02-19T00:00:00Z",
+"start_prec": 11,
+"end": "2020-02-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q228",
+"s_label": "Andorra",
+"v": "Q57473",
+"v_label": "Joan Enric Vives Sicília",
+"start": "2003-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2025-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q228",
+"s_label": "Andorra",
+"v": "Q329",
+"v_label": "Nicolas Sarkozy",
+"start": "2005-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2012-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q228",
+"s_label": "Andorra",
+"v": "Q157",
+"v_label": "François Hollande",
+"start": "2012-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2017-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q232",
+"s_label": "Kazakhstan",
+"v": "Q57394",
+"v_label": "Nursultan Nazarbayev",
+"start": "1990-04-24T00:00:00Z",
+"start_prec": 11,
+"end": "2019-03-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q233",
+"s_label": "Malta",
+"v": "Q1508402",
+"v_label": "George William Vella",
+"start": "2019-04-04T00:00:00Z",
+"start_prec": 11,
+"end": "2024-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q233",
+"s_label": "Malta",
+"v": "Q6762928",
+"v_label": "Marie-Louise Coleiro Preca",
+"start": "2014-04-04T00:00:00Z",
+"start_prec": 11,
+"end": "2019-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q235",
+"s_label": "Monaco",
+"v": "Q316543",
+"v_label": "Louis II, Prince of Monaco",
+"start": "1922-06-26T00:00:00Z",
+"start_prec": 11,
+"end": "1949-05-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q235",
+"s_label": "Monaco",
+"v": "Q185025",
+"v_label": "Rainier III, Prince of Monaco",
+"start": "1949-05-09T00:00:00Z",
+"start_prec": 11,
+"end": "2005-04-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q19402598",
+"v_label": "Mustafa Akıncı",
+"start": "2015-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "2020-10-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q200436",
+"v_label": "Rauf Denktaş",
+"start": "1983-11-15T00:00:00Z",
+"start_prec": 11,
+"end": "2005-04-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q6057339",
+"v_label": "Ersin Tatar",
+"start": "2021-10-23T00:00:00Z",
+"start_prec": 11,
+"end": "2025-10-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q332476",
+"v_label": "Derviş Eroğlu",
+"start": "2010-04-23T00:00:00Z",
+"start_prec": 11,
+"end": "2015-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q312245",
+"v_label": "Mehmet Ali Talat",
+"start": "2005-04-24T00:00:00Z",
+"start_prec": 11,
+"end": "2010-04-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q236",
+"s_label": "Montenegro",
+"v": "Q715893",
+"v_label": "Momir Bulatović",
+"start": "1990-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "1998-01-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q236",
+"s_label": "Montenegro",
+"v": "Q200305",
+"v_label": "Milo Đukanović",
+"start": "1998-01-15T00:00:00Z",
+"start_prec": 11,
+"end": "2002-11-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q236",
+"s_label": "Montenegro",
+"v": "Q57542",
+"v_label": "Filip Vujanović",
+"start": "2003-05-22T00:00:00Z",
+"start_prec": 11,
+"end": "2018-05-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q236",
+"s_label": "Montenegro",
+"v": "Q200305",
+"v_label": "Milo Đukanović",
+"start": "2018-05-20T00:00:00Z",
+"start_prec": 11,
+"end": "2023-05-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q989",
+"v_label": "John Paul II",
+"start": "1978-10-16T00:00:00Z",
+"start_prec": 11,
+"end": "2005-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q450675",
+"v_label": "Pope Francis",
+"start": "2013-03-13T00:00:00Z",
+"start_prec": 11,
+"end": "2025-04-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q2604",
+"v_label": "Pius XII",
+"start": "1939-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "1958-10-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q42323",
+"v_label": "Pius XI",
+"start": "1929-02-11T00:00:00Z",
+"start_prec": 11,
+"end": "1939-02-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q2494",
+"v_label": "Benedict XVI",
+"start": "2005-04-19T00:00:00Z",
+"start_prec": 11,
+"end": "2013-02-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q23873",
+"v_label": "John XXIII",
+"start": "1958-10-28T00:00:00Z",
+"start_prec": 11,
+"end": "1963-06-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q37278",
+"v_label": "John Paul I",
+"start": "1978-08-26T00:00:00Z",
+"start_prec": 11,
+"end": "1978-09-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q125102936",
+"v_label": "Milena Gasperoni",
+"start": "2024-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q40112930",
+"v_label": "Enrico Carattoni",
+"start": "2017-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2018-04-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q82919",
+"v_label": "Alessandro Rossi",
+"start": "2024-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q885363",
+"v_label": "Matteo Fiorini",
+"start": "2017-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2018-04-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q28968159",
+"v_label": "Mimma Zavoli",
+"start": "2017-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2017-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q117197974",
+"v_label": "Alessandro Scarano",
+"start": "2023-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2023-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q99485737",
+"v_label": "Mirko Dolcini",
+"start": "2020-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2021-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q3609898",
+"v_label": "Alessandro Cardelli",
+"start": "2020-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2021-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q878336",
+"v_label": "Gianfranco Terenzi",
+"start": "2014-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2015-04-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q18119638",
+"v_label": "Guerrino Zanotti",
+"start": "2014-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2015-04-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q37817514",
+"v_label": "Nicola Selva",
+"start": "2019-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2019-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q62627285",
+"v_label": "Michele Muratori",
+"start": "2019-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2019-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q28968160",
+"v_label": "Vanessa D'Ambrosio",
+"start": "2017-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2017-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q888508",
+"v_label": "Alessandro Mancini",
+"start": "2020-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2020-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q87974161",
+"v_label": "Grazia Zafferani",
+"start": "2020-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2020-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q117199896",
+"v_label": "Adele Tonnini",
+"start": "2023-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2023-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q241",
+"s_label": "Cuba",
+"v": "Q46809",
+"v_label": "Raúl Castro",
+"start": "2008-02-24T00:00:00Z",
+"start_prec": 11,
+"end": "2018-04-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q241",
+"s_label": "Cuba",
+"v": "Q11256",
+"v_label": "Fidel Castro",
+"start": "1976-12-03T00:00:00Z",
+"start_prec": 11,
+"end": "2008-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q242",
+"s_label": "Belize",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q157781",
+"v_label": "Christian VIII of Denmark",
+"start": "1839-12-03T00:00:00Z",
+"start_prec": 11,
+"end": "1848-01-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q161059",
+"v_label": "Frederik IV of Denmark",
+"start": "1699-09-04T00:00:00Z",
+"start_prec": 11,
+"end": "1730-10-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q157789",
+"v_label": "Frederick I of Denmark",
+"start": "1523-04-23T00:00:00Z",
+"start_prec": 11,
+"end": "1533-04-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q156572",
+"v_label": "Christian VII of Denmark",
+"start": "1766-01-14T00:00:00Z",
+"start_prec": 11,
+"end": "1808-03-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q151305",
+"v_label": "Christian IX of Denmark",
+"start": "1863-11-15T00:00:00Z",
+"start_prec": 11,
+"end": "1906-01-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q2757",
+"v_label": "Lech Kaczyński",
+"start": "2005-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2010-04-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q444",
+"v_label": "Lech Wałęsa",
+"start": "1990-12-22T00:00:00Z",
+"start_prec": 11,
+"end": "1995-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q42939",
+"v_label": "Bronisław Komorowski",
+"start": "2010-04-10T00:00:00Z",
+"start_prec": 11,
+"end": "2010-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q362851",
+"v_label": "Grzegorz Schetyna",
+"start": "2010-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2010-08-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q42939",
+"v_label": "Bronisław Komorowski",
+"start": "2010-08-06T00:00:00Z",
+"start_prec": 11,
+"end": "2015-08-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q55834",
+"v_label": "Wojciech Jaruzelski",
+"start": "1989-07-19T00:00:00Z",
+"start_prec": 11,
+"end": "1990-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q890410",
+"v_label": "Bogdan Borusewicz",
+"start": "2010-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2010-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q55758",
+"v_label": "Aleksander Kwaśniewski",
+"start": "1995-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2005-12-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q37",
+"s_label": "Lithuania",
+"v": "Q153167",
+"v_label": "Valdas Adamkus",
+"start": "1998-02-26T00:00:00Z",
+"start_prec": 11,
+"end": "2003-02-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q37",
+"s_label": "Lithuania",
+"v": "Q57379",
+"v_label": "Dalia Grybauskaitė",
+"start": "2009-07-12T00:00:00Z",
+"start_prec": 11,
+"end": "2019-07-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q37",
+"s_label": "Lithuania",
+"v": "Q153167",
+"v_label": "Valdas Adamkus",
+"start": "2004-07-12T00:00:00Z",
+"start_prec": 11,
+"end": "2009-07-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q37",
+"s_label": "Lithuania",
+"v": "Q212751",
+"v_label": "Algirdas Brazauskas",
+"start": "1993-02-14T00:00:00Z",
+"start_prec": 11,
+"end": "1998-02-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1242",
+"v_label": "Luigi Einaudi",
+"start": "1948-05-12T00:00:00Z",
+"start_prec": 11,
+"end": "1955-05-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1228",
+"v_label": "Oscar Luigi Scalfaro",
+"start": "1992-05-28T00:00:00Z",
+"start_prec": 11,
+"end": "1999-05-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1241",
+"v_label": "Giovanni Gronchi",
+"start": "1955-05-11T00:00:00Z",
+"start_prec": 11,
+"end": "1962-05-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1224",
+"v_label": "Carlo Azeglio Ciampi",
+"start": "1999-05-18T00:00:00Z",
+"start_prec": 11,
+"end": "2006-05-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1220",
+"v_label": "Giorgio Napolitano",
+"start": "2006-05-15T00:00:00Z",
+"start_prec": 11,
+"end": "2015-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1235",
+"v_label": "Giovanni Leone",
+"start": "1971-12-29T00:00:00Z",
+"start_prec": 11,
+"end": "1978-06-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1245",
+"v_label": "Enrico de Nicola",
+"start": "1946-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1948-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q153832",
+"v_label": "Alcide De Gasperi",
+"start": "1946-06-13T00:00:00Z",
+"start_prec": 11,
+"end": "1946-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1230",
+"v_label": "Francesco Cossiga",
+"start": "1985-07-03T00:00:00Z",
+"start_prec": 11,
+"end": "1992-04-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1233",
+"v_label": "Sandro Pertini",
+"start": "1978-07-09T00:00:00Z",
+"start_prec": 11,
+"end": "1985-06-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1240",
+"v_label": "Antonio Segni",
+"start": "1962-05-11T00:00:00Z",
+"start_prec": 11,
+"end": "1964-12-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q1238",
+"v_label": "Giuseppe Saragat",
+"start": "1964-12-29T00:00:00Z",
+"start_prec": 11,
+"end": "1971-12-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q399",
+"s_label": "Armenia",
+"v": "Q93153",
+"v_label": "Armen Sarkissian",
+"start": "2018-04-09T00:00:00Z",
+"start_prec": 11,
+"end": "2022-02-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q403",
+"s_label": "Serbia",
+"v": "Q26258815",
+"v_label": "Ana Brnabić",
+"start": "2026-09-27T00:00:00Z",
+"start_prec": 11,
+"end": "2026-11-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q355053",
+"v_label": "Michael Jeffery",
+"start": "2003-08-11T00:00:00Z",
+"start_prec": 11,
+"end": "2008-09-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q1356927",
+"v_label": "Ninian Stephen",
+"start": "1982-07-29T00:00:00Z",
+"start_prec": 11,
+"end": "1989-02-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q335310",
+"v_label": "Richard Casey, Baron Casey",
+"start": "1965-05-07T00:00:00Z",
+"start_prec": 11,
+"end": "1969-04-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q1354229",
+"v_label": "Peter Hollingworth",
+"start": "2001-06-29T00:00:00Z",
+"start_prec": 11,
+"end": "2003-05-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q333824",
+"v_label": "William Sidney, 1st Viscount De L'Isle",
+"start": "1961-08-03T00:00:00Z",
+"start_prec": 11,
+"end": "1965-05-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q267745",
+"v_label": "William Deane",
+"start": "1996-02-16T00:00:00Z",
+"start_prec": 11,
+"end": "2001-06-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q229300",
+"v_label": "Quentin Bryce",
+"start": "2008-09-05T00:00:00Z",
+"start_prec": 11,
+"end": "2014-03-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q335033",
+"v_label": "William Slim, 1st Viscount Slim",
+"start": "1953-05-08T00:00:00Z",
+"start_prec": 11,
+"end": "1960-02-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q1354851",
+"v_label": "John Kerr",
+"start": "1974-07-11T00:00:00Z",
+"start_prec": 11,
+"end": "1977-12-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q189186",
+"v_label": "Zelman Cowen",
+"start": "1977-12-08T00:00:00Z",
+"start_prec": 11,
+"end": "1982-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q1382174",
+"v_label": "Paul Hasluck",
+"start": "1969-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "1974-07-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q335323",
+"v_label": "William Morrison, 1st Viscount Dunrossil",
+"start": "1960-02-02T00:00:00Z",
+"start_prec": 11,
+"end": "1961-08-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q735387",
+"v_label": "Bill McKell",
+"start": "1947-03-11T00:00:00Z",
+"start_prec": 11,
+"end": "1953-05-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q250087",
+"v_label": "Bill Hayden",
+"start": "1989-02-16T00:00:00Z",
+"start_prec": 11,
+"end": "1996-02-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q1260",
+"v_label": "Kurt Waldheim",
+"start": "1986-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "1992-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q84204",
+"v_label": "Theodor Körner",
+"start": "1951-06-21T00:00:00Z",
+"start_prec": 11,
+"end": "1957-01-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q78490",
+"v_label": "Thomas Klestil",
+"start": "1992-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2004-07-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q13014",
+"v_label": "Franz Jonas",
+"start": "1965-06-09T00:00:00Z",
+"start_prec": 11,
+"end": "1974-04-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q11726",
+"v_label": "Karl Renner",
+"start": "1945-12-20T00:00:00Z",
+"start_prec": 11,
+"end": "1950-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q72898",
+"v_label": "Adolf Schärf",
+"start": "1957-05-22T00:00:00Z",
+"start_prec": 11,
+"end": "1965-02-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q72856",
+"v_label": "Rudolf Kirchschläger",
+"start": "1974-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "1986-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q11753",
+"v_label": "Heinz Fischer",
+"start": "2004-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2016-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q84475",
+"v_label": "Michael Hainisch",
+"start": "1920-12-09T00:00:00Z",
+"start_prec": 11,
+"end": "1928-12-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q84263",
+"v_label": "Wilhelm Miklas",
+"start": "1928-12-10T00:00:00Z",
+"start_prec": 11,
+"end": "1938-05-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q156806",
+"v_label": "Konstantinos Karamanlis",
+"start": "1980-05-15T00:00:00Z",
+"start_prec": 11,
+"end": "1985-03-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q374655",
+"v_label": "Pavlos Kountouriotis",
+"start": "1926-08-24T00:00:00Z",
+"start_prec": 11,
+"end": "1929-12-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q57415743",
+"v_label": "Katerina Sakellaropoulou",
+"start": "2020-03-13T00:00:00Z",
+"start_prec": 11,
+"end": "2025-03-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q374655",
+"v_label": "Pavlos Kountouriotis",
+"start": "1924-03-24T00:00:00Z",
+"start_prec": 11,
+"end": "1926-03-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q332096",
+"v_label": "Alexandros Zaimis",
+"start": "1929-12-14T00:00:00Z",
+"start_prec": 11,
+"end": "1935-10-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q365196",
+"v_label": "Phaedon Gizikis",
+"start": "1973-11-25T00:00:00Z",
+"start_prec": 11,
+"end": "1974-12-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q3407316",
+"v_label": "Prokopis Pavlopoulos",
+"start": "2015-03-13T00:00:00Z",
+"start_prec": 11,
+"end": "2020-03-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q373532",
+"v_label": "Michael Stasinopoulos",
+"start": "1974-12-18T00:00:00Z",
+"start_prec": 11,
+"end": "1975-06-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q365209",
+"v_label": "Konstantinos Tsatsos",
+"start": "1975-06-20T00:00:00Z",
+"start_prec": 11,
+"end": "1980-05-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q515693",
+"v_label": "Theodoros Pangalos",
+"start": "1926-04-18T00:00:00Z",
+"start_prec": 11,
+"end": "1926-08-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q81638",
+"v_label": "Valentín Paniagua",
+"start": "2000-11-22T00:00:00Z",
+"start_prec": 11,
+"end": "2001-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q128999",
+"v_label": "José Luis Bustamante y Rivero",
+"start": "1945-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "1948-10-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q136632",
+"v_label": "José Pardo y Barreda",
+"start": "1915-08-18T00:00:00Z",
+"start_prec": 11,
+"end": "1919-07-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q2361219",
+"v_label": "Francisco García Calderón",
+"start": "1881-03-12T00:00:00Z",
+"start_prec": 11,
+"end": "1881-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q131010",
+"v_label": "Augusto Leguía",
+"start": "1908-09-24T00:00:00Z",
+"start_prec": 11,
+"end": "1912-09-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q129008",
+"v_label": "Manuel Odría",
+"start": "1948-11-01T00:00:00Z",
+"start_prec": 11,
+"end": "1956-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q136790",
+"v_label": "Guillermo Billinghurst",
+"start": "1912-09-24T00:00:00Z",
+"start_prec": 11,
+"end": "1914-02-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q136596",
+"v_label": "Eduardo López de Romaña",
+"start": "1899-09-08T00:00:00Z",
+"start_prec": 11,
+"end": "1903-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q117002",
+"v_label": "Ricardo Pérez Godoy",
+"start": "1962-07-18T00:00:00Z",
+"start_prec": 11,
+"end": "1963-03-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q5993760",
+"v_label": "Manuel Merino",
+"start": "2020-11-10T00:00:00Z",
+"start_prec": 11,
+"end": "2020-11-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q734679",
+"v_label": "Justiniano Borgoño",
+"start": "1894-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "1894-08-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116736",
+"v_label": "Fernando Belaúnde",
+"start": "1963-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "1968-10-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q129005",
+"v_label": "Óscar R. Benavides",
+"start": "1914-02-04T00:00:00Z",
+"start_prec": 11,
+"end": "1915-08-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q334715",
+"v_label": "Andrés Avelino Cáceres",
+"start": "1886-06-03T00:00:00Z",
+"start_prec": 11,
+"end": "1890-08-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q886487",
+"v_label": "Lizardo Montero Flores",
+"start": "1881-11-06T00:00:00Z",
+"start_prec": 11,
+"end": "1883-10-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116718",
+"v_label": "Manuel Prado Ugarteche",
+"start": "1956-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "1962-07-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q167211",
+"v_label": "Alan García",
+"start": "1985-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "1990-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q645188",
+"v_label": "Miguel Iglesias",
+"start": "1882-08-31T00:00:00Z",
+"start_prec": 11,
+"end": "1885-12-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q20015136",
+"v_label": "Francisco Sagasti",
+"start": "2020-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2021-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q381027",
+"v_label": "Pedro Pablo Kuczynski",
+"start": "2016-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2018-03-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q170057",
+"v_label": "Nicolás de Piérola",
+"start": "1895-09-08T00:00:00Z",
+"start_prec": 11,
+"end": "1899-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116718",
+"v_label": "Manuel Prado Ugarteche",
+"start": "1939-12-08T00:00:00Z",
+"start_prec": 11,
+"end": "1945-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q106474688",
+"v_label": "Dina Boluarte",
+"start": "2022-12-07T00:00:00Z",
+"start_prec": 11,
+"end": "2025-10-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q128998",
+"v_label": "Luis Miguel Sánchez Cerro",
+"start": "1930-08-27T00:00:00Z",
+"start_prec": 11,
+"end": "1933-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q136632",
+"v_label": "José Pardo y Barreda",
+"start": "1904-09-24T00:00:00Z",
+"start_prec": 11,
+"end": "1908-09-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q783",
+"s_label": "Honduras",
+"v": "Q8044708",
+"v_label": "Xiomara Castro",
+"start": "2022-01-27T00:00:00Z",
+"start_prec": 11,
+"end": "2026-01-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q334715",
+"v_label": "Andrés Avelino Cáceres",
+"start": "1894-08-10T00:00:00Z",
+"start_prec": 11,
+"end": "1895-03-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q541768",
+"v_label": "Mariano Herencia Zevallos",
+"start": "1872-07-27T00:00:00Z",
+"start_prec": 11,
+"end": "1872-08-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q679788",
+"v_label": "Manuel Pardo",
+"start": "1872-08-02T00:00:00Z",
+"start_prec": 11,
+"end": "1876-08-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q129005",
+"v_label": "Óscar R. Benavides",
+"start": "1933-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "1939-12-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116736",
+"v_label": "Fernando Belaúnde",
+"start": "1980-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "1985-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116620",
+"v_label": "Nicolás Lindley López",
+"start": "1963-03-03T00:00:00Z",
+"start_prec": 11,
+"end": "1963-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q2994421",
+"v_label": "Luis La Puerta",
+"start": "1879-12-18T00:00:00Z",
+"start_prec": 11,
+"end": "1879-12-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q103838608",
+"v_label": "Pedro Castillo",
+"start": "2021-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2022-12-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q133040",
+"v_label": "Alberto Fujimori",
+"start": "1990-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2000-11-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q116630",
+"v_label": "Francisco Morales Bermúdez",
+"start": "1975-08-30T00:00:00Z",
+"start_prec": 11,
+"end": "1980-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q170059",
+"v_label": "Manuel Candamo",
+"start": "1903-09-08T00:00:00Z",
+"start_prec": 11,
+"end": "1904-05-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q131010",
+"v_label": "Augusto Leguía",
+"start": "1919-07-04T00:00:00Z",
+"start_prec": 11,
+"end": "1930-08-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q207426",
+"v_label": "Alejandro Toledo",
+"start": "2001-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2006-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q24030720",
+"v_label": "Martín Vizcarra",
+"start": "2018-03-23T00:00:00Z",
+"start_prec": 11,
+"end": "2020-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q311431",
+"v_label": "Juan Velasco Alvarado",
+"start": "1968-10-03T00:00:00Z",
+"start_prec": 11,
+"end": "1975-08-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q57254",
+"v_label": "Ollanta Humala",
+"start": "2011-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2016-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q136589",
+"v_label": "Serapio Calderón",
+"start": "1904-05-07T00:00:00Z",
+"start_prec": 11,
+"end": "1904-09-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q529231",
+"v_label": "Mariano Ignacio Prado",
+"start": "1876-08-02T00:00:00Z",
+"start_prec": 11,
+"end": "1879-12-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q170057",
+"v_label": "Nicolás de Piérola",
+"start": "1879-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "1881-11-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q167211",
+"v_label": "Alan García",
+"start": "2006-07-28T00:00:00Z",
+"start_prec": 11,
+"end": "2011-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q736554",
+"v_label": "Remigio Morales Bermúdez",
+"start": "1890-08-10T00:00:00Z",
+"start_prec": 11,
+"end": "1894-04-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q423",
+"s_label": "North Korea",
+"v": "Q10665",
+"v_label": "Kim Jong-il",
+"start": "1994-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2011-12-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q423",
+"s_label": "North Korea",
+"v": "Q41117",
+"v_label": "Kim Il-sung",
+"start": "1948-09-09T00:00:00Z",
+"start_prec": 11,
+"end": "1994-07-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q313357",
+"v_label": "Fahri Korutürk",
+"start": "1973-04-06T00:00:00Z",
+"start_prec": 11,
+"end": "1980-04-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q151729",
+"v_label": "Süleyman Demirel",
+"start": "1993-05-16T00:00:00Z",
+"start_prec": 11,
+"end": "2000-05-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q183297",
+"v_label": "İsmet İnönü",
+"start": "1938-11-11T00:00:00Z",
+"start_prec": 11,
+"end": "1950-05-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q165487",
+"v_label": "Ahmet Necdet Sezer",
+"start": "2000-05-16T00:00:00Z",
+"start_prec": 11,
+"end": "2007-08-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q180280",
+"v_label": "Turgut Özal",
+"start": "1989-11-09T00:00:00Z",
+"start_prec": 11,
+"end": "1993-04-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q180280",
+"v_label": "Turgut Özal",
+"start": "1989-11-09T00:00:00Z",
+"start_prec": 11,
+"end": "1993-04-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q158500",
+"v_label": "Cevdet Sunay",
+"start": "1966-03-28T00:00:00Z",
+"start_prec": 11,
+"end": "1973-03-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q12812897",
+"v_label": "İbrahim Şevki Atasagun",
+"start": "1966-02-02T00:00:00Z",
+"start_prec": 11,
+"end": "1966-03-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q216983",
+"v_label": "Kenan Evren",
+"start": "1980-09-12T00:00:00Z",
+"start_prec": 11,
+"end": "1989-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q216983",
+"v_label": "Kenan Evren",
+"start": "1982-11-09T00:00:00Z",
+"start_prec": 11,
+"end": "1989-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q343514",
+"v_label": "İhsan Sabri Çağlayangil",
+"start": "1980-04-06T00:00:00Z",
+"start_prec": 11,
+"end": "1980-09-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q1076524",
+"v_label": "Abdülhalik Renda",
+"start": "1938-11-10T00:00:00Z",
+"start_prec": 11,
+"end": "1938-11-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q151735",
+"v_label": "Celâl Bayar",
+"start": "1950-05-22T00:00:00Z",
+"start_prec": 11,
+"end": "1960-05-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q4544707",
+"v_label": "Tekin Arıburun",
+"start": "1973-03-28T00:00:00Z",
+"start_prec": 11,
+"end": "1973-04-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q462737",
+"v_label": "Hüsamettin Cindoruk",
+"start": "1993-04-17T00:00:00Z",
+"start_prec": 11,
+"end": "1993-05-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q42852",
+"v_label": "Abdullah Gül",
+"start": "2007-08-28T00:00:00Z",
+"start_prec": 11,
+"end": "2014-08-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q159161",
+"v_label": "Cemal Gürsel",
+"start": "1960-05-27T00:00:00Z",
+"start_prec": 11,
+"end": "1966-02-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q159161",
+"v_label": "Cemal Gürsel",
+"start": "1960-05-27T00:00:00Z",
+"start_prec": 11,
+"end": "1966-03-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q5152",
+"v_label": "Mustafa Kemal Atatürk",
+"start": "1923-10-29T00:00:00Z",
+"start_prec": 11,
+"end": "1938-11-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q45",
+"s_label": "Portugal",
+"v": "Q156781",
+"v_label": "Mário Soares",
+"start": "1986-03-09T00:00:00Z",
+"start_prec": 11,
+"end": "1996-03-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q45",
+"s_label": "Portugal",
+"v": "Q6756617",
+"v_label": "Marcelo Rebelo de Sousa",
+"start": "2016-03-09T00:00:00Z",
+"start_prec": 11,
+"end": "2026-03-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q45",
+"s_label": "Portugal",
+"v": "Q156780",
+"v_label": "Jorge Sampaio",
+"start": "1996-03-09T00:00:00Z",
+"start_prec": 11,
+"end": "2006-03-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q45",
+"s_label": "Portugal",
+"v": "Q57398",
+"v_label": "Aníbal Cavaco Silva",
+"start": "2006-03-09T00:00:00Z",
+"start_prec": 11,
+"end": "2016-03-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q29574",
+"v_label": "Beatrix of the Netherlands",
+"start": "1980-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "2013-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q154946",
+"v_label": "Juliana of the Netherlands",
+"start": "1948-09-04T00:00:00Z",
+"start_prec": 11,
+"end": "1980-04-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q125649",
+"v_label": "William III of the Netherlands",
+"start": "1849-03-17T00:00:00Z",
+"start_prec": 11,
+"end": "1890-11-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q150747",
+"v_label": "Wilhelmina of the Netherlands",
+"start": "1890-11-23T00:00:00Z",
+"start_prec": 11,
+"end": "1948-09-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q154287",
+"v_label": "William II of the Netherlands",
+"start": "1840-10-07T00:00:00Z",
+"start_prec": 11,
+"end": "1849-03-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q2079957",
+"v_label": "William I of the Netherlands",
+"start": "1815-03-16T00:00:00Z",
+"start_prec": 11,
+"end": "1840-10-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q657",
+"s_label": "Chad",
+"v": "Q57350",
+"v_label": "Idriss Déby",
+"start": "1990-12-02T00:00:00Z",
+"start_prec": 11,
+"end": "2021-04-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q664",
+"s_label": "New Zealand",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q16845347",
+"v_label": "Ram Nath Kovind",
+"start": "2017-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2022-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q144732",
+"v_label": "Zakir Husain",
+"start": "1967-05-13T00:00:00Z",
+"start_prec": 11,
+"end": "1969-05-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q156349",
+"v_label": "Sarvepalli Radhakrishnan",
+"start": "1962-05-13T00:00:00Z",
+"start_prec": 11,
+"end": "1967-05-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q557749",
+"v_label": "Mohammad Hidayatullah",
+"start": "1969-07-20T00:00:00Z",
+"start_prec": 11,
+"end": "1969-08-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q336913",
+"v_label": "Neelam Sanjiva Reddy",
+"start": "1977-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "1982-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q334851",
+"v_label": "Zail Singh",
+"start": "1982-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "1987-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q47854",
+"v_label": "Pratibha Patil",
+"start": "2007-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2012-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q312557",
+"v_label": "V. V. Giri",
+"start": "1969-05-03T00:00:00Z",
+"start_prec": 11,
+"end": "1969-07-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q555247",
+"v_label": "Basappa Danappa Jatti",
+"start": "1977-02-11T00:00:00Z",
+"start_prec": 11,
+"end": "1977-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q312557",
+"v_label": "V. V. Giri",
+"start": "1969-08-24T00:00:00Z",
+"start_prec": 11,
+"end": "1974-08-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q332157",
+"v_label": "Shankar Dayal Sharma",
+"start": "1992-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "1997-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q297950",
+"v_label": "R. Venkataraman",
+"start": "1987-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "1992-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q197736",
+"v_label": "Rajendra Prasad",
+"start": "1950-01-26T00:00:00Z",
+"start_prec": 11,
+"end": "1962-05-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q317778",
+"v_label": "Fakhruddin Ali Ahmed",
+"start": "1974-08-24T00:00:00Z",
+"start_prec": 11,
+"end": "1977-02-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q9513",
+"v_label": "A. P. J. Abdul Kalam",
+"start": "2002-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2007-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q235454",
+"v_label": "K. R. Narayanan",
+"start": "1997-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2002-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q57446",
+"v_label": "Pranab Mukherjee",
+"start": "2012-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2017-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q672",
+"s_label": "Tuvalu",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1978-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q683",
+"s_label": "Samoa",
+"v": "Q57523",
+"v_label": "Tufuga Efi",
+"start": "2007-06-16T00:00:00Z",
+"start_prec": 11,
+"end": "2017-07-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q686",
+"s_label": "Vanuatu",
+"v": "Q32060530",
+"v_label": "Tallis Obed Moses",
+"start": "2017-07-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-07-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q686",
+"s_label": "Vanuatu",
+"v": "Q5398549",
+"v_label": "Esmon Saimon",
+"start": "2017-06-17T00:00:00Z",
+"start_prec": 11,
+"end": "2017-07-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q695",
+"s_label": "Palau",
+"v": "Q336285",
+"v_label": "Thomas Remengesau Jr.",
+"start": "2013-01-17T00:00:00Z",
+"start_prec": 11,
+"end": "2021-01-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q695",
+"s_label": "Palau",
+"v": "Q336285",
+"v_label": "Thomas Remengesau Jr.",
+"start": "2001-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "2009-01-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q697",
+"s_label": "Nauru",
+"v": "Q66765492",
+"v_label": "Lionel Aingimea",
+"start": "2019-08-27T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q697",
+"s_label": "Nauru",
+"v": "Q109781648",
+"v_label": "Russ J Kun",
+"start": "2022-09-29T00:00:00Z",
+"start_prec": 11,
+"end": "2023-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q697",
+"s_label": "Nauru",
+"v": "Q57543",
+"v_label": "Sprent Dabwido",
+"start": "2011-11-15T00:00:00Z",
+"start_prec": 11,
+"end": "2013-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q697",
+"s_label": "Nauru",
+"v": "Q563297",
+"v_label": "Baron Waqa",
+"start": "2013-06-11T00:00:00Z",
+"start_prec": 11,
+"end": "2019-08-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q702",
+"s_label": "Federated States of Micronesia",
+"v": "Q19921375",
+"v_label": "Peter M. Christian",
+"start": "2015-05-11T00:00:00Z",
+"start_prec": 11,
+"end": "2019-05-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q702",
+"s_label": "Federated States of Micronesia",
+"v": "Q63872093",
+"v_label": "David W. Panuelo",
+"start": "2019-05-11T00:00:00Z",
+"start_prec": 11,
+"end": "2023-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q709",
+"s_label": "Marshall Islands",
+"v": "Q12911",
+"v_label": "Christopher Loeak",
+"start": "2012-01-10T00:00:00Z",
+"start_prec": 11,
+"end": "2016-01-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q709",
+"s_label": "Marshall Islands",
+"v": "Q21968142",
+"v_label": "Casten Nemra",
+"start": "2016-01-11T00:00:00Z",
+"start_prec": 11,
+"end": "2016-01-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q965155",
+"v_label": "Teburoro Tito",
+"start": "1994-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "2003-03-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q4250160",
+"v_label": "Tion Otang",
+"start": "2003-03-28T00:00:00Z",
+"start_prec": 11,
+"end": "2003-07-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q1299331",
+"v_label": "Ieremia Tabai",
+"start": "1979-07-12T00:00:00Z",
+"start_prec": 11,
+"end": "1991-07-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q57456",
+"v_label": "Anote Tong",
+"start": "2003-07-10T00:00:00Z",
+"start_prec": 11,
+"end": "2016-03-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q2064179",
+"v_label": "Teatao Teannaki",
+"start": "1991-07-04T00:00:00Z",
+"start_prec": 11,
+"end": "1994-05-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q711",
+"s_label": "Mongolia",
+"v": "Q9122260",
+"v_label": "Khaltmaagiin Battulga",
+"start": "2017-07-10T00:00:00Z",
+"start_prec": 11,
+"end": "2021-06-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q711",
+"s_label": "Mongolia",
+"v": "Q57421",
+"v_label": "Tsakhiagiin Elbegdorj",
+"start": "2009-06-18T00:00:00Z",
+"start_prec": 11,
+"end": "2017-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q733",
+"s_label": "Paraguay",
+"v": "Q22695687",
+"v_label": "Santiago Peña",
+"start": "2023-04-30T00:00:00Z",
+"start_prec": 11,
+"end": "2026-11-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q734",
+"s_label": "Guyana",
+"v": "Q5230470",
+"v_label": "David A. Granger",
+"start": "2015-05-01T00:00:00Z",
+"start_prec": 11,
+"end": "2020-08-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q734",
+"s_label": "Guyana",
+"v": "Q57422",
+"v_label": "Donald Ramotar",
+"start": "2011-12-01T00:00:00Z",
+"start_prec": 11,
+"end": "2015-05-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q739",
+"s_label": "Colombia",
+"v": "Q704022",
+"v_label": "Gustavo Petro",
+"start": "2022-08-07T00:00:00Z",
+"start_prec": 11,
+"end": "2026-08-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q750",
+"s_label": "Bolivia",
+"v": "Q16149892",
+"v_label": "Luis Arce",
+"start": "2020-11-08T00:00:00Z",
+"start_prec": 11,
+"end": "2025-11-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q756617",
+"s_label": "Kingdom of Denmark",
+"v": "Q102139",
+"v_label": "Margrethe II of Denmark",
+"start": "1972-01-14T00:00:00Z",
+"start_prec": 11,
+"end": "2024-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q760",
+"s_label": "Saint Lucia",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1979-02-22T00:00:00Z",
+"start_prec": 11,
+"end": "2022-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q766",
+"s_label": "Jamaica",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1000",
+"s_label": "Gabon",
+"v": "Q57521",
+"v_label": "Ali Bongo Ondimba",
+"start": "2009-10-16T00:00:00Z",
+"start_prec": 11,
+"end": "2023-08-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1000",
+"s_label": "Gabon",
+"v": "Q299629",
+"v_label": "Léon M'ba",
+"start": "1961-02-12T00:00:00Z",
+"start_prec": 11,
+"end": "1967-11-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1000",
+"s_label": "Gabon",
+"v": "Q270645",
+"v_label": "Rose Francine Rogombe",
+"start": "2009-06-10T00:00:00Z",
+"start_prec": 11,
+"end": "2009-10-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1000",
+"s_label": "Gabon",
+"v": "Q172083",
+"v_label": "Omar Bongo",
+"start": "1967-12-02T00:00:00Z",
+"start_prec": 11,
+"end": "2009-06-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1005",
+"s_label": "The Gambia",
+"v": "Q57356",
+"v_label": "Yahya Jammeh",
+"start": "1994-07-22T00:00:00Z",
+"start_prec": 11,
+"end": "2017-01-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1007",
+"s_label": "Guinea-Bissau",
+"v": "Q57424",
+"v_label": "Manuel Serifo Nhamadjo",
+"start": "2012-05-11T00:00:00Z",
+"start_prec": 11,
+"end": "2014-06-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1007",
+"s_label": "Guinea-Bissau",
+"v": "Q16855164",
+"v_label": "Umaro Sissoco Embaló",
+"start": "2020-02-27T00:00:00Z",
+"start_prec": 11,
+"end": "2025-11-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1007",
+"s_label": "Guinea-Bissau",
+"v": "Q16908893",
+"v_label": "José Mário Vaz",
+"start": "2014-06-23T00:00:00Z",
+"start_prec": 11,
+"end": "2020-02-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1008",
+"s_label": "Ivory Coast",
+"v": "Q179242",
+"v_label": "Laurent Gbagbo",
+"start": "2000-10-26T00:00:00Z",
+"start_prec": 11,
+"end": "2011-04-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1009",
+"s_label": "Cameroon",
+"v": "Q298718",
+"v_label": "Ahmadou Ahidjo",
+"start": "1960-05-05T00:00:00Z",
+"start_prec": 11,
+"end": "1982-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1011",
+"s_label": "Cape Verde",
+"v": "Q336265",
+"v_label": "Antonio Mascarenhas Monteiro",
+"start": "1991-03-22T00:00:00Z",
+"start_prec": 11,
+"end": "2001-03-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1011",
+"s_label": "Cape Verde",
+"v": "Q107431",
+"v_label": "Pedro Pires",
+"start": "2001-03-22T00:00:00Z",
+"start_prec": 11,
+"end": "2011-09-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1011",
+"s_label": "Cape Verde",
+"v": "Q57517",
+"v_label": "Jorge Carlos Fonseca",
+"start": "2011-09-09T00:00:00Z",
+"start_prec": 11,
+"end": "2021-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1011",
+"s_label": "Cape Verde",
+"v": "Q298609",
+"v_label": "Aristides Pereira",
+"start": "1975-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "1991-03-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1013",
+"s_label": "Lesotho",
+"v": "Q57537",
+"v_label": "Letsie III of Lesotho",
+"start": "1990-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1995-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q1014",
+"s_label": "Liberia",
+"v": "Q173139",
+"v_label": "George Weah",
+"start": "2018-01-01T00:00:00Z",
+"start_prec": 10,
+"end": "2024-01-01T00:00:00Z",
+"end_prec": 10
+},
+{
+"s": "Q1019",
+"s_label": "Madagascar",
+"v": "Q15382355",
+"v_label": "Hery Rajaonarimampianina",
+"start": "2014-01-25T00:00:00Z",
+"start_prec": 11,
+"end": "2019-01-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1019",
+"s_label": "Madagascar",
+"v": "Q57363",
+"v_label": "Andry Rajoelina",
+"start": "2009-03-17T00:00:00Z",
+"start_prec": 11,
+"end": "2014-01-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q294969",
+"v_label": "Mohamed Ould Abdel Aziz",
+"start": "2009-08-05T00:00:00Z",
+"start_prec": 11,
+"end": "2019-08-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q345385",
+"v_label": "Moktar Ould Daddah",
+"start": "1960-11-28T00:00:00Z",
+"start_prec": 11,
+"end": "1978-07-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q294969",
+"v_label": "Mohamed Ould Abdel Aziz",
+"start": "2008-08-06T00:00:00Z",
+"start_prec": 11,
+"end": "2009-04-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q451521",
+"v_label": "Ely Ould Mohamed Vall",
+"start": "2005-08-03T00:00:00Z",
+"start_prec": 11,
+"end": "2007-04-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q313662",
+"v_label": "Maaouya Ould Sid'Ahmed Taya",
+"start": "1984-12-12T00:00:00Z",
+"start_prec": 11,
+"end": "2005-08-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q310203",
+"v_label": "Sidi Ould Cheikh Abdallahi",
+"start": "2007-04-19T00:00:00Z",
+"start_prec": 11,
+"end": "2008-08-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q642826",
+"v_label": "Mohamed Mahmoud Ould Louly",
+"start": "1979-06-03T00:00:00Z",
+"start_prec": 11,
+"end": "1980-01-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q779723",
+"v_label": "Mustafa Ould Salek",
+"start": "1978-07-10T00:00:00Z",
+"start_prec": 11,
+"end": "1979-06-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q2877629",
+"v_label": "Ba Mamadou Mbaré",
+"start": "2009-04-15T00:00:00Z",
+"start_prec": 11,
+"end": "2009-08-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q730612",
+"v_label": "Mohamed Khouna Ould Haidalla",
+"start": "1980-01-04T00:00:00Z",
+"start_prec": 11,
+"end": "1984-12-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1027",
+"s_label": "Mauritius",
+"v": "Q77311543",
+"v_label": "Prithvirajsing Roopun",
+"start": "2019-12-02T00:00:00Z",
+"start_prec": 11,
+"end": "2024-12-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1027",
+"s_label": "Mauritius",
+"v": "Q27662367",
+"v_label": "Barlen Vyapoory",
+"start": "2018-03-24T00:00:00Z",
+"start_prec": 11,
+"end": "2019-11-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1027",
+"s_label": "Mauritius",
+"v": "Q20022984",
+"v_label": "Ameenah Gurib-Fakim",
+"start": "2015-06-05T00:00:00Z",
+"start_prec": 11,
+"end": "2018-03-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1029",
+"s_label": "Mozambique",
+"v": "Q57392",
+"v_label": "Armando Guebuza",
+"start": "2005-02-02T00:00:00Z",
+"start_prec": 11,
+"end": "2015-01-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1029",
+"s_label": "Mozambique",
+"v": "Q208355",
+"v_label": "Joaquim Chissano",
+"start": "1990-12-01T00:00:00Z",
+"start_prec": 11,
+"end": "2005-02-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1029",
+"s_label": "Mozambique",
+"v": "Q5448556",
+"v_label": "Filipe Nyusi",
+"start": "2015-01-15T00:00:00Z",
+"start_prec": 11,
+"end": "2025-01-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1030",
+"s_label": "Namibia",
+"v": "Q1568274",
+"v_label": "Hage Geingob",
+"start": "2015-03-21T00:00:00Z",
+"start_prec": 11,
+"end": "2024-02-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1030",
+"s_label": "Namibia",
+"v": "Q57469",
+"v_label": "Hifikepunye Pohamba",
+"start": "2005-03-21T00:00:00Z",
+"start_prec": 11,
+"end": "2015-03-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1030",
+"s_label": "Namibia",
+"v": "Q287100",
+"v_label": "Nangolo Mbumba",
+"start": "2024-02-04T00:00:00Z",
+"start_prec": 11,
+"end": "2025-03-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1030",
+"s_label": "Namibia",
+"v": "Q154104",
+"v_label": "Sam Nujoma",
+"start": "1990-03-21T00:00:00Z",
+"start_prec": 11,
+"end": "2005-03-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1032",
+"s_label": "Niger",
+"v": "Q220227",
+"v_label": "Mamadou Tandja",
+"start": "1999-12-22T00:00:00Z",
+"start_prec": 11,
+"end": "2010-02-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1032",
+"s_label": "Niger",
+"v": "Q57482",
+"v_label": "Mahamadou Issoufou",
+"start": "2011-04-07T00:00:00Z",
+"start_prec": 11,
+"end": "2021-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1032",
+"s_label": "Niger",
+"v": "Q3318398",
+"v_label": "Mohamed Bazoum",
+"start": "2021-04-02T00:00:00Z",
+"start_prec": 11,
+"end": "2023-07-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1032",
+"s_label": "Niger",
+"v": "Q356835",
+"v_label": "Salou Djibo",
+"start": "2010-02-19T00:00:00Z",
+"start_prec": 11,
+"end": "2011-04-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1033",
+"s_label": "Nigeria",
+"v": "Q202006",
+"v_label": "Olusegun Obasanjo",
+"start": "1999-05-29T00:00:00Z",
+"start_prec": 11,
+"end": "2007-05-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1033",
+"s_label": "Nigeria",
+"v": "Q361567",
+"v_label": "Muhammadu Buhari",
+"start": "2015-05-29T00:00:00Z",
+"start_prec": 11,
+"end": "2023-05-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1033",
+"s_label": "Nigeria",
+"v": "Q104705",
+"v_label": "Umaru Musa Yar'Adua",
+"start": "2007-05-29T00:00:00Z",
+"start_prec": 11,
+"end": "2010-05-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1033",
+"s_label": "Nigeria",
+"v": "Q57380",
+"v_label": "Goodluck Jonathan",
+"start": "2010-05-06T00:00:00Z",
+"start_prec": 11,
+"end": "2015-05-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1041",
+"s_label": "Senegal",
+"v": "Q57438",
+"v_label": "Macky Sall",
+"start": "2012-04-01T00:00:00Z",
+"start_prec": 10,
+"end": "2024-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1042",
+"s_label": "Seychelles",
+"v": "Q1568174",
+"v_label": "Wavel Ramkalawan",
+"start": "2020-10-26T00:00:00Z",
+"start_prec": 11,
+"end": "2025-10-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1044",
+"s_label": "Sierra Leone",
+"v": "Q57460",
+"v_label": "Ernest Bai Koroma",
+"start": "2007-09-17T00:00:00Z",
+"start_prec": 11,
+"end": "2018-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1045",
+"s_label": "Somalia",
+"v": "Q558575",
+"v_label": "Mohamed Abdullahi Mohamed",
+"start": "2017-02-08T00:00:00Z",
+"start_prec": 11,
+"end": "2022-05-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1049",
+"s_label": "Sudan",
+"v": "Q22949078",
+"v_label": "Ahmed Awad Ibn Auf",
+"start": "2019-04-11T00:00:00Z",
+"start_prec": 11,
+"end": "2019-04-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1049",
+"s_label": "Sudan",
+"v": "Q57265",
+"v_label": "Omar al-Bashir",
+"start": "1989-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "2019-04-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q114",
+"s_label": "Kenya",
+"v": "Q196070",
+"v_label": "Uhuru Kenyatta",
+"start": "2013-04-09T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q117",
+"s_label": "Ghana",
+"v": "Q718601",
+"v_label": "Nana Akufo-Addo",
+"start": "2017-01-01T00:00:00Z",
+"start_prec": 10,
+"end": "2025-01-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q117",
+"s_label": "Ghana",
+"v": "Q50678",
+"v_label": "John Mahama",
+"start": "2012-07-24T00:00:00Z",
+"start_prec": 11,
+"end": "2017-01-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q123004",
+"v_label": "Behgjet Pacolli",
+"start": "2011-02-22T00:00:00Z",
+"start_prec": 11,
+"end": "2011-03-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q193148",
+"v_label": "Fatmir Sejdiu",
+"start": "2008-02-17T00:00:00Z",
+"start_prec": 11,
+"end": "2010-09-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q13047644",
+"v_label": "Vjosa Osmani",
+"start": "2021-04-04T00:00:00Z",
+"start_prec": 11,
+"end": "2026-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q57509",
+"v_label": "Atifete Jahjaga",
+"start": "2011-04-07T00:00:00Z",
+"start_prec": 11,
+"end": "2016-04-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q57634",
+"v_label": "Hashim Thaçi",
+"start": "2016-04-07T00:00:00Z",
+"start_prec": 11,
+"end": "2020-11-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q2124",
+"v_label": "Valéry Giscard d'Estaing",
+"start": "1974-05-27T00:00:00Z",
+"start_prec": 11,
+"end": "1981-05-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q158768",
+"v_label": "René Coty",
+"start": "1954-01-16T00:00:00Z",
+"start_prec": 11,
+"end": "1959-01-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q2105",
+"v_label": null,
+"start": "1995-05-17T00:00:00Z",
+"start_prec": 11,
+"end": "2007-05-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q12950",
+"v_label": "Alain Poher",
+"start": "1969-04-28T00:00:00Z",
+"start_prec": 11,
+"end": "1969-06-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q2038",
+"v_label": "François Mitterrand",
+"start": "1981-05-21T00:00:00Z",
+"start_prec": 11,
+"end": "1995-05-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q329",
+"v_label": "Nicolas Sarkozy",
+"start": "2007-05-16T00:00:00Z",
+"start_prec": 11,
+"end": "2012-05-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q158772",
+"v_label": "Vincent Auriol",
+"start": "1947-01-16T00:00:00Z",
+"start_prec": 11,
+"end": "1954-01-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q157",
+"v_label": "François Hollande",
+"start": "2012-05-15T00:00:00Z",
+"start_prec": 11,
+"end": "2017-05-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q2185",
+"v_label": "Georges Pompidou",
+"start": "1969-06-20T00:00:00Z",
+"start_prec": 11,
+"end": "1974-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q12950",
+"v_label": "Alain Poher",
+"start": "1974-04-02T00:00:00Z",
+"start_prec": 11,
+"end": "1974-05-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q2042",
+"v_label": "Charles de Gaulle",
+"start": "1959-01-08T00:00:00Z",
+"start_prec": 11,
+"end": "1969-04-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q145",
+"s_label": "United Kingdom",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q145",
+"s_label": "United Kingdom",
+"v": "Q590227",
+"v_label": "Edward VIII",
+"start": "1936-01-20T00:00:00Z",
+"start_prec": 11,
+"end": "1936-12-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q145",
+"s_label": "United Kingdom",
+"v": "Q280856",
+"v_label": "George VI",
+"start": "1936-12-11T00:00:00Z",
+"start_prec": 11,
+"end": "1952-02-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q15029",
+"v_label": "Hu Jintao",
+"start": "2003-03-15T00:00:00Z",
+"start_prec": 11,
+"end": "2013-03-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q968038",
+"v_label": "Dong Biwu",
+"start": "1968-10-31T00:00:00Z",
+"start_prec": 11,
+"end": "1975-01-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q17132",
+"v_label": "Soong Ching-ling",
+"start": "1968-10-31T00:00:00Z",
+"start_prec": 11,
+"end": "1975-01-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q16597",
+"v_label": "Jiang Zemin",
+"start": "1993-03-27T00:00:00Z",
+"start_prec": 11,
+"end": "2003-03-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q377935",
+"v_label": "Yang Shangkun",
+"start": "1988-04-08T00:00:00Z",
+"start_prec": 11,
+"end": "1993-03-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q22513",
+"v_label": "Zhu De",
+"start": "1975-01-17T00:00:00Z",
+"start_prec": 11,
+"end": "1976-07-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q17132",
+"v_label": "Soong Ching-ling",
+"start": "1976-07-06T00:00:00Z",
+"start_prec": 11,
+"end": "1978-03-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q5816",
+"v_label": "Mao Zedong",
+"start": "1949-10-01T00:00:00Z",
+"start_prec": 11,
+"end": "1959-04-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q311413",
+"v_label": "Li Xiannian",
+"start": "1983-06-18T00:00:00Z",
+"start_prec": 11,
+"end": "1988-04-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q504372",
+"v_label": "Ye Jianying",
+"start": "1978-03-05T00:00:00Z",
+"start_prec": 11,
+"end": "1983-06-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q16988",
+"v_label": "Liu Shaoqi",
+"start": "1959-04-27T00:00:00Z",
+"start_prec": 11,
+"end": "1968-10-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q463533",
+"v_label": "Michel Temer",
+"start": "2016-08-31T00:00:00Z",
+"start_prec": 11,
+"end": "2019-01-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q37181",
+"v_label": "Luiz Inácio Lula da Silva",
+"start": "2003-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "2010-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q485946",
+"v_label": "Itamar Franco",
+"start": "1992-12-29T00:00:00Z",
+"start_prec": 11,
+"end": "1994-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q230578",
+"v_label": "Fernando Henrique Cardoso",
+"start": "1995-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "2002-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q236503",
+"v_label": "Fernando Collor",
+"start": "1990-03-15T00:00:00Z",
+"start_prec": 11,
+"end": "1992-10-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q40722",
+"v_label": "Dilma Rousseff",
+"start": "2011-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "2016-08-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q10304982",
+"v_label": "Jair Bolsonaro",
+"start": "2019-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "2023-01-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q159",
+"s_label": "Russia",
+"v": "Q7747",
+"v_label": "Vladimir Putin",
+"start": "2000-05-07T00:00:00Z",
+"start_prec": 11,
+"end": "2008-05-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q159",
+"s_label": "Russia",
+"v": "Q23530",
+"v_label": "Dmitry Medvedev",
+"start": "2008-05-07T00:00:00Z",
+"start_prec": 11,
+"end": "2012-05-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q159",
+"s_label": "Russia",
+"v": "Q34453",
+"v_label": "Boris Yeltsin",
+"start": "1991-07-10T00:00:00Z",
+"start_prec": 11,
+"end": "1999-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q269412",
+"v_label": "George V",
+"start": "1910-05-06T00:00:00Z",
+"start_prec": 11,
+"end": "1936-01-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q20875",
+"v_label": "Edward VII",
+"start": "1901-01-22T00:00:00Z",
+"start_prec": 11,
+"end": "1910-05-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q9439",
+"v_label": "Victoria",
+"start": "1867-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1901-01-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q280856",
+"v_label": "George VI",
+"start": "1936-12-11T00:00:00Z",
+"start_prec": 11,
+"end": "1952-02-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q590227",
+"v_label": "Edward VIII",
+"start": "1936-01-20T00:00:00Z",
+"start_prec": 11,
+"end": "1936-12-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q9682",
+"v_label": "Elizabeth II",
+"start": "1952-02-06T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q17",
+"s_label": "Japan",
+"v": "Q37979",
+"v_label": "Akihito",
+"start": "1989-01-07T00:00:00Z",
+"start_prec": 11,
+"end": "2019-05-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2594",
+"v_label": null,
+"start": "1949-09-12T00:00:00Z",
+"start_prec": 11,
+"end": "1959-09-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2538",
+"v_label": "Joachim Gauck",
+"start": "2012-03-18T00:00:00Z",
+"start_prec": 11,
+"end": "2017-03-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2582",
+"v_label": "Heinrich Lübke",
+"start": "1959-09-13T00:00:00Z",
+"start_prec": 11,
+"end": "1969-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2567",
+"v_label": "Richard von Weizsäcker",
+"start": "1984-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1994-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2551",
+"v_label": "Johannes Rau",
+"start": "1999-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "2004-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2540",
+"v_label": "Christian Wulff",
+"start": "2010-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "2012-02-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2542",
+"v_label": "Horst Köhler",
+"start": "2004-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "2010-05-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2573",
+"v_label": "Gustav Heinemann",
+"start": "1969-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1974-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2571",
+"v_label": "Walter Scheel",
+"start": "1974-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1979-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2569",
+"v_label": "Karl Carstens",
+"start": "1979-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1984-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q2563",
+"v_label": "Roman Herzog",
+"start": "1994-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1999-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q189",
+"s_label": "Iceland",
+"v": "Q24045706",
+"v_label": "Guðni Jóhannesson",
+"start": "2016-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-07-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q189",
+"s_label": "Iceland",
+"v": "Q57284",
+"v_label": "Ólafur Ragnar Grímsson",
+"start": "1996-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "2016-07-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q12358575",
+"v_label": "Alar Karis",
+"start": "2021-10-11T00:00:00Z",
+"start_prec": 11,
+"end": "2026-10-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q153149",
+"v_label": "Lennart Meri",
+"start": "1992-10-06T00:00:00Z",
+"start_prec": 11,
+"end": "2001-10-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q194000",
+"v_label": "Arnold Rüütel",
+"start": "2001-10-08T00:00:00Z",
+"start_prec": 11,
+"end": "2006-10-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q12366816",
+"v_label": "Kersti Kaljulaid",
+"start": "2016-10-10T00:00:00Z",
+"start_prec": 11,
+"end": "2021-10-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q299114",
+"v_label": "Konstantin Päts",
+"start": "1938-04-24T00:00:00Z",
+"start_prec": 11,
+"end": "1940-07-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q57289",
+"v_label": "Toomas Hendrik Ilves",
+"start": "2006-10-09T00:00:00Z",
+"start_prec": 11,
+"end": "2016-10-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q20",
+"s_label": "Norway",
+"v": "Q57287",
+"v_label": "Harald V of Norway",
+"start": "1991-01-17T00:00:00Z",
+"start_prec": 11,
+"end": "2026-08-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q20",
+"s_label": "Norway",
+"v": "Q154912",
+"v_label": "Olav V of Norway",
+"start": "1957-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "1991-01-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q20",
+"s_label": "Norway",
+"v": "Q154927",
+"v_label": "Haakon VII of Norway",
+"start": "1905-11-18T00:00:00Z",
+"start_prec": 11,
+"end": "1957-09-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q211",
+"s_label": "Latvia",
+"v": "Q2416022",
+"v_label": "Raimonds Vējonis",
+"start": "2015-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2019-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q211",
+"s_label": "Latvia",
+"v": "Q348043",
+"v_label": "Egils Levits",
+"start": "2019-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2023-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q211",
+"s_label": "Latvia",
+"v": "Q57506",
+"v_label": "Andris Bērziņš",
+"start": "2011-07-08T00:00:00Z",
+"start_prec": 11,
+"end": "2015-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q1459658",
+"v_label": "Viktor Yanukovych",
+"start": "2010-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "2014-02-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q58077",
+"v_label": "Petro Poroshenko",
+"start": "2014-06-07T00:00:00Z",
+"start_prec": 11,
+"end": "2019-05-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q189732",
+"v_label": "Leonid Kravchuk",
+"start": "1991-12-05T00:00:00Z",
+"start_prec": 11,
+"end": "1994-07-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q1459699",
+"v_label": "Viktor Yushchenko",
+"start": "2005-01-23T00:00:00Z",
+"start_prec": 11,
+"end": "2010-02-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q15850",
+"v_label": "Oleksandr Turchynov",
+"start": "2014-02-22T00:00:00Z",
+"start_prec": 11,
+"end": "2014-06-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q629702",
+"v_label": "Leonid Kuchma",
+"start": "1994-07-19T00:00:00Z",
+"start_prec": 11,
+"end": "2005-01-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q213",
+"s_label": "Czech Republic",
+"v": "Q29032",
+"v_label": "Miloš Zeman",
+"start": "2013-03-08T00:00:00Z",
+"start_prec": 11,
+"end": "2023-03-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q213",
+"s_label": "Czech Republic",
+"v": "Q36233",
+"v_label": "Václav Havel",
+"start": "1993-02-02T00:00:00Z",
+"start_prec": 11,
+"end": "2003-02-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q213",
+"s_label": "Czech Republic",
+"v": "Q57434",
+"v_label": "Václav Klaus",
+"start": "2003-03-07T00:00:00Z",
+"start_prec": 11,
+"end": "2013-03-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q356990",
+"v_label": "Michal Kováč",
+"start": "1993-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "1998-03-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q12762303",
+"v_label": "Andrej Kiska",
+"start": "2014-06-15T00:00:00Z",
+"start_prec": 11,
+"end": "2019-06-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q163813",
+"v_label": "Rudolf Schuster",
+"start": "1999-06-15T00:00:00Z",
+"start_prec": 11,
+"end": "2004-06-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q57295",
+"v_label": "Ivan Gašparovič",
+"start": "2004-06-15T00:00:00Z",
+"start_prec": 11,
+"end": "2014-06-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q26273268",
+"v_label": "Zuzana Čaputová",
+"start": "2019-06-15T00:00:00Z",
+"start_prec": 11,
+"end": "2024-06-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q215",
+"s_label": "Slovenia",
+"v": "Q171228",
+"v_label": "Janez Drnovšek",
+"start": "2002-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2007-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q215",
+"s_label": "Slovenia",
+"v": "Q194443",
+"v_label": "Milan Kučan",
+"start": "1992-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2002-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q215",
+"s_label": "Slovenia",
+"v": "Q206471",
+"v_label": "Borut Pahor",
+"start": "2012-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2022-12-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q215",
+"s_label": "Slovenia",
+"v": "Q57329",
+"v_label": "Danilo Türk",
+"start": "2007-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2012-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q4164146",
+"v_label": "Igor Dodon",
+"start": "2016-12-23T00:00:00Z",
+"start_prec": 11,
+"end": "2020-12-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q57478",
+"v_label": "Nicolae Timofti",
+"start": "2012-03-23T00:00:00Z",
+"start_prec": 11,
+"end": "2016-12-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q347679",
+"v_label": "Mircea Snegur",
+"start": "1990-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1997-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q355874",
+"v_label": "Petru Lucinschi",
+"start": "1997-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2001-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q189435",
+"v_label": "Vladimir Voronin",
+"start": "2001-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2009-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q189575",
+"v_label": "Ion Iliescu",
+"start": "1990-05-20T00:00:00Z",
+"start_prec": 11,
+"end": "1996-11-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q57146",
+"v_label": "Carol I of Romania",
+"start": "1881-05-22T00:00:00Z",
+"start_prec": 11,
+"end": "1914-10-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q294832",
+"v_label": "Alexandru Ioan Cuza",
+"start": "1862-02-05T00:00:00Z",
+"start_prec": 11,
+"end": "1866-03-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q930013",
+"v_label": "Michael I of Romania",
+"start": "1940-09-06T00:00:00Z",
+"start_prec": 11,
+"end": "1947-12-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q18538164",
+"v_label": "Ilie Bolojan",
+"start": "2025-02-12T00:00:00Z",
+"start_prec": 11,
+"end": "2025-05-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q336218",
+"v_label": "Nicéphore Soglo",
+"start": "1991-04-04T00:00:00Z",
+"start_prec": 11,
+"end": "1996-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q206719",
+"v_label": "Mathieu Kérékou",
+"start": "1996-04-04T00:00:00Z",
+"start_prec": 11,
+"end": "2006-04-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q29196",
+"v_label": "Thomas Boni Yayi",
+"start": "2006-04-06T00:00:00Z",
+"start_prec": 11,
+"end": "2016-04-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q136408471",
+"v_label": "Ágnes Forsthoffer",
+"start": "2026-06-20T00:00:00Z",
+"start_prec": 11,
+"end": "2026-08-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q61604",
+"v_label": null,
+"start": "2010-06-01T00:00:00Z",
+"start_prec": 11,
+"end": "2010-06-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q44612",
+"v_label": "Horst Seehofer",
+"start": "2012-02-18T00:00:00Z",
+"start_prec": 11,
+"end": "2012-03-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q75808",
+"v_label": "Karl Arnold",
+"start": "1949-09-07T00:00:00Z",
+"start_prec": 11,
+"end": "1949-09-11T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q218435",
+"v_label": "Zviad Gamsakhurdia",
+"start": "1991-04-14T00:00:00Z",
+"start_prec": 11,
+"end": "1992-01-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q151929",
+"v_label": "Eduard Shevardnadze",
+"start": "1992-03-10T00:00:00Z",
+"start_prec": 11,
+"end": "1995-11-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q151929",
+"v_label": "Eduard Shevardnadze",
+"start": "1995-11-26T00:00:00Z",
+"start_prec": 11,
+"end": "2003-11-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q229493",
+"v_label": "Nino Burjanadze",
+"start": "2003-11-23T00:00:00Z",
+"start_prec": 11,
+"end": "2004-01-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q43330",
+"v_label": "Mikheil Saakashvili",
+"start": "2004-01-25T00:00:00Z",
+"start_prec": 11,
+"end": "2007-11-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q229493",
+"v_label": "Nino Burjanadze",
+"start": "2007-11-25T00:00:00Z",
+"start_prec": 11,
+"end": "2008-01-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q43330",
+"v_label": "Mikheil Saakashvili",
+"start": "2008-01-20T00:00:00Z",
+"start_prec": 11,
+"end": "2013-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q13107337",
+"v_label": "Giorgi Marghvilashvili",
+"start": "2013-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2018-12-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q272416",
+"v_label": "Salome Zourabichvili",
+"start": "2018-12-16T00:00:00Z",
+"start_prec": 11,
+"end": "2024-12-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q26776",
+"v_label": "Momčilo Krajišnik",
+"start": "1996-10-05T00:00:00Z",
+"start_prec": 11,
+"end": "1998-10-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q4808727",
+"v_label": "Živko Radišić",
+"start": "1998-10-13T00:00:00Z",
+"start_prec": 11,
+"end": "2002-10-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q3437194",
+"v_label": "Krešimir Zubak",
+"start": "1996-10-05T00:00:00Z",
+"start_prec": 11,
+"end": "1998-10-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q355737",
+"v_label": "Ante Jelavić",
+"start": "1998-10-13T00:00:00Z",
+"start_prec": 11,
+"end": "2001-03-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q27999462",
+"v_label": "Halid Genjac",
+"start": "2000-10-14T00:00:00Z",
+"start_prec": 11,
+"end": "2001-03-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q4891938",
+"v_label": "Beriz Belkić",
+"start": "2001-03-30T00:00:00Z",
+"start_prec": 11,
+"end": "2002-10-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q361173",
+"v_label": "Sulejman Tihić",
+"start": "2002-10-28T00:00:00Z",
+"start_prec": 11,
+"end": "2006-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q2665070",
+"v_label": "Jozo Križanović",
+"start": "2001-03-30T00:00:00Z",
+"start_prec": 11,
+"end": "2002-10-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q2444338",
+"v_label": "Mirko Šarović",
+"start": "2002-10-28T00:00:00Z",
+"start_prec": 11,
+"end": "2003-04-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q470649",
+"v_label": "Borislav Paravac",
+"start": "2003-04-10T00:00:00Z",
+"start_prec": 11,
+"end": "2006-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q560051",
+"v_label": "Ivo Miro Jović",
+"start": "2005-05-09T00:00:00Z",
+"start_prec": 11,
+"end": "2006-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q944643",
+"v_label": "Mladen Ivanić",
+"start": "2014-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2018-11-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q57381",
+"v_label": "Haris Silajdžić",
+"start": "2006-11-06T00:00:00Z",
+"start_prec": 11,
+"end": "2010-11-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q335688",
+"v_label": "Milorad Dodik",
+"start": "2018-11-20T00:00:00Z",
+"start_prec": 11,
+"end": "2022-11-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q20525169",
+"v_label": "Šefik Džaferović",
+"start": "2018-11-20T00:00:00Z",
+"start_prec": 11,
+"end": "2022-11-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q183848",
+"v_label": "Alija Izetbegović",
+"start": "1998-10-13T00:00:00Z",
+"start_prec": 11,
+"end": "2000-10-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q559756",
+"v_label": "Dragan Čović",
+"start": "2014-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2018-11-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q310136",
+"v_label": "Nebojša Radmanović",
+"start": "2010-11-10T00:00:00Z",
+"start_prec": 11,
+"end": "2014-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q312355",
+"v_label": "Bakir Izetbegović",
+"start": "2014-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2018-11-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q297825",
+"v_label": "Željko Komšić",
+"start": "2018-11-20T00:00:00Z",
+"start_prec": 11,
+"end": "2022-11-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q297825",
+"v_label": "Željko Komšić",
+"start": "2010-11-10T00:00:00Z",
+"start_prec": 11,
+"end": "2014-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q183848",
+"v_label": "Alija Izetbegović",
+"start": "1996-10-05T00:00:00Z",
+"start_prec": 11,
+"end": "1998-10-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q559756",
+"v_label": "Dragan Čović",
+"start": "2002-10-28T00:00:00Z",
+"start_prec": 11,
+"end": "2005-03-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q312355",
+"v_label": "Bakir Izetbegović",
+"start": "2010-11-10T00:00:00Z",
+"start_prec": 11,
+"end": "2014-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q310136",
+"v_label": "Nebojša Radmanović",
+"start": "2006-11-06T00:00:00Z",
+"start_prec": 11,
+"end": "2010-11-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q297825",
+"v_label": "Željko Komšić",
+"start": "2006-11-06T00:00:00Z",
+"start_prec": 11,
+"end": "2010-11-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q77",
+"s_label": "Uruguay",
+"v": "Q6800406",
+"v_label": "Luis Lacalle Pou",
+"start": "2020-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "2025-03-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q171684",
+"v_label": "Syngman Rhee",
+"start": "1948-07-24T00:00:00Z",
+"start_prec": 11,
+"end": "1960-04-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q313350",
+"v_label": "Choi Kyu-hah",
+"start": "1979-12-26T00:00:00Z",
+"start_prec": 11,
+"end": "1980-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q14362",
+"v_label": "Chun Doo-hwan",
+"start": "1980-08-27T00:00:00Z",
+"start_prec": 11,
+"end": "1988-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q14356",
+"v_label": "Park Chung-hee",
+"start": "1963-12-17T00:00:00Z",
+"start_prec": 11,
+"end": "1979-10-26T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q165210",
+"v_label": "Kim Young-sam",
+"start": "1993-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "1998-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q45785",
+"v_label": "Kim Dae-jung",
+"start": "1998-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "2003-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q21001",
+"v_label": "Moon Jae-in",
+"start": "2017-05-10T00:00:00Z",
+"start_prec": 11,
+"end": "2022-05-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q14345",
+"v_label": "Roh Moo-hyun",
+"start": "2003-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "2008-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q16090635",
+"v_label": "Yoon Suk Yeol",
+"start": "2022-05-10T00:00:00Z",
+"start_prec": 11,
+"end": "2025-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q152265",
+"v_label": "Mohammed Zahir Shah",
+"start": "1933-11-08T00:00:00Z",
+"start_prec": 11,
+"end": "1973-07-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q188667",
+"v_label": "Burhanuddin Rabbani",
+"start": "2001-11-16T00:00:00Z",
+"start_prec": 11,
+"end": "2001-12-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q207728",
+"v_label": "Mohammad Najibullah",
+"start": "1987-11-30T00:00:00Z",
+"start_prec": 11,
+"end": "1992-04-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q473247",
+"v_label": "Habibullāh Kalakāni",
+"start": "1929-01-17T00:00:00Z",
+"start_prec": 11,
+"end": "1929-10-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q355610",
+"v_label": "Mohammed Nadir Shah",
+"start": "1929-10-16T00:00:00Z",
+"start_prec": 11,
+"end": "1929-10-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q153620",
+"v_label": "Amanullah Khan",
+"start": "1926-06-09T00:00:00Z",
+"start_prec": 11,
+"end": "1929-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q172388",
+"v_label": "Ashraf Ghani",
+"start": "2014-09-29T00:00:00Z",
+"start_prec": 11,
+"end": "2021-08-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q471037",
+"v_label": "Inayatullah Khan",
+"start": "1929-01-14T00:00:00Z",
+"start_prec": 11,
+"end": "1929-01-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q310247",
+"v_label": "Mohammed Daoud Khan",
+"start": "1973-07-17T00:00:00Z",
+"start_prec": 11,
+"end": "1978-04-27T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q57485",
+"v_label": "Zillur Rahman",
+"start": "2009-02-12T00:00:00Z",
+"start_prec": 11,
+"end": "2013-03-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q3246667",
+"v_label": "Abdul Hamid",
+"start": "2013-04-14T00:00:00Z",
+"start_prec": 11,
+"end": "2023-04-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q191375",
+"v_label": "Sheikh Mujibur Rahman",
+"start": "1971-04-17T00:00:00Z",
+"start_prec": 11,
+"end": "1972-01-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q3346340",
+"v_label": "Syed Nazrul Islam",
+"start": "1971-04-17T00:00:00Z",
+"start_prec": 11,
+"end": "1972-01-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q116763154",
+"v_label": "Mohammad Shahabuddin",
+"start": "2023-04-24T00:00:00Z",
+"start_prec": 11,
+"end": "2026-07-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q912",
+"s_label": "Mali",
+"v": "Q324108",
+"v_label": "Ibrahim Boubacar Keïta",
+"start": "2013-09-04T00:00:00Z",
+"start_prec": 11,
+"end": "2020-08-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q912",
+"s_label": "Mali",
+"v": "Q99522144",
+"v_label": "Bah Ndaw",
+"start": "2020-09-25T00:00:00Z",
+"start_prec": 11,
+"end": "2021-05-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q917",
+"s_label": "Bhutan",
+"v": "Q200273",
+"v_label": "Jigme Singye Wangchuck",
+"start": "1972-07-01T00:00:00Z",
+"start_prec": 10,
+"end": "2008-11-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q1464",
+"v_label": "Benigno Aquino III",
+"start": "2010-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "2016-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q123665",
+"v_label": "Gloria Macapagal Arroyo",
+"start": "2001-01-20T00:00:00Z",
+"start_prec": 11,
+"end": "2010-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q223419",
+"v_label": "Manuel Roxas",
+"start": "1946-05-28T00:00:00Z",
+"start_prec": 11,
+"end": "1948-04-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q212733",
+"v_label": "Joseph Estrada",
+"start": "1998-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "2001-01-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q117096",
+"v_label": "Ramon Magsaysay",
+"start": "1953-12-30T00:00:00Z",
+"start_prec": 11,
+"end": "1957-03-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q188939",
+"v_label": "Emilio Aguinaldo",
+"start": "1899-01-23T00:00:00Z",
+"start_prec": 11,
+"end": "1901-03-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q319950",
+"v_label": "Sergio Osmeña",
+"start": "1944-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "1946-05-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q319943",
+"v_label": "Elpidio Quirino",
+"start": "1948-04-17T00:00:00Z",
+"start_prec": 11,
+"end": "1953-12-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q312539",
+"v_label": "Diosdado Macapagal",
+"start": "1961-12-30T00:00:00Z",
+"start_prec": 11,
+"end": "1965-12-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q1480",
+"v_label": "Corazon Aquino",
+"start": "1986-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "1992-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q319939",
+"v_label": "Carlos P. Garcia",
+"start": "1957-03-18T00:00:00Z",
+"start_prec": 11,
+"end": "1961-12-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q215351",
+"v_label": "Fidel Ramos",
+"start": "1992-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "1998-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q457786",
+"v_label": "Rodrigo Duterte",
+"start": "2016-06-30T00:00:00Z",
+"start_prec": 11,
+"end": "2022-06-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q1463",
+"v_label": "Ferdinand Marcos",
+"start": "1965-12-30T00:00:00Z",
+"start_prec": 11,
+"end": "1986-02-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q360113",
+"v_label": "José Paciano Laurel",
+"start": "1943-10-14T00:00:00Z",
+"start_prec": 11,
+"end": "1945-08-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q1503",
+"v_label": "Manuel L. Quezon",
+"start": "1935-11-25T00:00:00Z",
+"start_prec": 11,
+"end": "1944-08-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q929",
+"s_label": "Central African Republic",
+"v": "Q15633683",
+"v_label": "Catherine Samba-Panza",
+"start": "2014-01-23T00:00:00Z",
+"start_prec": 11,
+"end": "2016-03-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q945",
+"s_label": "Togo",
+"v": "Q4414",
+"v_label": "Faure Essozimna Gnassingbé",
+"start": "2005-05-04T00:00:00Z",
+"start_prec": 11,
+"end": "2025-05-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q3318530",
+"v_label": "Mohamed Ennaceur",
+"start": "2019-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "2019-10-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q152369",
+"v_label": "Fouad Mebazaa",
+"start": "2011-01-15T00:00:00Z",
+"start_prec": 11,
+"end": "2011-12-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q4715",
+"v_label": "Moncef Marzouki",
+"start": "2011-12-13T00:00:00Z",
+"start_prec": 11,
+"end": "2014-12-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q313539",
+"v_label": "Beji Caid Essebsi",
+"start": "2014-12-31T00:00:00Z",
+"start_prec": 11,
+"end": "2019-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q643348",
+"v_label": "Habib Bourguiba",
+"start": "1957-07-25T00:00:00Z",
+"start_prec": 11,
+"end": "1987-11-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q204487",
+"v_label": "Zine El Abidine Ben Ali",
+"start": "1987-11-07T00:00:00Z",
+"start_prec": 11,
+"end": "2011-01-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q943661",
+"v_label": "Muhammad VIII of Tunisia",
+"start": "1956-03-20T00:00:00Z",
+"start_prec": 11,
+"end": "1957-07-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q217500",
+"v_label": "Rupiah Banda",
+"start": "2008-06-29T00:00:00Z",
+"start_prec": 11,
+"end": "2011-09-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q18352991",
+"v_label": "Edgar Lungu",
+"start": "2015-01-25T00:00:00Z",
+"start_prec": 11,
+"end": "2021-08-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q105480",
+"v_label": "Kenneth Kaunda",
+"start": "1964-10-24T00:00:00Z",
+"start_prec": 11,
+"end": "1991-11-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q299173",
+"v_label": "Michael Sata",
+"start": "2011-09-23T00:00:00Z",
+"start_prec": 11,
+"end": "2014-10-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q297057",
+"v_label": "Frederick Chiluba",
+"start": "1991-11-02T00:00:00Z",
+"start_prec": 11,
+"end": "2002-01-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q212058",
+"v_label": "Levy Mwanawasa",
+"start": "2002-01-02T00:00:00Z",
+"start_prec": 11,
+"end": "2008-08-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q153986",
+"v_label": "Guy Scott",
+"start": "2014-10-29T00:00:00Z",
+"start_prec": 11,
+"end": "2015-01-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q16669148",
+"v_label": "Patrice Talon",
+"start": "2016-04-06T00:00:00Z",
+"start_prec": 11,
+"end": "2026-05-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q963",
+"s_label": "Botswana",
+"v": "Q18618891",
+"v_label": "Mokgweetsi Masisi",
+"start": "2018-04-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-11-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q16105972",
+"v_label": "Michel Kafando",
+"start": "2014-11-18T00:00:00Z",
+"start_prec": 11,
+"end": "2015-12-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q57324",
+"v_label": "Blaise Compaoré",
+"start": "1987-10-15T00:00:00Z",
+"start_prec": 11,
+"end": "2014-10-31T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q442765",
+"v_label": "Maurice Yaméogo",
+"start": "1959-12-11T00:00:00Z",
+"start_prec": 11,
+"end": "1966-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q599988",
+"v_label": "Roch Marc Christian Kaboré",
+"start": "2015-12-29T00:00:00Z",
+"start_prec": 11,
+"end": "2022-01-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q110666454",
+"v_label": "Paul-Henri Sandaogo Damiba",
+"start": "2022-01-23T00:00:00Z",
+"start_prec": 11,
+"end": "2022-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q202155",
+"v_label": "Thomas Sankara",
+"start": "1983-08-04T00:00:00Z",
+"start_prec": 11,
+"end": "1987-10-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q967",
+"s_label": "Burundi",
+"v": "Q16873213",
+"v_label": "Pascal Nyabenda",
+"start": "2020-06-10T00:00:00Z",
+"start_prec": 11,
+"end": "2020-06-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q372164",
+"v_label": "Francisco S. Carvajal",
+"start": "1914-07-15T00:00:00Z",
+"start_prec": 11,
+"end": "1914-08-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315615",
+"v_label": "Miguel Alemán Valdés",
+"start": "1946-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1952-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315633",
+"v_label": null,
+"start": "1988-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1994-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q115328",
+"v_label": "Abelardo L. Rodríguez",
+"start": "1932-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1934-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q216766",
+"v_label": "Francisco I. Madero",
+"start": "1911-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1913-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q335533",
+"v_label": "Adolfo López Mateos",
+"start": "1958-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1964-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q313122",
+"v_label": null,
+"start": "1917-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1920-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q298149",
+"v_label": null,
+"start": "1994-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2000-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q317681",
+"v_label": "Luis Echeverría",
+"start": "1970-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1976-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315066",
+"v_label": "Plutarco Elías Calles",
+"start": "1924-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1928-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q296718",
+"v_label": "Lázaro Cárdenas segundo",
+"start": "1934-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1940-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315626",
+"v_label": "Manuel Ávila Camacho",
+"start": "1940-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1946-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q455683",
+"v_label": "Pascual Ortiz Rubio",
+"start": "1930-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1932-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q296691",
+"v_label": null,
+"start": "1982-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1988-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q380982",
+"v_label": "Emilio Portes Gil",
+"start": "1928-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1930-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q318508",
+"v_label": null,
+"start": "2018-12-01T00:00:00Z",
+"start_prec": 11,
+"end": "2024-09-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q296741",
+"v_label": null,
+"start": "2012-12-01T00:00:00Z",
+"start_prec": 11,
+"end": "2018-12-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q327920",
+"v_label": "Adolfo Ruiz Cortines",
+"start": "1952-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1958-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q217498",
+"v_label": "Álvaro Obregón",
+"start": "1920-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1924-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q137865",
+"v_label": "Adolfo de la Huerta",
+"start": "1920-06-01T00:00:00Z",
+"start_prec": 11,
+"end": "1920-11-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315637",
+"v_label": "Gustavo Díaz-Ordaz",
+"start": "1964-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1970-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q315613",
+"v_label": "José López Portillo",
+"start": "1976-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "1982-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q190572",
+"v_label": "Vicente Fox",
+"start": "2000-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2006-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q974",
+"s_label": "Democratic Republic of the Congo",
+"v": "Q57416",
+"v_label": "Joseph Kabila",
+"start": "2001-01-26T00:00:00Z",
+"start_prec": 11,
+"end": "2019-01-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q983",
+"s_label": "Equatorial Guinea",
+"v": "Q211936",
+"v_label": "Francisco Macías Nguema Biyoko",
+"start": "1968-10-12T00:00:00Z",
+"start_prec": 11,
+"end": "1979-08-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q9151911",
+"v_label": "Andrzej Duda",
+"start": "2015-08-06T00:00:00Z",
+"start_prec": 11,
+"end": "2025-08-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q107480088",
+"v_label": "José Jerí",
+"start": "2025-10-10T00:00:00Z",
+"start_prec": 11,
+"end": "2026-02-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q929",
+"s_label": "Central African Republic",
+"v": "Q310860",
+"v_label": "David Dacko",
+"start": "1960-08-14T00:00:00Z",
+"start_prec": 11,
+"end": "1966-01-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q929",
+"s_label": "Central African Republic",
+"v": "Q162708",
+"v_label": "Jean-Bedel Bokassa",
+"start": "1966-01-01T00:00:00Z",
+"start_prec": 11,
+"end": "1976-12-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q929",
+"s_label": "Central African Republic",
+"v": "Q310860",
+"v_label": "David Dacko",
+"start": "1979-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "1981-09-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q108414587",
+"v_label": "José María Balcázar",
+"start": "2026-02-18T00:00:00Z",
+"start_prec": 11,
+"end": "2026-07-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q794",
+"s_label": "Iran",
+"v": "Q57336",
+"v_label": "Ali Khamenei",
+"start": "1989-06-04T00:00:00Z",
+"start_prec": 11,
+"end": "2026-02-28T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q206719",
+"v_label": "Mathieu Kérékou",
+"start": "1990-03-01T00:00:00Z",
+"start_prec": 11,
+"end": "1991-04-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q2353201",
+"v_label": "Fred Degazon",
+"start": "1979-01-16T00:00:00Z",
+"start_prec": 11,
+"end": "1980-01-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q310129",
+"v_label": "Nicholas Liverpool",
+"start": "2003-10-02T00:00:00Z",
+"start_prec": 11,
+"end": "2012-09-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q887688",
+"v_label": "Vernon Shaw",
+"start": "1998-10-06T00:00:00Z",
+"start_prec": 11,
+"end": "2003-10-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q2960197",
+"v_label": "Charles Savarin",
+"start": "2013-10-02T00:00:00Z",
+"start_prec": 11,
+"end": "2023-10-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q2975576",
+"v_label": "Clarence Seignoret",
+"start": "1983-12-19T00:00:00Z",
+"start_prec": 11,
+"end": "1993-10-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q1707507",
+"v_label": "Eliud Williams",
+"start": "2012-09-17T00:00:00Z",
+"start_prec": 11,
+"end": "2013-10-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q21997041",
+"v_label": "Aurelius Marie",
+"start": "1980-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "1983-12-19T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q4429403",
+"v_label": "Crispin Sorhaindo",
+"start": "1993-10-25T00:00:00Z",
+"start_prec": 11,
+"end": "1998-10-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q5972763",
+"v_label": "Jacobo Majluta Azar",
+"start": "1982-07-04T00:00:00Z",
+"start_prec": 11,
+"end": "1982-08-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q147989",
+"v_label": "Joaquín Balaguer",
+"start": "1966-07-01T00:00:00Z",
+"start_prec": 11,
+"end": "1978-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q151944",
+"v_label": "Leonel Fernández",
+"start": "2004-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "2012-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q147989",
+"v_label": "Joaquín Balaguer",
+"start": "1986-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "1996-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q602428",
+"v_label": "Antonio Guzmán Fernández",
+"start": "1978-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "1982-07-04T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q562002",
+"v_label": "Salvador Jorge Blanco",
+"start": "1982-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "1986-08-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q151944",
+"v_label": "Leonel Fernández",
+"start": "1996-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "2000-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q880065",
+"v_label": "Jorge Luis Felipe",
+"start": "1965-09-03T00:00:00Z",
+"start_prec": 11,
+"end": "1966-07-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q57429",
+"v_label": "Danilo Medina",
+"start": "2012-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "2020-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q653611",
+"v_label": "Hipólito Mejía",
+"start": "2000-08-16T00:00:00Z",
+"start_prec": 11,
+"end": "2004-08-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q107451258",
+"v_label": "Ariel Henry",
+"start": "2021-07-20T00:00:00Z",
+"start_prec": 11,
+"end": "2024-04-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q57512",
+"v_label": "Joseph Michel Martelly",
+"start": "2011-05-14T00:00:00Z",
+"start_prec": 11,
+"end": "2016-02-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q21294765",
+"v_label": "Jovenel Moïse",
+"start": "2017-02-07T00:00:00Z",
+"start_prec": 11,
+"end": "2021-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q323218",
+"v_label": "Boniface Alexandre",
+"start": "2004-02-29T00:00:00Z",
+"start_prec": 11,
+"end": "2006-05-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q208834",
+"v_label": "René Préval",
+"start": "1996-02-07T00:00:00Z",
+"start_prec": 11,
+"end": "2001-02-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q209617",
+"v_label": "Jean-Bertrand Aristide",
+"start": "2001-02-07T00:00:00Z",
+"start_prec": 11,
+"end": "2004-02-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q208834",
+"v_label": "René Préval",
+"start": "2006-05-14T00:00:00Z",
+"start_prec": 11,
+"end": "2011-05-14T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q6207072",
+"v_label": "Jocelerme Privert",
+"start": "2016-02-14T00:00:00Z",
+"start_prec": 11,
+"end": "2017-02-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q794",
+"s_label": "Iran",
+"v": "Q38823",
+"v_label": "Ruhollah Khomeini",
+"start": "1979-12-03T00:00:00Z",
+"start_prec": 11,
+"end": "1989-06-03T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q796",
+"s_label": "Iraq",
+"v": "Q808173",
+"v_label": "Barham Salih",
+"start": "2018-10-02T00:00:00Z",
+"start_prec": 11,
+"end": "2022-10-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q800",
+"s_label": "Costa Rica",
+"v": "Q26996246",
+"v_label": "Carlos Alvarado Quesada",
+"start": "2018-05-08T00:00:00Z",
+"start_prec": 11,
+"end": "2022-05-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q800",
+"s_label": "Costa Rica",
+"v": "Q98017689",
+"v_label": "Rodrigo Chaves",
+"start": "2022-05-08T00:00:00Z",
+"start_prec": 11,
+"end": "2026-05-08T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q181832",
+"v_label": "Moshe Katsav",
+"start": "2000-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "2007-07-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q128911",
+"v_label": "Ezer Weizman",
+"start": "1993-05-13T00:00:00Z",
+"start_prec": 11,
+"end": "2000-07-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q299100",
+"v_label": "Zalman Shazar",
+"start": "1963-05-21T00:00:00Z",
+"start_prec": 11,
+"end": "1973-05-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q295141",
+"v_label": "Chaim Herzog",
+"start": "1983-05-05T00:00:00Z",
+"start_prec": 11,
+"end": "1993-05-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q736237",
+"v_label": "Abraham Burg",
+"start": "2000-07-12T00:00:00Z",
+"start_prec": 11,
+"end": "2000-08-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q37610",
+"v_label": "David Ben-Gurion",
+"start": "1948-05-14T00:00:00Z",
+"start_prec": 11,
+"end": "1948-05-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q128894",
+"v_label": "Yitzhak Ben-Zvi",
+"start": "1952-12-16T00:00:00Z",
+"start_prec": 11,
+"end": "1963-04-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q311583",
+"v_label": "Isaac Navon",
+"start": "1978-05-29T00:00:00Z",
+"start_prec": 11,
+"end": "1983-05-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q57410",
+"v_label": "Shimon Peres",
+"start": "2007-07-15T00:00:00Z",
+"start_prec": 11,
+"end": "2014-07-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q172183",
+"v_label": "Chaim Weizmann",
+"start": "1949-02-17T00:00:00Z",
+"start_prec": 11,
+"end": "1952-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q234190",
+"v_label": "Dalia Itzik",
+"start": "2007-01-07T00:00:00Z",
+"start_prec": 11,
+"end": "2007-07-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q172183",
+"v_label": "Chaim Weizmann",
+"start": "1948-05-16T00:00:00Z",
+"start_prec": 11,
+"end": "1949-02-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q455854",
+"v_label": "Reuven Rivlin",
+"start": "2014-07-24T00:00:00Z",
+"start_prec": 11,
+"end": "2021-07-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q974766",
+"v_label": "Joseph Sprinzak",
+"start": "1952-11-09T00:00:00Z",
+"start_prec": 11,
+"end": "1952-12-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q110330",
+"v_label": "Ephraim Katzir",
+"start": "1973-05-24T00:00:00Z",
+"start_prec": 11,
+"end": "1978-05-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q1720966",
+"v_label": "Kadish Luz",
+"start": "1963-04-24T00:00:00Z",
+"start_prec": 11,
+"end": "1963-05-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q805",
+"s_label": "Yemen",
+"v": "Q483672",
+"v_label": "Ali Abdullah Saleh",
+"start": "1990-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2011-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q805",
+"s_label": "Yemen",
+"v": "Q57480",
+"v_label": "Abdrabbuh Mansour Hadi",
+"start": "2012-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2022-04-07T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q813",
+"s_label": "Kyrgyzstan",
+"v": "Q23810819",
+"v_label": "Sooronbay Jeenbekov",
+"start": "2017-11-24T00:00:00Z",
+"start_prec": 11,
+"end": "2020-10-15T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q813",
+"s_label": "Kyrgyzstan",
+"v": "Q484816",
+"v_label": "Kurmanbek Bakiyev",
+"start": "2005-07-10T00:00:00Z",
+"start_prec": 11,
+"end": "2010-05-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q813",
+"s_label": "Kyrgyzstan",
+"v": "Q485136",
+"v_label": "Roza Otunbayeva",
+"start": "2010-07-01T00:00:00Z",
+"start_prec": 10,
+"end": "2011-12-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q813",
+"s_label": "Kyrgyzstan",
+"v": "Q24692",
+"v_label": "Almazbek Atambaev",
+"start": "2011-12-01T00:00:00Z",
+"start_prec": 11,
+"end": "2017-11-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q817",
+"s_label": "Kuwait",
+"v": "Q57555",
+"v_label": "Sabah Al-Ahmad Al-Jaber Al-Sabah",
+"start": "2006-01-29T00:00:00Z",
+"start_prec": 11,
+"end": "2020-09-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q817",
+"s_label": "Kuwait",
+"v": "Q641805",
+"v_label": "Nawaf Al-Ahmad Al-Jaber Al-Sabah",
+"start": "2020-09-30T00:00:00Z",
+"start_prec": 11,
+"end": "2023-12-16T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q822",
+"s_label": "Lebanon",
+"v": "Q363392",
+"v_label": "Michel Aoun",
+"start": "2016-10-31T00:00:00Z",
+"start_prec": 11,
+"end": "2022-10-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q826",
+"s_label": "Maldives",
+"v": "Q55614252",
+"v_label": "Ibrahim Mohamed Solih",
+"start": "2018-11-17T00:00:00Z",
+"start_prec": 11,
+"end": "2023-11-17T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q460568",
+"v_label": "Sirajuddin I of Perlis",
+"start": "2001-12-13T00:00:00Z",
+"start_prec": 11,
+"end": "2006-12-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q375278",
+"v_label": "Iskandar I of Johor",
+"start": "1984-04-26T00:00:00Z",
+"start_prec": 11,
+"end": "1989-04-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q15467111",
+"v_label": "Abdullah of Pahang",
+"start": "2019-01-31T00:00:00Z",
+"start_prec": 11,
+"end": "2024-01-30T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q4200577",
+"v_label": "Yahya Petra of Kelantan",
+"start": "1975-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "1979-03-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q508133",
+"v_label": "Ismail Nasiruddin Shah of Terengganu",
+"start": "1965-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "1970-09-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q694636",
+"v_label": "Ja’afar I of Negeri Sembilan",
+"start": "1994-04-26T00:00:00Z",
+"start_prec": 11,
+"end": "1999-04-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q57550",
+"v_label": "Abdul Halim of Kedah",
+"start": "2011-12-13T00:00:00Z",
+"start_prec": 11,
+"end": "2016-12-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q299530",
+"v_label": "Mizan Zainal Abidin of Terengganu",
+"start": "2006-12-13T00:00:00Z",
+"start_prec": 11,
+"end": "2011-12-12T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q5244614",
+"v_label": "Muhammad V of Kelantan",
+"start": "2016-12-13T00:00:00Z",
+"start_prec": 11,
+"end": "2019-01-06T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q57550",
+"v_label": "Abdul Halim of Kedah",
+"start": "1970-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "1975-09-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q4200571",
+"v_label": "Ahmad Shah III of Pahang",
+"start": "1979-04-26T00:00:00Z",
+"start_prec": 11,
+"end": "1984-04-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q4200614",
+"v_label": "Syed Putra of Perlis",
+"start": "1963-09-16T00:00:00Z",
+"start_prec": 11,
+"end": "1965-09-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q654886",
+"v_label": "Salahuddin of Selangor",
+"start": "1999-04-26T00:00:00Z",
+"start_prec": 11,
+"end": "2001-11-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q561319",
+"v_label": "Azlan Shah I of Perak",
+"start": "1989-04-26T00:00:00Z",
+"start_prec": 11,
+"end": "1994-04-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q836",
+"s_label": "Myanmar",
+"v": "Q8023642",
+"v_label": "Win Myint",
+"start": "2018-03-01T00:00:00Z",
+"start_prec": 10,
+"end": "2021-02-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q836",
+"s_label": "Myanmar",
+"v": "Q12149",
+"v_label": "Thein Sein",
+"start": "2011-03-01T00:00:00Z",
+"start_prec": 10,
+"end": "2016-03-01T00:00:00Z",
+"end_prec": 10
+},
+{
+"s": "Q836",
+"s_label": "Myanmar",
+"v": "Q23020990",
+"v_label": "Htin Kyaw",
+"start": "2016-03-01T00:00:00Z",
+"start_prec": 10,
+"end": "2018-03-01T00:00:00Z",
+"end_prec": 10
+},
+{
+"s": "Q837",
+"s_label": "Nepal",
+"v": "Q57441",
+"v_label": "Ram Baran Yadav",
+"start": "2008-07-23T00:00:00Z",
+"start_prec": 11,
+"end": "2015-10-29T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q837",
+"s_label": "Nepal",
+"v": "Q16193958",
+"v_label": "Bidya Devi Bhandari",
+"start": "2015-10-29T00:00:00Z",
+"start_prec": 11,
+"end": "2023-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q843",
+"s_label": "Pakistan",
+"v": "Q4790529",
+"v_label": "Arif Alvi",
+"start": "2018-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2024-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q843",
+"s_label": "Pakistan",
+"v": "Q14257286",
+"v_label": "Mamnoon Hussain",
+"start": "2013-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2018-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q846",
+"s_label": "Qatar",
+"v": "Q57360",
+"v_label": "Hamad bin Khalifa Al Thani",
+"start": "1995-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2013-01-01T00:00:00Z",
+"end_prec": 9
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q217167",
+"v_label": "King Faisal bin Abdulaziz Al Saud",
+"start": "1964-11-02T00:00:00Z",
+"start_prec": 11,
+"end": "1975-03-25T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q244206",
+"v_label": "Saud of Saudi Arabia",
+"start": "1953-11-09T00:00:00Z",
+"start_prec": 11,
+"end": "1964-11-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q151509",
+"v_label": "Ibn Saud",
+"start": "1932-09-22T00:00:00Z",
+"start_prec": 11,
+"end": "1953-11-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q183187",
+"v_label": "Fahd bin Abdulaziz Al Saud",
+"start": "1982-06-13T00:00:00Z",
+"start_prec": 11,
+"end": "2005-08-01T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q57298",
+"v_label": "Abdullah of Saudi Arabia",
+"start": "2005-08-01T00:00:00Z",
+"start_prec": 11,
+"end": "2015-01-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q208301",
+"v_label": "Khalid of Saudi Arabia",
+"start": "1975-03-25T00:00:00Z",
+"start_prec": 11,
+"end": "1982-06-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q854",
+"s_label": "Sri Lanka",
+"v": "Q983402",
+"v_label": "Ranil Wickremesinghe",
+"start": "2022-07-15T00:00:00Z",
+"start_prec": 11,
+"end": "2024-09-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q854",
+"s_label": "Sri Lanka",
+"v": "Q6737124",
+"v_label": "Maithripala Sirisena",
+"start": "2015-01-09T00:00:00Z",
+"start_prec": 11,
+"end": "2019-11-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q854",
+"s_label": "Sri Lanka",
+"v": "Q57338",
+"v_label": "Mahinda Rajapaksa",
+"start": "2005-01-01T00:00:00Z",
+"start_prec": 9,
+"end": "2015-01-09T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q878",
+"s_label": "United Arab Emirates",
+"v": "Q1059948",
+"v_label": "Khalifa bin Zayed Al Nahyan",
+"start": "2004-11-03T00:00:00Z",
+"start_prec": 11,
+"end": "2022-05-13T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q878",
+"s_label": "United Arab Emirates",
+"v": "Q167846",
+"v_label": "Zayed bin Sultan Al Nahyan",
+"start": "1971-12-02T00:00:00Z",
+"start_prec": 11,
+"end": "2004-11-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q10841571",
+"v_label": "Đặng Thị Ngọc Thịnh",
+"start": "2018-09-21T00:00:00Z",
+"start_prec": 11,
+"end": "2018-10-23T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q318458",
+"v_label": "Nguyễn Phú Trọng",
+"start": "2018-10-23T00:00:00Z",
+"start_prec": 11,
+"end": "2021-04-05T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q24957799",
+"v_label": "Võ Thị Ánh Xuân",
+"start": "2024-03-21T00:00:00Z",
+"start_prec": 11,
+"end": "2024-05-22T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q24957799",
+"v_label": "Võ Thị Ánh Xuân",
+"start": "2023-01-18T00:00:00Z",
+"start_prec": 11,
+"end": "2023-03-02T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q7833292",
+"v_label": "Trần Đại Quang",
+"start": "2016-04-02T00:00:00Z",
+"start_prec": 11,
+"end": "2018-09-21T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q10800073",
+"v_label": "Nguyễn Xuân Phúc",
+"start": "2021-04-05T00:00:00Z",
+"start_prec": 11,
+"end": "2023-01-18T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q10833302",
+"v_label": "Võ Văn Thưởng",
+"start": "2023-03-02T00:00:00Z",
+"start_prec": 11,
+"end": "2024-03-20T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q192049",
+"v_label": "Yun Po-sun",
+"start": "1960-08-13T00:00:00Z",
+"start_prec": 11,
+"end": "1962-03-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q14342",
+"v_label": "Lee Myung-bak",
+"start": "2008-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "2013-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q138048",
+"v_label": "Park Geun-hye",
+"start": "2013-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "2017-03-10T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q242651",
+"v_label": "Roh Tae-woo",
+"start": "1988-02-25T00:00:00Z",
+"start_prec": 11,
+"end": "1993-02-24T00:00:00Z",
+"end_prec": 11
+},
+{
+"s": "Q1000",
+"s_label": "Gabon",
+"v": "Q122067521",
+"v_label": "Brice Clotaire Oligui Nguema",
+"start": "2023-08-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1005",
+"s_label": "The Gambia",
+"v": "Q27917049",
+"v_label": "Adama Barrow",
+"start": "2017-01-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1006",
+"s_label": "Guinea",
+"v": "Q108418519",
+"v_label": "Mamadi Doumbouya",
+"start": "2021-10-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1008",
+"s_label": "Ivory Coast",
+"v": "Q57413",
+"v_label": "Alassane Ouattara",
+"start": "2010-12-04T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1009",
+"s_label": "Cameroon",
+"v": "Q57272",
+"v_label": "Paul Biya",
+"start": "1982-11-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1011",
+"s_label": "Cape Verde",
+"v": "Q57649",
+"v_label": "José Maria Neves",
+"start": "2021-11-09T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1013",
+"s_label": "Lesotho",
+"v": "Q57537",
+"v_label": "Letsie III of Lesotho",
+"start": "1996-02-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1014",
+"s_label": "Liberia",
+"v": "Q2630483",
+"v_label": "Joseph Boakai",
+"start": "2024-01-01T00:00:00Z",
+"start_prec": 10,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1016",
+"s_label": "Libya",
+"v": "Q105319610",
+"v_label": "Mohamed al-Menfi",
+"start": "2021-03-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1019",
+"s_label": "Madagascar",
+"v": "Q57363",
+"v_label": "Andry Rajoelina",
+"start": "2019-01-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1019",
+"s_label": "Madagascar",
+"v": "Q57363",
+"v_label": "Andry Rajoelina",
+"start": "2025-10-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1020",
+"s_label": "Malawi",
+"v": "Q16202782",
+"v_label": "Lazarus Chakwera",
+"start": "2020-06-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1025",
+"s_label": "Mauritania",
+"v": "Q12241106",
+"v_label": "Mohamed Ould Ghazouani",
+"start": "2019-08-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1027",
+"s_label": "Mauritius",
+"v": "Q131403499",
+"v_label": "Dharam Gokhool",
+"start": "2024-12-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1028",
+"s_label": "Morocco",
+"v": "Q57553",
+"v_label": "Mohammed VI of Morocco",
+"start": "1999-07-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1029",
+"s_label": "Mozambique",
+"v": "Q97058466",
+"v_label": "Daniel Chapo",
+"start": "2025-01-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1030",
+"s_label": "Namibia",
+"v": "Q527020",
+"v_label": "Netumbo Nandi-Ndaitwah",
+"start": "2025-03-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1032",
+"s_label": "Niger",
+"v": "Q120965176",
+"v_label": "Abdourahamane Tiani",
+"start": "2023-07-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1033",
+"s_label": "Nigeria",
+"v": "Q3510872",
+"v_label": "Bola Tinubu",
+"start": "2023-05-29T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1036",
+"s_label": "Uganda",
+"v": "Q57274",
+"v_label": "Yoweri Museveni",
+"start": "1986-01-29T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1037",
+"s_label": "Rwanda",
+"v": "Q1231345",
+"v_label": "Paul Kagame",
+"start": "2000-03-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1039",
+"s_label": "São Tomé and Príncipe",
+"v": "Q27982047",
+"v_label": "Carlos Vila Nova",
+"start": "2021-10-02T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1041",
+"s_label": "Senegal",
+"v": "Q124382437",
+"v_label": "Bassirou Diomaye Faye",
+"start": "2024-04-02T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1044",
+"s_label": "Sierra Leone",
+"v": "Q283829",
+"v_label": "Julius Maada Bio",
+"start": "2018-04-04T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1045",
+"s_label": "Somalia",
+"v": "Q319153",
+"v_label": "Hassan Sheikh Mohamud",
+"start": "2022-05-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1049",
+"s_label": "Sudan",
+"v": "Q63111184",
+"v_label": "Abdel Fattah al-Burhan",
+"start": "2019-04-12T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1050",
+"s_label": "Eswatini",
+"v": "Q57340",
+"v_label": "Mswati III",
+"start": "1986-04-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q114",
+"s_label": "Kenya",
+"v": "Q195725",
+"v_label": "William Ruto",
+"start": "2022-09-13T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q115",
+"s_label": "Ethiopia",
+"v": "Q124831090",
+"v_label": "Taye Atske Selassie",
+"start": "2024-10-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q117",
+"s_label": "Ghana",
+"v": "Q50678",
+"v_label": "John Mahama",
+"start": "2025-01-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q142",
+"s_label": "France",
+"v": "Q3052772",
+"v_label": "Emmanuel Macron",
+"start": "2017-05-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q145",
+"s_label": "United Kingdom",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q148",
+"s_label": "People's Republic of China",
+"v": "Q15031",
+"v_label": "Xi Jinping",
+"start": "2013-03-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q155",
+"s_label": "Brazil",
+"v": "Q37181",
+"v_label": "Luiz Inácio Lula da Silva",
+"start": "2023-01-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q159",
+"s_label": "Russia",
+"v": "Q7747",
+"v_label": "Vladimir Putin",
+"start": "2012-05-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q16",
+"s_label": "Canada",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q17",
+"s_label": "Japan",
+"v": "Q217096",
+"v_label": "Naruhito",
+"start": "2019-05-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q183",
+"s_label": "Germany",
+"v": "Q76658",
+"v_label": "Frank-Walter Steinmeier",
+"start": "2017-03-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q184",
+"s_label": "Belarus",
+"v": "Q2866",
+"v_label": "Alexander Lukashenka",
+"start": "1994-07-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q189",
+"s_label": "Iceland",
+"v": "Q24494577",
+"v_label": "Halla Tómasdóttir",
+"start": "2024-08-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q211",
+"s_label": "Latvia",
+"v": "Q3047551",
+"v_label": "Edgars Rinkēvičs",
+"start": "2023-07-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q212",
+"s_label": "Ukraine",
+"v": "Q3874799",
+"v_label": "Volodymyr Zelenskyy",
+"start": "2019-05-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q213",
+"s_label": "Czech Republic",
+"v": "Q2080040",
+"v_label": "Petr Pavel",
+"start": "2023-03-09T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q214",
+"s_label": "Slovakia",
+"v": "Q17330556",
+"v_label": "Peter Pellegrini",
+"start": "2024-06-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q215",
+"s_label": "Slovenia",
+"v": "Q12797332",
+"v_label": "Nataša Pirc Musar",
+"start": "2022-12-22T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q217",
+"s_label": "Moldova",
+"v": "Q15071069",
+"v_label": "Maia Sandu",
+"start": "2020-12-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q218",
+"s_label": "Romania",
+"v": "Q11163124",
+"v_label": "Nicușor Dan",
+"start": "2025-05-26T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q219060",
+"s_label": "Palestine",
+"v": "Q127998",
+"v_label": "Mahmoud Abbas",
+"start": "2005-01-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q26257557",
+"v_label": "Rumen Radev",
+"start": "2017-01-22T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q221",
+"s_label": "North Macedonia",
+"v": "Q12277168",
+"v_label": "Gordana Siljanovska-Davkova",
+"start": "2024-05-12T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q222",
+"s_label": "Albania",
+"v": "Q727132",
+"v_label": "Ilir Meta",
+"start": "2017-07-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q222",
+"s_label": "Albania",
+"v": "Q107422711",
+"v_label": "Bajram Begaj",
+"start": "2022-07-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q224",
+"s_label": "Croatia",
+"v": "Q57687",
+"v_label": "Zoran Milanović",
+"start": "2020-02-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q227",
+"s_label": "Azerbaijan",
+"v": "Q57371",
+"v_label": "Ilham Aliyev",
+"start": "2003-10-31T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q228",
+"s_label": "Andorra",
+"v": "Q93244592",
+"v_label": "Josep-Lluís Serrano Pentinat",
+"start": "2025-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q228",
+"s_label": "Andorra",
+"v": "Q3052772",
+"v_label": "Emmanuel Macron",
+"start": "2017-05-01T00:00:00Z",
+"start_prec": 10,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q229",
+"s_label": "Cyprus",
+"v": "Q48905549",
+"v_label": "Nicos Christodoulides",
+"start": "2023-02-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q232",
+"s_label": "Kazakhstan",
+"v": "Q200881",
+"v_label": "Kassym-Jomart Tokayev",
+"start": "2019-03-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q233",
+"s_label": "Malta",
+"v": "Q1647394",
+"v_label": "Myriam Spiteri Debono",
+"start": "2024-04-04T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q235",
+"s_label": "Monaco",
+"v": "Q3910",
+"v_label": "Albert II, Prince of Monaco",
+"start": "2005-04-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q236",
+"s_label": "Montenegro",
+"v": "Q104417661",
+"v_label": "Jakov Milatović",
+"start": "2023-05-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q237",
+"s_label": "Vatican City",
+"v": "Q6109517",
+"v_label": "Leo XIV",
+"start": "2025-05-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q1353628",
+"v_label": "Italo Righi",
+"start": "2025-04-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q130390817",
+"v_label": "Francesca Civerchia",
+"start": "2024-10-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q57546",
+"v_label": "Denise Bronzetti",
+"start": "2025-04-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q238",
+"s_label": "San Marino",
+"v": "Q130360479",
+"v_label": "Dalibor Riccardi",
+"start": "2024-10-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q241",
+"s_label": "Cuba",
+"v": "Q1932603",
+"v_label": "Miguel Díaz-Canel",
+"start": "2018-04-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q242",
+"s_label": "Belize",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q244",
+"s_label": "Barbados",
+"v": "Q9333540",
+"v_label": "Sandra Mason",
+"start": "2021-11-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q252",
+"s_label": "Indonesia",
+"v": "Q2107268",
+"v_label": "Prabowo Subianto",
+"start": "2024-10-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q258",
+"s_label": "South Africa",
+"v": "Q1148669",
+"v_label": "Cyril Ramaphosa",
+"start": "2018-02-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q262",
+"s_label": "Algeria",
+"v": "Q2821166",
+"v_label": "Abdelmadjid Tebboune",
+"start": "2019-12-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q265",
+"s_label": "Uzbekistan",
+"v": "Q57808",
+"v_label": "Shavkat Mirziyoyev",
+"start": "2016-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q26988",
+"s_label": "Cook Islands",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q27",
+"s_label": "Ireland",
+"v": "Q5052598",
+"v_label": "Catherine Connolly",
+"start": "2025-11-11T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q28599854",
+"v_label": "Tamás Sulyok",
+"start": "2024-03-05T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q29",
+"s_label": "Spain",
+"v": "Q191045",
+"v_label": "Felipe VI of Spain",
+"start": "2014-06-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q29999",
+"s_label": "Kingdom of the Netherlands",
+"v": "Q154952",
+"v_label": "William Alexander of the Netherlands",
+"start": "2013-04-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q30",
+"s_label": "United States",
+"v": "Q22686",
+"v_label": "Donald Trump",
+"start": "2025-01-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q31",
+"s_label": "Belgium",
+"v": "Q155004",
+"v_label": "Philippe of Belgium",
+"start": "2013-07-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q334",
+"s_label": "Singapore",
+"v": "Q983752",
+"v_label": "Tharman Shanmugaratnam",
+"start": "2023-09-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q33",
+"s_label": "Finland",
+"v": "Q503143",
+"v_label": "Alexander Stubb",
+"start": "2024-03-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q34020",
+"s_label": "Niue",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q347",
+"s_label": "Liechtenstein",
+"v": "Q57454",
+"v_label": "Hans-Adam II, Prince of Liechtenstein",
+"start": "1989-11-13T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q34",
+"s_label": "Sweden",
+"v": "Q45068",
+"v_label": "Carl XVI Gustaf of Sweden",
+"start": "1973-09-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q35",
+"s_label": "Denmark",
+"v": "Q1004037",
+"v_label": "Frederik X of Denmark",
+"start": "2024-01-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q37",
+"s_label": "Lithuania",
+"v": "Q9268379",
+"v_label": "Gitanas Nausėda",
+"start": "2019-07-12T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q38",
+"s_label": "Italy",
+"v": "Q3956186",
+"v_label": "Sergio Mattarella",
+"start": "2015-02-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q398",
+"s_label": "Bahrain",
+"v": "Q57352",
+"v_label": "Hamad II of Bahrain",
+"start": "1999-03-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q399",
+"s_label": "Armenia",
+"v": "Q3553274",
+"v_label": "Vahagn Khachatryan",
+"start": "2022-03-13T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q408",
+"s_label": "Australia",
+"v": "Q976974",
+"v_label": "Peter Cosgrove",
+"start": "2014-03-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q40",
+"s_label": "Austria",
+"v": "Q78869",
+"v_label": "Alexander Van der Bellen",
+"start": "2017-01-26T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q414",
+"s_label": "Argentina",
+"v": "Q52395487",
+"v_label": "Javier Milei",
+"start": "2023-12-10T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q41",
+"s_label": "Greece",
+"v": "Q20995518",
+"v_label": "Konstantinos Tasoulas",
+"start": "2025-03-13T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q423",
+"s_label": "North Korea",
+"v": "Q56226",
+"v_label": "Kim Jong-un",
+"start": "2011-12-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q424",
+"s_label": "Cambodia",
+"v": "Q57319",
+"v_label": "Norodom Sihamoni",
+"start": "2004-10-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q43",
+"s_label": "Turkey",
+"v": "Q39259",
+"v_label": "Recep Tayyip Erdoğan",
+"start": "2014-08-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q55",
+"s_label": "Netherlands",
+"v": "Q154952",
+"v_label": "William Alexander of the Netherlands",
+"start": "2013-04-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q574",
+"s_label": "Timor-Leste",
+"v": "Q11665",
+"v_label": "José Ramos-Horta",
+"start": "2022-05-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q13081568",
+"v_label": "Denis Bećirović",
+"start": "2022-11-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q5528031",
+"v_label": "Željka Cvijanović",
+"start": "2022-11-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q225",
+"s_label": "Bosnia and Herzegovina",
+"v": "Q297825",
+"v_label": "Željko Komšić",
+"start": "2022-11-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q191",
+"s_label": "Estonia",
+"v": "Q16407395",
+"v_label": "Ülle Madise",
+"start": "2026-10-12T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q733",
+"s_label": "Paraguay",
+"v": "Q51885479",
+"v_label": "Pedro Alliana",
+"start": "2026-11-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q902",
+"s_label": "Bangladesh",
+"v": "Q6874839",
+"v_label": "Mirza Fakhrul Islam Alamgir",
+"start": "2026-08-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q403",
+"s_label": "Serbia",
+"v": "Q142195374",
+"v_label": null,
+"start": "2026-11-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q664",
+"s_label": "New Zealand",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q668",
+"s_label": "India",
+"v": "Q19901232",
+"v_label": "Droupadi Murmu",
+"start": "2022-07-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q672",
+"s_label": "Tuvalu",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q678",
+"s_label": "Tonga",
+"v": "Q208497",
+"v_label": "Tupou VI of Tonga",
+"start": "2012-03-18T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q683",
+"s_label": "Samoa",
+"v": "Q57723",
+"v_label": "Tuilaʻepa Saʻilele Malielegaoi",
+"start": "1998-11-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q683",
+"s_label": "Samoa",
+"v": "Q32014514",
+"v_label": "Va'aletoa Sualauvi II",
+"start": "2017-07-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q685",
+"s_label": "Solomon Islands",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q686",
+"s_label": "Vanuatu",
+"v": "Q113239716",
+"v_label": "Nikenike Vurobaravu",
+"start": "2022-07-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q691",
+"s_label": "Papua New Guinea",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q695",
+"s_label": "Palau",
+"v": "Q26703072",
+"v_label": "Surangel Whipps Jr.",
+"start": "2021-01-21T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q697",
+"s_label": "Nauru",
+"v": "Q58096",
+"v_label": "David Adeang",
+"start": "2023-09-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q702",
+"s_label": "Federated States of Micronesia",
+"v": "Q7984081",
+"v_label": "Wesley Simina",
+"start": "2023-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q709",
+"s_label": "Marshall Islands",
+"v": "Q20090884",
+"v_label": "Hilda Heine",
+"start": "2024-01-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q710",
+"s_label": "Kiribati",
+"v": "Q23034482",
+"v_label": "Taneti Maamau",
+"start": "2016-03-11T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q711",
+"s_label": "Mongolia",
+"v": "Q27058418",
+"v_label": "Khurelsukh Ukhnaa",
+"start": "2021-06-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q712",
+"s_label": "Fiji",
+"v": "Q109012733",
+"v_label": "Wiliame Katonivere",
+"start": "2021-11-12T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q717",
+"s_label": "Venezuela",
+"v": "Q15081116",
+"v_label": "Delcy Rodriguez",
+"start": "2026-01-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q730",
+"s_label": "Suriname",
+"v": "Q440403",
+"v_label": "Jennifer Geerlings-Simons",
+"start": "2025-07-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q734",
+"s_label": "Guyana",
+"v": "Q64840184",
+"v_label": "Irfaan Ali",
+"start": "2020-08-02T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q736",
+"s_label": "Ecuador",
+"v": "Q112075625",
+"v_label": "Daniel Noboa",
+"start": "2023-11-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q754",
+"s_label": "Trinidad and Tobago",
+"v": "Q97400315",
+"v_label": "Christine Kangaloo",
+"start": "2023-03-20T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q756617",
+"s_label": "Kingdom of Denmark",
+"v": "Q1004037",
+"v_label": "Frederik X of Denmark",
+"start": "2024-01-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q757",
+"s_label": "Saint Vincent and the Grenadines",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q760",
+"s_label": "Saint Lucia",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q763",
+"s_label": "Saint Kitts and Nevis",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q766",
+"s_label": "Jamaica",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q769",
+"s_label": "Grenada",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q774",
+"s_label": "Guatemala",
+"v": "Q107254030",
+"v_label": "Bernardo Arévalo de León",
+"start": "2024-01-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q778",
+"s_label": "The Bahamas",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q77",
+"s_label": "Uruguay",
+"v": "Q19946921",
+"v_label": "Yamandú Orsi",
+"start": "2025-03-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q781",
+"s_label": "Antigua and Barbuda",
+"v": "Q43274",
+"v_label": "Charles III",
+"start": "2022-09-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q786",
+"s_label": "Dominican Republic",
+"v": "Q16594097",
+"v_label": "Luis Abinader",
+"start": "2020-08-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q790",
+"s_label": "Haiti",
+"v": "Q124846311",
+"v_label": "Transitional Presidential Council",
+"start": "2024-04-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q792",
+"s_label": "El Salvador",
+"v": "Q17712353",
+"v_label": "Nayib Bukele",
+"start": "2019-06-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q796",
+"s_label": "Iraq",
+"v": "Q115579547",
+"v_label": "Nizar Amidi",
+"start": "2022-10-17T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q79",
+"s_label": "Egypt",
+"v": "Q307871",
+"v_label": "Abdel Fattah el-Sisi",
+"start": "2014-06-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q801",
+"s_label": "Israel",
+"v": "Q983258",
+"v_label": "Isaac Herzog",
+"start": "2021-07-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q804",
+"s_label": "Panama",
+"v": "Q108454869",
+"v_label": "José Raúl Mulino",
+"start": "2024-07-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q805",
+"s_label": "Yemen",
+"v": "Q12213376",
+"v_label": "Rashad al-Alimi",
+"start": "2022-04-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q811",
+"s_label": "Nicaragua",
+"v": "Q57402",
+"v_label": "Daniel Ortega",
+"start": "2007-01-10T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q813",
+"s_label": "Kyrgyzstan",
+"v": "Q25597826",
+"v_label": "Sadyr Japarov",
+"start": "2021-01-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q817",
+"s_label": "Kuwait",
+"v": "Q12243161",
+"v_label": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+"start": "2023-12-16T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q822",
+"s_label": "Lebanon",
+"v": "Q29033962",
+"v_label": "Joseph Aoun",
+"start": "2025-01-09T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q826",
+"s_label": "Maldives",
+"v": "Q116293030",
+"v_label": "Mohamed Muizzu",
+"start": "2023-11-17T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q833",
+"s_label": "Malaysia",
+"v": "Q2657043",
+"v_label": "Ibrahim Iskandar of Johor",
+"start": "2024-01-31T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q836",
+"s_label": "Myanmar",
+"v": "Q3331362",
+"v_label": "Myint Swe",
+"start": "2021-02-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q837",
+"s_label": "Nepal",
+"v": "Q3183124",
+"v_label": "Ram Chandra Poudel",
+"start": "2023-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q842",
+"s_label": "Oman",
+"v": "Q12250314",
+"v_label": "Haitham bin Tarik Al Said",
+"start": "2020-01-11T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q843",
+"s_label": "Pakistan",
+"v": "Q57373",
+"v_label": "Asif Ali Zardari",
+"start": "2024-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q846",
+"s_label": "Qatar",
+"v": "Q1855372",
+"v_label": "Tamim bin Hamad Al Thani",
+"start": "2013-06-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q851",
+"s_label": "Saudi Arabia",
+"v": "Q367825",
+"v_label": "Salman bin Abdulaziz Al Saud",
+"start": "2015-01-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q854",
+"s_label": "Sri Lanka",
+"v": "Q4777855",
+"v_label": "Anura Kurankan Dissanayake",
+"start": "2024-09-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q858",
+"s_label": "Syria",
+"v": "Q7934206",
+"v_label": "Ahmed al-Sharaa",
+"start": "2025-01-29T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q869",
+"s_label": "Thailand",
+"v": "Q548733",
+"v_label": "Rama X of Thailand",
+"start": "2016-10-13T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q874",
+"s_label": "Turkmenistan",
+"v": "Q51874548",
+"v_label": "Serdar Berdimuhamedow",
+"start": "2022-03-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q878",
+"s_label": "United Arab Emirates",
+"v": "Q1951896",
+"v_label": "Mohammed Bin Zayed Al Nahyan",
+"start": "2022-05-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q881",
+"s_label": "Vietnam",
+"v": "Q10831196",
+"v_label": "Tô Lâm",
+"start": "2024-05-22T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q884",
+"s_label": "South Korea",
+"v": "Q12612463",
+"v_label": "Lee Jae Myung",
+"start": "2025-06-04T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q889",
+"s_label": "Afghanistan",
+"v": "Q24237654",
+"v_label": "Hibatullah Akhundzada",
+"start": "2021-08-15T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q912",
+"s_label": "Mali",
+"v": "Q98497406",
+"v_label": "Assimi Goïta",
+"start": "2021-05-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q916",
+"s_label": "Angola",
+"v": "Q28650390",
+"v_label": "João Lourenço",
+"start": "2017-08-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q917",
+"s_label": "Bhutan",
+"v": "Q57376",
+"v_label": "Jigme Khesar Namgyel Wangchuck",
+"start": "2008-11-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q924",
+"s_label": "Tanzania",
+"v": "Q16193885",
+"v_label": "Samia Suluhu Hassan",
+"start": "2021-03-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q928",
+"s_label": "Philippines",
+"v": "Q983324",
+"v_label": "Bongbong Marcos",
+"start": "2022-06-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q929",
+"s_label": "Central African Republic",
+"v": "Q57758",
+"v_label": "Faustin-Archange Touadéra",
+"start": "2016-03-30T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q945",
+"s_label": "Togo",
+"v": "Q6169516",
+"v_label": "Jean-Lucien Savi de Tové",
+"start": "2025-05-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q948",
+"s_label": "Tunisia",
+"v": "Q16120878",
+"v_label": "Kais Saied",
+"start": "2019-10-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q953",
+"s_label": "Zambia",
+"v": "Q717185",
+"v_label": "Hakainde Hichilema",
+"start": "2021-08-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q954",
+"s_label": "Zimbabwe",
+"v": "Q510523",
+"v_label": "Emmerson Mnangagwa",
+"start": "2017-11-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q958",
+"s_label": "South Sudan",
+"v": "Q57315",
+"v_label": "Salva Kiir Mayardit",
+"start": "2011-07-09T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q963",
+"s_label": "Botswana",
+"v": "Q18618881",
+"v_label": "Duma Boko",
+"start": "2024-11-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q965",
+"s_label": "Burkina Faso",
+"v": "Q114341246",
+"v_label": "Ibrahim Traoré",
+"start": "2022-10-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q967",
+"s_label": "Burundi",
+"v": "Q27329764",
+"v_label": "Évariste Ndayishimiye",
+"start": "2020-06-18T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q96",
+"s_label": "Mexico",
+"v": "Q5771800",
+"v_label": null,
+"start": "2024-10-01T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q970",
+"s_label": "Comoros",
+"v": "Q515602",
+"v_label": "Azali Assoumani",
+"start": "2016-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q971",
+"s_label": "Republic of the Congo",
+"v": "Q57418",
+"v_label": "Denis Sassou-Nguesso",
+"start": "1997-10-25T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q974",
+"s_label": "Democratic Republic of the Congo",
+"v": "Q29032770",
+"v_label": "Félix Tshisekedi",
+"start": "2019-01-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q977",
+"s_label": "Djibouti",
+"v": "Q57390",
+"v_label": "Ismail Omar Guelleh",
+"start": "1999-05-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q983",
+"s_label": "Equatorial Guinea",
+"v": "Q57385",
+"v_label": "Teodoro Obiang",
+"start": "1979-08-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q986",
+"s_label": "Eritrea",
+"v": "Q57348",
+"v_label": "Isaias Afwerki",
+"start": "1993-01-01T00:00:00Z",
+"start_prec": 9,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q36",
+"s_label": "Poland",
+"v": "Q17704749",
+"v_label": "Karol Nawrocki",
+"start": "2025-08-06T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q784",
+"s_label": "Dominica",
+"v": "Q122208779",
+"v_label": "Sylvanie Burton",
+"start": "2023-10-02T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q32",
+"s_label": "Luxembourg",
+"v": "Q161319",
+"v_label": "Guillaume V, Grand Duke of Luxembourg",
+"start": "2025-10-03T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q298",
+"s_label": "Chile",
+"v": "Q5937916",
+"v_label": "José Antonio Kast",
+"start": "2026-03-11T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1019",
+"s_label": "Madagascar",
+"v": "Q136500275",
+"v_label": "Michael Randrianirina",
+"start": "2025-10-14T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1042",
+"s_label": "Seychelles",
+"v": "Q16190544",
+"v_label": "Patrick Herminie",
+"start": "2025-10-26T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q750",
+"s_label": "Bolivia",
+"v": "Q110520817",
+"v_label": "Rodrigo Paz",
+"start": "2025-11-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q23681",
+"s_label": "Northern Cyprus",
+"v": "Q47188815",
+"v_label": "Tufan Erhürman",
+"start": "2025-10-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q219",
+"s_label": "Bulgaria",
+"v": "Q433338",
+"v_label": "Iliana Iotova",
+"start": "2026-01-23T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q783",
+"s_label": "Honduras",
+"v": "Q16146159",
+"v_label": "Nasry Asfura",
+"start": "2026-01-27T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q794",
+"s_label": "Iran",
+"v": "Q2919350",
+"v_label": "Mojtaba Khamenei",
+"start": "2026-03-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q45",
+"s_label": "Portugal",
+"v": "Q1580316",
+"v_label": "António José Seguro",
+"start": "2026-03-09T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q1246",
+"s_label": "Kosovo",
+"v": "Q13036897",
+"v_label": "Albulena Haxhiu",
+"start": "2026-04-04T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q800",
+"s_label": "Costa Rica",
+"v": "Q114705150",
+"v_label": "Laura Fernández Delgado",
+"start": "2026-05-08T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q962",
+"s_label": "Benin",
+"v": "Q24951128",
+"v_label": "Romuald Wadagni",
+"start": "2026-05-24T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q419",
+"s_label": "Peru",
+"v": "Q235137",
+"v_label": "Keiko Fujimori",
+"start": "2026-07-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q739",
+"s_label": "Colombia",
+"v": "Q137204778",
+"v_label": "Abelardo de la Espriella",
+"start": "2026-08-07T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q28",
+"s_label": "Hungary",
+"v": "Q788903",
+"v_label": "András Baka",
+"start": "2026-08-19T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q230",
+"s_label": "Georgia",
+"v": "Q711893",
+"v_label": "Mikheil Kavelashvili",
+"start": "2024-12-29T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+},
+{
+"s": "Q20",
+"s_label": "Norway",
+"v": "Q165241",
+"v_label": "Haakon VIII of Norway",
+"start": "2026-08-28T00:00:00Z",
+"start_prec": 11,
+"end": null,
+"end_prec": null
+}
+]
+}

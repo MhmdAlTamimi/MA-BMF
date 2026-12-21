@@ -1,0 +1,21 @@
+[project]
+name = "mabmf"
+version = "0.1.0"
+description = "Mutability-Aware Belief Maintenance Framework (MA-BMF) research code"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastembed>=0.3.1",
+    "graphiti-core==0.32.1",
+    "mem0ai==2.2.1",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=5.2",
+    "spacy>=3.7",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mabmf"]

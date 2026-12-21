@@ -1,0 +1,119 @@
+{
+ "version": 2,
+ "seed": 20261214,
+ "window": [
+  "2000-01-01",
+  "2025-12-31"
+ ],
+ "rates": {
+  "outdated": 0.3,
+  "wrong_per_document": 0.05
+ },
+ "cleaning": {
+  "P286": {
+   "retrieved": "2026-12-14T04:02:13+00:00",
+   "statements": 15186,
+   "statements_of_labelled_subjects": 6005,
+   "facts_kept": 1311,
+   "dropped": {
+    "two values at once": 109,
+    "subject without label": 20,
+    "no usable period": 41
+   }
+  },
+  "P169": {
+   "retrieved": "2026-12-14T03:22:22+00:00",
+   "statements": 7388,
+   "statements_of_labelled_subjects": 7388,
+   "facts_kept": 4029,
+   "dropped": {
+    "subject without label": 506,
+    "two values at once": 133,
+    "no usable period": 252
+   }
+  },
+  "P488": {
+   "retrieved": "2026-12-14T03:45:35+00:00",
+   "statements": 36052,
+   "statements_of_labelled_subjects": 3301,
+   "facts_kept": 1192,
+   "dropped": {
+    "two values at once": 51,
+    "subject without label": 149,
+    "no usable period": 56
+   }
+  },
+  "P6": {
+   "retrieved": "2026-12-14T03:27:09+00:00",
+   "statements": 1243,
+   "statements_of_labelled_subjects": 1243,
+   "facts_kept": 175,
+   "dropped": {
+    "two values at once": 6,
+    "no usable period": 1
+   }
+  },
+  "P35": {
+   "retrieved": "2026-12-14T03:30:16+00:00",
+   "statements": 957,
+   "statements_of_labelled_subjects": 957,
+   "facts_kept": 179,
+   "dropped": {
+    "two values at once": 15
+   }
+  },
+  "P36": {
+   "retrieved": "2026-12-14T04:03:38+00:00",
+   "statements": 95,
+   "statements_of_labelled_subjects": 81,
+   "facts_kept": 34,
+   "dropped": {
+    "two values at once": 3
+   }
+  }
+ },
+ "splits": {
+  "dev": {
+   "documents": 317,
+   "facts": 55,
+   "by_relation": {
+    "P36": 47,
+    "P169": 46,
+    "P6": 53,
+    "P35": 55,
+    "P488": 51,
+    "P286": 44,
+    "P19": 21
+   },
+   "by_case": {
+    "first value": 54,
+    "confirmation": 171,
+    "wrong value": 10,
+    "genuine change": 61,
+    "outdated restatement": 21
+   },
+   "facts_with_change": 17
+  },
+  "test": {
+   "documents": 318,
+   "facts": 63,
+   "by_relation": {
+    "P6": 57,
+    "P488": 48,
+    "P36": 48,
+    "P169": 48,
+    "P35": 49,
+    "P19": 20,
+    "P286": 48
+   },
+   "by_case": {
+    "first value": 63,
+    "confirmation": 160,
+    "genuine change": 57,
+    "outdated restatement": 19,
+    "wrong value": 19
+   },
+   "facts_with_change": 18
+  }
+ }
+}

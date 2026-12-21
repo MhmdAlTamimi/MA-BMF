@@ -1,0 +1,32 @@
+{
+ "description": "Same as case A, but the late document is written in the present tense with no date, as a reprinted old article would be. Question: with no date in the text, which start date does the fact get? Invented timeline, styled on a Wikidata P169 (chief executive officer) statement list: Dana Moreau 2012-2015, Ben Hartley 2015-2020, Cara Lindqvist 2020-now. Documents are fed in the order listed; 'published' is the document date given to the framework. Correct end state: Cara Lindqvist is the current CEO.",
+ "episodes": [
+  {
+   "id": "B1",
+   "published": "2015-03-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Ben Hartley",
+   "case": "first value",
+   "true_at_publication": true,
+   "text": "Ben Hartley is the chief executive officer of Norvale Systems."
+  },
+  {
+   "id": "B2",
+   "published": "2020-06-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Cara Lindqvist",
+   "case": "genuine change",
+   "true_at_publication": true,
+   "text": "Cara Lindqvist is the chief executive officer of Norvale Systems."
+  },
+  {
+   "id": "B3",
+   "published": "2021-02-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Dana Moreau",
+   "case": "outdated restatement, value not seen before, no date in text",
+   "true_at_publication": false,
+   "text": "Dana Moreau is the chief executive officer of Norvale Systems."
+  }
+ ]
+}

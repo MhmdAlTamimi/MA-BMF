@@ -1,0 +1,23 @@
+{
+ "description": "The documents' real dates are unknown, so the caller passes the upload day (2024-05-01) for both, as Graphiti requires a date. They are uploaded in the true order. Question: what happens when two clashing facts get the same start date? Invented timeline, styled on a Wikidata P169 (chief executive officer) statement list: Ben Hartley 2015-03-01 to 2020-06-01, Cara Lindqvist 2020-06-01 to now. Correct end state: Cara Lindqvist is current. Documents are fed in the order listed; 'published' is the document date given to the framework.",
+ "episodes": [
+  {
+   "id": "D1",
+   "published": "2024-05-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Ben Hartley",
+   "case": "first value, real date unknown",
+   "true_at_publication": false,
+   "text": "Ben Hartley is the chief executive officer of Norvale Systems."
+  },
+  {
+   "id": "D2",
+   "published": "2024-05-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Cara Lindqvist",
+   "case": "genuine change, real date unknown",
+   "true_at_publication": true,
+   "text": "Cara Lindqvist is the chief executive officer of Norvale Systems."
+  }
+ ]
+}

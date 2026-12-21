@@ -1,0 +1,1466 @@
+{
+ "Q271753|P286": {
+  "subject_label": "Myanmar men's national football team",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q6871376",
+    "value_label": "Miodrag Radulović",
+    "start": "2019-04-20",
+    "end": "2019-10-21"
+   },
+   {
+    "value": "Q586370",
+    "value_label": "Antoine Hey",
+    "start": "2019-10-21",
+    "end": "2023-01-31"
+   },
+   {
+    "value": "Q1927401",
+    "value_label": "Michael Feichtenbeiner",
+    "start": "2023-03-01",
+    "end": "2024-08-13"
+   },
+   {
+    "value": "Q3869090",
+    "value_label": "Myo Hlaing Win",
+    "start": "2024-09-09",
+    "end": "2026-07-07"
+   },
+   {
+    "value": "Q1572946",
+    "value_label": "Jørn Andersen",
+    "start": "2026-07-08",
+    "end": null
+   }
+  ]
+ },
+ "Q7056973|P286": {
+  "subject_label": "North Texas Mean Green football",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q5387136",
+    "value_label": "Eric Morris",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q849823|P286": {
+  "subject_label": "Tigres UANL",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q768386",
+    "value_label": "Ricardo Ferretti",
+    "start": "2010-07-01",
+    "end": "2021-06-30"
+   },
+   {
+    "value": "Q551843",
+    "value_label": "Miguel Herrera",
+    "start": "2021-07-01",
+    "end": "2022-11-09"
+   },
+   {
+    "value": "Q772376",
+    "value_label": "Diego Cocca",
+    "start": "2023-01-01",
+    "end": "2023-02-09"
+   },
+   {
+    "value": "Q1893638",
+    "value_label": "Marco Antonio Ruiz",
+    "start": "2023-02-10",
+    "end": "2023-04-09"
+   },
+   {
+    "value": "Q2322882",
+    "value_label": "Robert Dante Siboldi",
+    "start": "2023-04-10",
+    "end": "2024-06-09"
+   },
+   {
+    "value": "Q612930",
+    "value_label": "Veljko Paunović",
+    "start": "2024-06-09",
+    "end": null
+   }
+  ]
+ },
+ "Q1388907|P286": {
+  "subject_label": "FK Igman Konjic",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q2056679",
+    "value_label": "Husref Musemić",
+    "start": "2024-06-22",
+    "end": "2024-11-06"
+   }
+  ]
+ },
+ "Q187528|P286": {
+  "subject_label": "R.S.C. Anderlecht",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q452815",
+    "value_label": "Raymond Goethals",
+    "start": "1988-02-10",
+    "end": "1989-06-01"
+   },
+   {
+    "value": "Q439777",
+    "value_label": "Fred Rutten",
+    "start": "2019-01-07",
+    "end": "2019-04-16"
+   },
+   {
+    "value": "Q601807",
+    "value_label": "Franky Vercauteren",
+    "start": "2019-10-14",
+    "end": "2020-08-17"
+   },
+   {
+    "value": "Q201381",
+    "value_label": "Vincent Kompany",
+    "start": "2020-08-17",
+    "end": "2022-05-31"
+   },
+   {
+    "value": "Q14107962",
+    "value_label": "Felice Mazzù",
+    "start": "2022-05-31",
+    "end": "2022-10-24"
+   },
+   {
+    "value": "Q113733533",
+    "value_label": "Robin Veldman",
+    "start": "2022-10-25",
+    "end": "2022-12-01"
+   },
+   {
+    "value": "Q115547102",
+    "value_label": "Brian Riemer",
+    "start": "2022-12-01",
+    "end": "2024-09-18"
+   },
+   {
+    "value": "Q765038",
+    "value_label": "David Hubert",
+    "start": "2024-09-19",
+    "end": "2025-03-19"
+   },
+   {
+    "value": "Q738429",
+    "value_label": "Besnik Hasi",
+    "start": "2025-03-20",
+    "end": "2026-02-01"
+   },
+   {
+    "value": "Q42097417",
+    "value_label": "Edward Still",
+    "start": "2026-02-02",
+    "end": "2026-02-09"
+   },
+   {
+    "value": "Q2552765",
+    "value_label": "Jérémy Taravel",
+    "start": "2026-02-09",
+    "end": "2026-06-01"
+   },
+   {
+    "value": "Q126406885",
+    "value_label": "Vítor Bruno",
+    "start": "2026-06-24",
+    "end": null
+   }
+  ]
+ },
+ "Q6118035|P286": {
+  "subject_label": "Jacksonville State Gamecocks men's basketball",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7297589",
+    "value_label": "Ray Harper",
+    "start": "2016-04-07",
+    "end": null
+   }
+  ]
+ },
+ "Q12760457|P286": {
+  "subject_label": "FK Železničar Pančevo",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q6771248",
+    "value_label": "Marko Savić",
+    "start": "2024-06-10",
+    "end": "2024-11-06"
+   },
+   {
+    "value": "Q7281546",
+    "value_label": "Radomir Koković",
+    "start": "2025-03-04",
+    "end": null
+   }
+  ]
+ },
+ "Q7598725|P286": {
+  "subject_label": "Stanford Cardinal football",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7846979",
+    "value_label": "Troy Taylor",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q96397011|P286": {
+  "subject_label": "OFK Mladost Donja Gorica",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7281337",
+    "value_label": "Radislav Dragićević",
+    "start": "2023-08-31",
+    "end": "2024-03-14"
+   },
+   {
+    "value": "Q3875749",
+    "value_label": "Neđeljko Vlahović",
+    "start": "2024-06-17",
+    "end": "2025-06-14"
+   },
+   {
+    "value": "Q6771293",
+    "value_label": "Marko Šćepanović",
+    "start": "2025-07-07",
+    "end": null
+   }
+  ]
+ },
+ "Q5060643|P286": {
+  "subject_label": "Central Connecticut Blue Devils men's basketball",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q100921514",
+    "value_label": "Patrick Sellers",
+    "start": "2021-05-10",
+    "end": null
+   }
+  ]
+ },
+ "Q107008630|P286": {
+  "subject_label": "ŽFK Vitsebsk",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q18809012",
+    "value_label": "Sergey Vekhtev",
+    "start": "2021-03-01",
+    "end": "2021-09-01"
+   },
+   {
+    "value": "Q65682222",
+    "value_label": "Antuan Maiorov",
+    "start": "2021-09-01",
+    "end": "2022-06-01"
+   },
+   {
+    "value": "Q139742428",
+    "value_label": "Viktar Pietraška",
+    "start": "2022-07-01",
+    "end": "2023-02-01"
+   },
+   {
+    "value": "Q60829558",
+    "value_label": "Vasiĺ Dziatlaŭ",
+    "start": "2023-02-01",
+    "end": "2023-07-19"
+   },
+   {
+    "value": "Q18809012",
+    "value_label": "Sergey Vekhtev",
+    "start": "2023-07-19",
+    "end": null
+   }
+  ]
+ },
+ "Q152051|P169": {
+  "subject_label": "Bayer",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q15854029",
+    "value_label": "Werner Baumann",
+    "start": "2016-01-01",
+    "end": "2023-01-01"
+   },
+   {
+    "value": "Q121148056",
+    "value_label": "Bill Anderson",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q688950|P169": {
+  "subject_label": "Kudelski Group",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q2848049",
+    "value_label": "André Kudelski",
+    "start": "1991-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1672300|P169": {
+  "subject_label": "Ipsos",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q4886263",
+    "value_label": "Ben Page",
+    "start": "2021-09-01",
+    "end": "2025-09-15"
+   },
+   {
+    "value": "Q33283563",
+    "value_label": "Jean-Laurent Poitou",
+    "start": "2025-09-15",
+    "end": "2026-07-31"
+   }
+  ]
+ },
+ "Q1536176|P169": {
+  "subject_label": "Smurfit Westrock Group",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q81942695",
+    "value_label": "Anthony Smurfit",
+    "start": "2015-09-01",
+    "end": null
+   }
+  ]
+ },
+ "Q7514996|P169": {
+  "subject_label": "Silicon Valley Leadership Group",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q5040245",
+    "value_label": "Carl Guardino",
+    "start": "1997-01-01",
+    "end": "2020-08-01"
+   },
+   {
+    "value": "Q117183075",
+    "value_label": "Ahmad Thomas",
+    "start": "2020-08-10",
+    "end": null
+   }
+  ]
+ },
+ "Q142199262|P169": {
+  "subject_label": "Sorrento Property Group",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q141680765",
+    "value_label": "Rafi Toledano",
+    "start": "2019-09-01",
+    "end": null
+   }
+  ]
+ },
+ "Q3410475|P169": {
+  "subject_label": "Groupe actu",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q33105271",
+    "value_label": "Martine Laruaz",
+    "start": "2000-01-01",
+    "end": "2003-01-01"
+   },
+   {
+    "value": "Q124807690",
+    "value_label": "Bruno de Boursetty",
+    "start": "2003-01-01",
+    "end": "2005-01-01"
+   }
+  ]
+ },
+ "Q1667757|P169": {
+  "subject_label": "International Institute of Social History",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q2205680",
+    "value_label": "Leo Lucassen",
+    "start": "2020-04-01",
+    "end": null
+   }
+  ]
+ },
+ "Q593786|P169": {
+  "subject_label": "BT Group",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q1082789",
+    "value_label": "Ian Livingstone",
+    "start": "2008-06-01",
+    "end": "2013-08-01"
+   },
+   {
+    "value": "Q15990217",
+    "value_label": "Gavin Patterson",
+    "start": "2013-08-01",
+    "end": "2019-01-01"
+   },
+   {
+    "value": "Q35243613",
+    "value_label": "Philip Jansen",
+    "start": "2019-02-01",
+    "end": "2024-01-01"
+   },
+   {
+    "value": "Q28914897",
+    "value_label": "Allison Kirkby",
+    "start": "2024-02-01",
+    "end": null
+   }
+  ]
+ },
+ "Q16326965|P169": {
+  "subject_label": "Matternet",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q23670498",
+    "value_label": "Andreas Raptopoulos",
+    "start": "2011-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1020844|P488": {
+  "subject_label": "Alliance '90/The Greens Hamburg",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q74408",
+    "value_label": "Anja Hajduk",
+    "start": "2002-01-01",
+    "end": "2008-01-01"
+   },
+   {
+    "value": "Q1735887",
+    "value_label": "Katharina Fegebank",
+    "start": "2008-06-26",
+    "end": "2015-05-29"
+   },
+   {
+    "value": "Q19362193",
+    "value_label": "Anna Gallina",
+    "start": "2015-05-30",
+    "end": "2021-05-30"
+   },
+   {
+    "value": "Q87125277",
+    "value_label": "Maryam Blumenthal",
+    "start": "2021-05-30",
+    "end": null
+   }
+  ]
+ },
+ "Q6130909|P488": {
+  "subject_label": "Sociedad Gestora de Televisión Net TV",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q115909023",
+    "value_label": "Pablo Pereiro Lage",
+    "start": "2022-03-21",
+    "end": null
+   }
+  ]
+ },
+ "Q1513561|P488": {
+  "subject_label": "Cour de Justice de la République",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q66821380",
+    "value_label": "Louis Gondre",
+    "start": "1994-01-01",
+    "end": "1997-01-01"
+   },
+   {
+    "value": "Q66821384",
+    "value_label": "Christian Le Gunéhec",
+    "start": "1997-01-01",
+    "end": "2000-01-01"
+   },
+   {
+    "value": "Q66821393",
+    "value_label": "Henri-Claude Le Gall",
+    "start": "2000-01-01",
+    "end": "2011-01-01"
+   },
+   {
+    "value": "Q66821400",
+    "value_label": "Jean-Pierre Feydeau",
+    "start": "2011-01-01",
+    "end": "2012-01-01"
+   },
+   {
+    "value": "Q28496233",
+    "value_label": "Martine Ract-Madoux",
+    "start": "2012-11-19",
+    "end": "2017-01-01"
+   },
+   {
+    "value": "Q65507219",
+    "value_label": "Jean-Baptiste Parlos",
+    "start": "2018-01-26",
+    "end": "2019-01-01"
+   },
+   {
+    "value": "Q3035377",
+    "value_label": "Dominique Pauthe",
+    "start": "2019-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q8579145|P488": {
+  "subject_label": "New Development Bank",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q40722",
+    "value_label": "Dilma Rousseff",
+    "start": "2023-03-24",
+    "end": null
+   }
+  ]
+ },
+ "Q1202917|P488": {
+  "subject_label": "Deutsche Gesellschaft für Musikpsychologie",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q95990",
+    "value_label": "Helga de La Motte-Haber",
+    "start": "1983-01-01",
+    "end": "1990-01-01"
+   },
+   {
+    "value": "Q43143134",
+    "value_label": "Klaus-Ernst Behne",
+    "start": "1991-01-01",
+    "end": "1997-01-01"
+   },
+   {
+    "value": "Q18020772",
+    "value_label": "Heiner Gembris",
+    "start": "1998-01-01",
+    "end": "2001-01-01"
+   },
+   {
+    "value": "Q1723963",
+    "value_label": "Reinhard Kopiez",
+    "start": "2002-01-01",
+    "end": "2005-01-01"
+   },
+   {
+    "value": "Q95635268",
+    "value_label": "Andreas C. Lehmann",
+    "start": "2006-01-01",
+    "end": "2013-01-01"
+   },
+   {
+    "value": "Q91395950",
+    "value_label": "Michael Oehler",
+    "start": "2014-01-01",
+    "end": "2021-01-01"
+   },
+   {
+    "value": "Q57659878",
+    "value_label": "Clemens Wöllner",
+    "start": "2022-01-01",
+    "end": "2026-01-01"
+   },
+   {
+    "value": "Q99481170",
+    "value_label": "Kathrin Schlemmer",
+    "start": "2026-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q5761246|P488": {
+  "subject_label": "CEDRO",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q451764",
+    "value_label": "Carme Riera",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q23905721|P488": {
+  "subject_label": "Independent Authority for Fiscal Responsibility",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q23939777",
+    "value_label": "José Luis Escrivá Belmonte",
+    "start": "2014-01-01",
+    "end": "2020-01-01"
+   },
+   {
+    "value": "Q85626635",
+    "value_label": "Cristina Herrero Sánchez",
+    "start": "2020-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q118998075|P488": {
+  "subject_label": "Association pour l’Antiquité Tardive",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q119010535",
+    "value_label": "Caroline d'Annoville",
+    "start": "2022-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q241|P6": {
+  "subject_label": "Cuba",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q1932603",
+    "value_label": "Miguel Díaz-Canel",
+    "start": "2018-04-19",
+    "end": "2019-10-10"
+   },
+   {
+    "value": "Q79358625",
+    "value_label": "Manuel Marrero Cruz",
+    "start": "2019-12-21",
+    "end": null
+   }
+  ]
+ },
+ "Q1027|P6": {
+  "subject_label": "Mauritius",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q3401447",
+    "value_label": "Pravind Jugnauth",
+    "start": "2017-01-23",
+    "end": null
+   }
+  ]
+ },
+ "Q974|P6": {
+  "subject_label": "Democratic Republic of the Congo",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q29239480",
+    "value_label": "Bruno Tshibala",
+    "start": "2017-04-07",
+    "end": "2019-09-07"
+   },
+   {
+    "value": "Q63967715",
+    "value_label": "Ilunga Ilunkamba Sylvestre",
+    "start": "2019-09-07",
+    "end": null
+   }
+  ]
+ },
+ "Q970|P6": {
+  "subject_label": "Comoros",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q515602",
+    "value_label": "Azali Assoumani",
+    "start": "2016-05-26",
+    "end": null
+   }
+  ]
+ },
+ "Q26988|P6": {
+  "subject_label": "Cook Islands",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q2569345",
+    "value_label": "Henry Puna",
+    "start": "2010-11-30",
+    "end": "2020-10-01"
+   },
+   {
+    "value": "Q6766871",
+    "value_label": "Mark Brown",
+    "start": "2020-10-01",
+    "end": null
+   }
+  ]
+ },
+ "Q227|P6": {
+  "subject_label": "Azerbaijan",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q12850075",
+    "value_label": "Ali Asadov",
+    "start": "2018-10-08",
+    "end": null
+   }
+  ]
+ },
+ "Q869|P6": {
+  "subject_label": "Thailand",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q13026319",
+    "value_label": "Paetongtarn Shinawatra",
+    "start": "2024-08-16",
+    "end": "2025-07-03"
+   },
+   {
+    "value": "Q13018661",
+    "value_label": "Phumtham Wechayachai",
+    "start": "2025-07-03",
+    "end": null
+   }
+  ]
+ },
+ "Q730|P6": {
+  "subject_label": "Suriname",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q440403",
+    "value_label": "Jennifer Geerlings-Simons",
+    "start": "2025-07-16",
+    "end": null
+   }
+  ]
+ },
+ "Q145|P6": {
+  "subject_label": "United Kingdom",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q10664",
+    "value_label": "Neville Chamberlain",
+    "start": "1937-05-28",
+    "end": "1940-05-10"
+   },
+   {
+    "value": "Q8016",
+    "value_label": "Winston Churchill",
+    "start": "1940-05-10",
+    "end": "1945-07-26"
+   },
+   {
+    "value": "Q129006",
+    "value_label": "Clement Attlee",
+    "start": "1945-07-26",
+    "end": "1951-10-26"
+   },
+   {
+    "value": "Q8016",
+    "value_label": "Winston Churchill",
+    "start": "1951-10-26",
+    "end": "1955-04-06"
+   },
+   {
+    "value": "Q128995",
+    "value_label": "Anthony Eden",
+    "start": "1955-04-06",
+    "end": "1957-01-10"
+   },
+   {
+    "value": "Q128985",
+    "value_label": "Harold Macmillan",
+    "start": "1957-01-10",
+    "end": "1963-10-19"
+   },
+   {
+    "value": "Q128976",
+    "value_label": "Alec Douglas-Home",
+    "start": "1963-10-19",
+    "end": "1964-10-16"
+   },
+   {
+    "value": "Q128956",
+    "value_label": "Harold Wilson",
+    "start": "1964-10-16",
+    "end": "1970-06-19"
+   },
+   {
+    "value": "Q128967",
+    "value_label": "Edward Heath",
+    "start": "1970-06-19",
+    "end": "1974-03-04"
+   },
+   {
+    "value": "Q128956",
+    "value_label": "Harold Wilson",
+    "start": "1974-03-04",
+    "end": "1976-04-05"
+   },
+   {
+    "value": "Q9576",
+    "value_label": "James Callaghan",
+    "start": "1976-04-05",
+    "end": "1979-05-04"
+   },
+   {
+    "value": "Q7416",
+    "value_label": "Margaret Thatcher",
+    "start": "1979-05-04",
+    "end": "1990-11-28"
+   },
+   {
+    "value": "Q9559",
+    "value_label": "John Major",
+    "start": "1990-11-28",
+    "end": "1997-05-02"
+   },
+   {
+    "value": "Q9545",
+    "value_label": "Tony Blair",
+    "start": "1997-05-02",
+    "end": "2007-06-27"
+   },
+   {
+    "value": "Q192",
+    "value_label": "David Cameron",
+    "start": "2010-05-11",
+    "end": "2016-07-12"
+   },
+   {
+    "value": "Q264766",
+    "value_label": "Theresa May",
+    "start": "2016-07-13",
+    "end": "2019-07-24"
+   },
+   {
+    "value": "Q180589",
+    "value_label": "Boris Johnson",
+    "start": "2019-07-24",
+    "end": "2022-09-06"
+   },
+   {
+    "value": "Q6383803",
+    "value_label": "Keir Starmer",
+    "start": "2024-07-05",
+    "end": "2026-07-20"
+   },
+   {
+    "value": "Q269909",
+    "value_label": "Andy Burnham",
+    "start": "2026-07-20",
+    "end": null
+   }
+  ]
+ },
+ "Q837|P35": {
+  "subject_label": "Nepal",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57441",
+    "value_label": "Ram Baran Yadav",
+    "start": "2008-07-23",
+    "end": "2015-10-29"
+   },
+   {
+    "value": "Q16193958",
+    "value_label": "Bidya Devi Bhandari",
+    "start": "2015-10-29",
+    "end": "2023-01-01"
+   },
+   {
+    "value": "Q3183124",
+    "value_label": "Ram Chandra Poudel",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q229|P35": {
+  "subject_label": "Cyprus",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q48905549",
+    "value_label": "Nicos Christodoulides",
+    "start": "2023-02-28",
+    "end": null
+   }
+  ]
+ },
+ "Q189|P35": {
+  "subject_label": "Iceland",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57284",
+    "value_label": "Ólafur Ragnar Grímsson",
+    "start": "1996-08-01",
+    "end": "2016-07-31"
+   },
+   {
+    "value": "Q24045706",
+    "value_label": "Guðni Jóhannesson",
+    "start": "2016-08-01",
+    "end": "2024-07-31"
+   },
+   {
+    "value": "Q24494577",
+    "value_label": "Halla Tómasdóttir",
+    "start": "2024-08-01",
+    "end": null
+   }
+  ]
+ },
+ "Q347|P35": {
+  "subject_label": "Liechtenstein",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57454",
+    "value_label": "Hans-Adam II, Prince of Liechtenstein",
+    "start": "1989-11-13",
+    "end": null
+   }
+  ]
+ },
+ "Q1044|P35": {
+  "subject_label": "Sierra Leone",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57460",
+    "value_label": "Ernest Bai Koroma",
+    "start": "2007-09-17",
+    "end": "2018-04-04"
+   },
+   {
+    "value": "Q283829",
+    "value_label": "Julius Maada Bio",
+    "start": "2018-04-04",
+    "end": null
+   }
+  ]
+ },
+ "Q730|P35": {
+  "subject_label": "Suriname",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q440403",
+    "value_label": "Jennifer Geerlings-Simons",
+    "start": "2025-07-16",
+    "end": null
+   }
+  ]
+ },
+ "Q697|P35": {
+  "subject_label": "Nauru",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57543",
+    "value_label": "Sprent Dabwido",
+    "start": "2011-11-15",
+    "end": "2013-01-01"
+   },
+   {
+    "value": "Q563297",
+    "value_label": "Baron Waqa",
+    "start": "2013-06-11",
+    "end": "2019-08-27"
+   },
+   {
+    "value": "Q66765492",
+    "value_label": "Lionel Aingimea",
+    "start": "2019-08-27",
+    "end": "2022-09-29"
+   },
+   {
+    "value": "Q109781648",
+    "value_label": "Russ J Kun",
+    "start": "2022-09-29",
+    "end": "2023-09-30"
+   },
+   {
+    "value": "Q58096",
+    "value_label": "David Adeang",
+    "start": "2023-09-30",
+    "end": null
+   }
+  ]
+ },
+ "Q1020|P35": {
+  "subject_label": "Malawi",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q16202782",
+    "value_label": "Lazarus Chakwera",
+    "start": "2020-06-28",
+    "end": null
+   }
+  ]
+ },
+ "Q145|P35": {
+  "subject_label": "United Kingdom",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q590227",
+    "value_label": "Edward VIII",
+    "start": "1936-01-20",
+    "end": "1936-12-11"
+   },
+   {
+    "value": "Q280856",
+    "value_label": "George VI",
+    "start": "1936-12-11",
+    "end": "1952-02-06"
+   },
+   {
+    "value": "Q9682",
+    "value_label": "Elizabeth II",
+    "start": "1952-02-06",
+    "end": "2022-09-08"
+   },
+   {
+    "value": "Q43274",
+    "value_label": "Charles III",
+    "start": "2022-09-08",
+    "end": null
+   }
+  ]
+ },
+ "Q159|P36": {
+  "subject_label": "Russia",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q649",
+    "value_label": "Moscow",
+    "start": "1918-03-11",
+    "end": null
+   }
+  ]
+ },
+ "Q41|P36": {
+  "subject_label": "Greece",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q3720429",
+    "value_label": "Aegina",
+    "start": "1826-11-11",
+    "end": "1828-01-01"
+   },
+   {
+    "value": "Q202337",
+    "value_label": "Nafplio",
+    "start": "1828-01-01",
+    "end": "1833-01-01"
+   },
+   {
+    "value": "Q1524",
+    "value_label": "Athens",
+    "start": "1834-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q16|P36": {
+  "subject_label": "Canada",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q1930",
+    "value_label": "Ottawa",
+    "start": "1867-05-15",
+    "end": null
+   }
+  ]
+ },
+ "Q1033|P36": {
+  "subject_label": "Nigeria",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q8673",
+    "value_label": "Lagos",
+    "start": "1914-01-01",
+    "end": "1991-12-12"
+   },
+   {
+    "value": "Q3787",
+    "value_label": "Abuja",
+    "start": "1991-12-12",
+    "end": null
+   }
+  ]
+ },
+ "Q702|P36": {
+  "subject_label": "Federated States of Micronesia",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q514165",
+    "value_label": "Kolonia",
+    "start": "1979-01-01",
+    "end": "1989-01-01"
+   },
+   {
+    "value": "Q42751",
+    "value_label": "Palikir",
+    "start": "1989-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q33|P36": {
+  "subject_label": "Finland",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q38511",
+    "value_label": "Turku",
+    "start": "1809-09-17",
+    "end": "1812-04-08"
+   },
+   {
+    "value": "Q1757",
+    "value_label": "Helsinki",
+    "start": "1812-04-08",
+    "end": null
+   }
+  ]
+ },
+ "Q408|P36": {
+  "subject_label": "Australia",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q3141",
+    "value_label": "Melbourne",
+    "start": "1901-01-01",
+    "end": "1927-05-09"
+   },
+   {
+    "value": "Q3114",
+    "value_label": "Canberra",
+    "start": "1927-05-09",
+    "end": null
+   }
+  ]
+ },
+ "Q39|P36": {
+  "subject_label": "Switzerland",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q70",
+    "value_label": "Bern",
+    "start": "1848-11-28",
+    "end": null
+   }
+  ]
+ },
+ "Q43|P36": {
+  "subject_label": "Turkey",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q3640",
+    "value_label": "Ankara",
+    "start": "1923-10-29",
+    "end": null
+   }
+  ]
+ },
+ "Q1008|P36": {
+  "subject_label": "Ivory Coast",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q1515",
+    "value_label": "Abidjan",
+    "start": "1933-01-01",
+    "end": "1983-03-01"
+   },
+   {
+    "value": "Q3768",
+    "value_label": "Yamoussoukro",
+    "start": "1983-03-01",
+    "end": null
+   }
+  ]
+ },
+ "Q801|P36": {
+  "subject_label": "Israel",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q1218",
+    "value_label": "Jerusalem",
+    "start": "1949-11-07",
+    "end": null
+   }
+  ]
+ },
+ "Q30|P36": {
+  "subject_label": "United States",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q60",
+    "value_label": "New York City",
+    "start": "1785-01-11",
+    "end": "1790-12-05"
+   },
+   {
+    "value": "Q1345",
+    "value_label": "Philadelphia",
+    "start": "1790-12-06",
+    "end": "1800-05-14"
+   },
+   {
+    "value": "Q61",
+    "value_label": "Washington, D.C.",
+    "start": "1800-11-17",
+    "end": null
+   }
+  ]
+ },
+ "Q440403|P19": {
+  "subject_label": "Jennifer Geerlings-Simons",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q3001",
+    "value_label": "Paramaribo",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q2848049|P19": {
+  "subject_label": "André Kudelski",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q807",
+    "value_label": "Lausanne",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q180589|P19": {
+  "subject_label": "Boris Johnson",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q455587",
+    "value_label": "Upper East Side",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q515602|P19": {
+  "subject_label": "Azali Assoumani",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q3317188",
+    "value_label": "Mitsoudjé",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q10664|P19": {
+  "subject_label": "Neville Chamberlain",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q2256",
+    "value_label": "Birmingham",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q117183075|P19": {
+  "subject_label": "Ahmad Thomas",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q99",
+    "value_label": "California",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q66821384|P19": {
+  "subject_label": "Christian Le Gunéhec",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q62958",
+    "value_label": "Auray",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q63967715|P19": {
+  "subject_label": "Ilunga Ilunkamba Sylvestre",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q217242",
+    "value_label": "Katanga Province",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q128995|P19": {
+  "subject_label": "Anthony Eden",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q179815",
+    "value_label": "Durham",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q1735887|P19": {
+  "subject_label": "Katharina Fegebank",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q155226",
+    "value_label": "Bad Oldesloe",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q85626635|P19": {
+  "subject_label": "Cristina Herrero Sánchez",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q2807",
+    "value_label": "Madrid",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q40722|P19": {
+  "subject_label": "Dilma Rousseff",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q42800",
+    "value_label": "Belo Horizonte",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q6383803|P19": {
+  "subject_label": "Keir Starmer",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q5273898",
+    "value_label": "Southwark",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q128976|P19": {
+  "subject_label": "Alec Douglas-Home",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q124184",
+    "value_label": "Mayfair",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q28496233|P19": {
+  "subject_label": "Martine Ract-Madoux",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q48958",
+    "value_label": "Neuilly-sur-Seine",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q264766|P19": {
+  "subject_label": "Theresa May",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q208262",
+    "value_label": "Eastbourne",
+    "start": null,
+    "end": null
+   }
+  ]
+ }
+}

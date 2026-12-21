@@ -1,2 +1,28 @@
 *.docx
 *.pdf
+
+# local environment and secrets
+.venv/
+.venvs/
+.env
+.tools/
+__pycache__/
+*.pyc
+
+# run artefacts that hold local databases
+results/**/qdrant/
+results/**/*.db
+~$*
+
+# temporary file of the Wikidata fetch script
+data/raw/**/_last_response.json
+
+# run outputs (about 90 MB): shared outside git
+results/
+edge-cases/*/results/
+
+# HoH download (28 MB): fetched again with the command in README.md
+data/raw/hoh/
+
+# private chat log
+claude-code-chat-log.txt

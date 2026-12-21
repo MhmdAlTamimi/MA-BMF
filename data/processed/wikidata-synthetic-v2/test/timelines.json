@@ -1,0 +1,1232 @@
+{
+ "Q7056973|P286": {
+  "subject_label": "North Texas Mean Green football",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q5387136",
+    "value_label": "Eric Morris",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1388907|P286": {
+  "subject_label": "FK Igman Konjic",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q2056679",
+    "value_label": "Husref Musemić",
+    "start": "2024-06-22",
+    "end": "2024-11-06"
+   }
+  ]
+ },
+ "Q6118035|P286": {
+  "subject_label": "Jacksonville State Gamecocks men's basketball",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7297589",
+    "value_label": "Ray Harper",
+    "start": "2016-04-07",
+    "end": null
+   }
+  ]
+ },
+ "Q271753|P286": {
+  "subject_label": "Myanmar men's national football team",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q6871376",
+    "value_label": "Miodrag Radulović",
+    "start": "2019-04-20",
+    "end": "2019-10-21"
+   },
+   {
+    "value": "Q586370",
+    "value_label": "Antoine Hey",
+    "start": "2019-10-21",
+    "end": "2023-01-31"
+   },
+   {
+    "value": "Q1927401",
+    "value_label": "Michael Feichtenbeiner",
+    "start": "2023-03-01",
+    "end": "2024-08-13"
+   },
+   {
+    "value": "Q3869090",
+    "value_label": "Myo Hlaing Win",
+    "start": "2024-09-09",
+    "end": "2026-07-07"
+   },
+   {
+    "value": "Q1572946",
+    "value_label": "Jørn Andersen",
+    "start": "2026-07-08",
+    "end": null
+   }
+  ]
+ },
+ "Q7598725|P286": {
+  "subject_label": "Stanford Cardinal football",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7846979",
+    "value_label": "Troy Taylor",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q849823|P286": {
+  "subject_label": "Tigres UANL",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q768386",
+    "value_label": "Ricardo Ferretti",
+    "start": "2010-07-01",
+    "end": "2021-06-30"
+   },
+   {
+    "value": "Q551843",
+    "value_label": "Miguel Herrera",
+    "start": "2021-07-01",
+    "end": "2022-11-09"
+   },
+   {
+    "value": "Q772376",
+    "value_label": "Diego Cocca",
+    "start": "2023-01-01",
+    "end": "2023-02-09"
+   },
+   {
+    "value": "Q1893638",
+    "value_label": "Marco Antonio Ruiz",
+    "start": "2023-02-10",
+    "end": "2023-04-09"
+   },
+   {
+    "value": "Q2322882",
+    "value_label": "Robert Dante Siboldi",
+    "start": "2023-04-10",
+    "end": "2024-06-09"
+   },
+   {
+    "value": "Q612930",
+    "value_label": "Veljko Paunović",
+    "start": "2024-06-09",
+    "end": null
+   }
+  ]
+ },
+ "Q5060643|P286": {
+  "subject_label": "Central Connecticut Blue Devils men's basketball",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q100921514",
+    "value_label": "Patrick Sellers",
+    "start": "2021-05-10",
+    "end": null
+   }
+  ]
+ },
+ "Q187528|P286": {
+  "subject_label": "R.S.C. Anderlecht",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q452815",
+    "value_label": "Raymond Goethals",
+    "start": "1988-02-10",
+    "end": "1989-06-01"
+   },
+   {
+    "value": "Q439777",
+    "value_label": "Fred Rutten",
+    "start": "2019-01-07",
+    "end": "2019-04-16"
+   },
+   {
+    "value": "Q601807",
+    "value_label": "Franky Vercauteren",
+    "start": "2019-10-14",
+    "end": "2020-08-17"
+   },
+   {
+    "value": "Q201381",
+    "value_label": "Vincent Kompany",
+    "start": "2020-08-17",
+    "end": "2022-05-31"
+   },
+   {
+    "value": "Q14107962",
+    "value_label": "Felice Mazzù",
+    "start": "2022-05-31",
+    "end": "2022-10-24"
+   },
+   {
+    "value": "Q113733533",
+    "value_label": "Robin Veldman",
+    "start": "2022-10-25",
+    "end": "2022-12-01"
+   },
+   {
+    "value": "Q115547102",
+    "value_label": "Brian Riemer",
+    "start": "2022-12-01",
+    "end": "2024-09-18"
+   },
+   {
+    "value": "Q765038",
+    "value_label": "David Hubert",
+    "start": "2024-09-19",
+    "end": "2025-03-19"
+   },
+   {
+    "value": "Q738429",
+    "value_label": "Besnik Hasi",
+    "start": "2025-03-20",
+    "end": "2026-02-01"
+   },
+   {
+    "value": "Q42097417",
+    "value_label": "Edward Still",
+    "start": "2026-02-02",
+    "end": "2026-02-09"
+   },
+   {
+    "value": "Q2552765",
+    "value_label": "Jérémy Taravel",
+    "start": "2026-02-09",
+    "end": "2026-06-01"
+   },
+   {
+    "value": "Q126406885",
+    "value_label": "Vítor Bruno",
+    "start": "2026-06-24",
+    "end": null
+   }
+  ]
+ },
+ "Q459119|P286": {
+  "subject_label": "Chinese Taipei men's national football team",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q5526146",
+    "value_label": "Gary White",
+    "start": "2023-05-02",
+    "end": null
+   }
+  ]
+ },
+ "Q12760457|P286": {
+  "subject_label": "FK Železničar Pančevo",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q6771248",
+    "value_label": "Marko Savić",
+    "start": "2024-06-10",
+    "end": "2024-11-06"
+   },
+   {
+    "value": "Q7281546",
+    "value_label": "Radomir Koković",
+    "start": "2025-03-04",
+    "end": null
+   }
+  ]
+ },
+ "Q96397011|P286": {
+  "subject_label": "OFK Mladost Donja Gorica",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q7281337",
+    "value_label": "Radislav Dragićević",
+    "start": "2023-08-31",
+    "end": "2024-03-14"
+   },
+   {
+    "value": "Q3875749",
+    "value_label": "Neđeljko Vlahović",
+    "start": "2024-06-17",
+    "end": "2025-06-14"
+   },
+   {
+    "value": "Q6771293",
+    "value_label": "Marko Šćepanović",
+    "start": "2025-07-07",
+    "end": null
+   }
+  ]
+ },
+ "Q61052268|P286": {
+  "subject_label": "Akasaka Drivens",
+  "relation": "P286",
+  "periods": [
+   {
+    "value": "Q61052285",
+    "value_label": "Go Koshiyama",
+    "start": "2018-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q123577368|P169": {
+  "subject_label": "Hillsides",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q123581652",
+    "value_label": "Stacey R. Roth",
+    "start": "2020-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q171367|P169": {
+  "subject_label": "Jordan Grand Prix",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q173175",
+    "value_label": "Eddie Jordan",
+    "start": "1991-01-01",
+    "end": "2004-01-01"
+   }
+  ]
+ },
+ "Q861042|P169": {
+  "subject_label": "Western Union",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q19664798",
+    "value_label": "Hikmet Ersek",
+    "start": "2010-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q30254324|P169": {
+  "subject_label": "Agència de Qualitat i Avaluació Sanitàries de Catalunya",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q56871982",
+    "value_label": "César Velasco Muñoz",
+    "start": "2018-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q135551098|P169": {
+  "subject_label": "Ublo",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q135551346",
+    "value_label": "Flavien Douetteau",
+    "start": "2020-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q140635796|P169": {
+  "subject_label": "Leaders On Purpose",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q140635488",
+    "value_label": "Manal Bernoussi",
+    "start": "2022-11-16",
+    "end": null
+   }
+  ]
+ },
+ "Q1386924|P169": {
+  "subject_label": "FC Bayern München AG",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q152871",
+    "value_label": "Karl-Heinz Rummenigge",
+    "start": "2002-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1411292|P169": {
+  "subject_label": "Fidelity Investments",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q321125",
+    "value_label": "Abigail Johnson",
+    "start": "2014-10-01",
+    "end": null
+   }
+  ]
+ },
+ "Q142350004|P169": {
+  "subject_label": "conmeet",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q142350679",
+    "value_label": "Benedikt Kisner",
+    "start": "2023-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q54622143|P169": {
+  "subject_label": "Liu Chong Hing Investment Ltd.",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q96480013",
+    "value_label": "Liu Lit-chi",
+    "start": "2014-02-01",
+    "end": null
+   }
+  ]
+ },
+ "Q158205|P169": {
+  "subject_label": "Sanofi",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q19360238",
+    "value_label": "Olivier Brandicourt",
+    "start": "2015-04-01",
+    "end": "2019-09-01"
+   },
+   {
+    "value": "Q67029500",
+    "value_label": "Paul Hudson",
+    "start": "2019-09-01",
+    "end": null
+   }
+  ]
+ },
+ "Q139323566|P169": {
+  "subject_label": "Willingham's World Champion BBQ",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q139373993",
+    "value_label": "Paul T Holden",
+    "start": "2013-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q33026947|P169": {
+  "subject_label": "Ruhrbahn",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q447909",
+    "value_label": "Linda Kisabaka",
+    "start": "2025-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q223416|P169": {
+  "subject_label": "Orly Airport",
+  "relation": "P169",
+  "periods": [
+   {
+    "value": "Q12859009",
+    "value_label": "Marc Houalla",
+    "start": "2017-10-15",
+    "end": "2018-02-01"
+   },
+   {
+    "value": "Q50058323",
+    "value_label": "Régis Lacote",
+    "start": "2018-02-01",
+    "end": null
+   }
+  ]
+ },
+ "Q136724115|P488": {
+  "subject_label": "Masaryk Academy of Arts",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q12037864",
+    "value_label": "Miroslav Klivar",
+    "start": "1990-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1886920|P488": {
+  "subject_label": "Malaysian Chinese Association",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q713909",
+    "value_label": "Tan Cheng Lock",
+    "start": "1949-02-27",
+    "end": "1958-03-27"
+   },
+   {
+    "value": "Q713971",
+    "value_label": "Lim Chong Eu",
+    "start": "1958-03-27",
+    "end": "1959-07-01"
+   },
+   {
+    "value": "Q18236073",
+    "value_label": "Cheah Toon Lock",
+    "start": "1959-07-01",
+    "end": "1961-11-01"
+   },
+   {
+    "value": "Q2391961",
+    "value_label": "Tan Siew Sin",
+    "start": "1961-11-01",
+    "end": "1974-04-08"
+   },
+   {
+    "value": "Q12695775",
+    "value_label": "Lee San Choon",
+    "start": "1974-04-08",
+    "end": "1983-03-25"
+   },
+   {
+    "value": "Q7396042",
+    "value_label": "Neo Yee Pan",
+    "start": "1983-03-25",
+    "end": "1985-11-24"
+   },
+   {
+    "value": "Q12710998",
+    "value_label": "Tan Koon Swan",
+    "start": "1985-11-24",
+    "end": "1986-09-03"
+   },
+   {
+    "value": "Q6553703",
+    "value_label": "Ling Liong Sik",
+    "start": "1986-09-03",
+    "end": "2003-05-23"
+   },
+   {
+    "value": "Q716871",
+    "value_label": "Ong Ka Ting",
+    "start": "2003-05-23",
+    "end": "2008-10-18"
+   },
+   {
+    "value": "Q7093818",
+    "value_label": "Ong Tee Keat",
+    "start": "2008-10-18",
+    "end": "2010-03-28"
+   },
+   {
+    "value": "Q911132",
+    "value_label": "Chua Soi Lek",
+    "start": "2010-03-28",
+    "end": "2013-12-21"
+   },
+   {
+    "value": "Q1049213",
+    "value_label": "Liow Tiong Lai",
+    "start": "2013-12-21",
+    "end": "2018-11-04"
+   },
+   {
+    "value": "Q7979293",
+    "value_label": "Wee Ka Siong",
+    "start": "2018-11-04",
+    "end": null
+   }
+  ]
+ },
+ "Q359273|P488": {
+  "subject_label": "Roman Catholic Archdiocese of Tehran–Isfahan",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q104726645",
+    "value_label": "Dominique Mathieu",
+    "start": "2021-01-08",
+    "end": null
+   }
+  ]
+ },
+ "Q211004|P488": {
+  "subject_label": "Ecumenical Patriarchate of Constantinople",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q44501",
+    "value_label": "Bartholomew I of Constantinople",
+    "start": "1991-10-22",
+    "end": null
+   }
+  ]
+ },
+ "Q13031632|P488": {
+  "subject_label": "Ministry of Information of the Republic of Belarus",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q109061855",
+    "value_label": "Marat Markaw",
+    "start": "2024-06-13",
+    "end": "2026-04-09"
+   },
+   {
+    "value": "Q11695766",
+    "value_label": "Dzmitryi Zhuk",
+    "start": "2026-04-09",
+    "end": null
+   }
+  ]
+ },
+ "Q1130282|P488": {
+  "subject_label": "National Sports Committee of Indonesia",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q6757170",
+    "value_label": "Marciano Norman",
+    "start": "2019-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q5918089|P488": {
+  "subject_label": "Official Credit Institute",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q129981509",
+    "value_label": "Manuel Illueca",
+    "start": "2024-08-01",
+    "end": null
+   }
+  ]
+ },
+ "Q28494249|P488": {
+  "subject_label": "Mason Ewing Corporation",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q16855170",
+    "value_label": "Mason Ewing",
+    "start": "2023-07-19",
+    "end": null
+   }
+  ]
+ },
+ "Q114856386|P488": {
+  "subject_label": "Dialogue Franco-Russe",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q63655",
+    "value_label": "Thierry Mariani",
+    "start": "2012-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q1020844|P488": {
+  "subject_label": "Alliance '90/The Greens Hamburg",
+  "relation": "P488",
+  "periods": [
+   {
+    "value": "Q74408",
+    "value_label": "Anja Hajduk",
+    "start": "2002-01-01",
+    "end": "2008-01-01"
+   },
+   {
+    "value": "Q1735887",
+    "value_label": "Katharina Fegebank",
+    "start": "2008-06-26",
+    "end": "2015-05-29"
+   },
+   {
+    "value": "Q19362193",
+    "value_label": "Anna Gallina",
+    "start": "2015-05-30",
+    "end": "2021-05-30"
+   },
+   {
+    "value": "Q87125277",
+    "value_label": "Maryam Blumenthal",
+    "start": "2021-05-30",
+    "end": null
+   }
+  ]
+ },
+ "Q811|P6": {
+  "subject_label": "Nicaragua",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q57402",
+    "value_label": "Daniel Ortega",
+    "start": "1985-01-10",
+    "end": "1990-04-25"
+   },
+   {
+    "value": "Q114142",
+    "value_label": "Violeta Barrios de Chamorro",
+    "start": "1990-04-25",
+    "end": "1997-01-10"
+   },
+   {
+    "value": "Q356647",
+    "value_label": "Arnoldo Alemán",
+    "start": "1997-01-10",
+    "end": "2002-01-10"
+   },
+   {
+    "value": "Q311355",
+    "value_label": "Enrique Bolaños",
+    "start": "2002-01-10",
+    "end": "2007-01-10"
+   },
+   {
+    "value": "Q57402",
+    "value_label": "Daniel Ortega",
+    "start": "2007-01-10",
+    "end": null
+   }
+  ]
+ },
+ "Q213|P6": {
+  "subject_label": "Czech Republic",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q57434",
+    "value_label": "Václav Klaus",
+    "start": "1993-01-01",
+    "end": "1997-12-17"
+   },
+   {
+    "value": "Q548786",
+    "value_label": "Josef Tošovský",
+    "start": "1997-12-17",
+    "end": "1998-07-17"
+   },
+   {
+    "value": "Q29032",
+    "value_label": "Miloš Zeman",
+    "start": "1998-07-17",
+    "end": "2002-07-15"
+   },
+   {
+    "value": "Q32777",
+    "value_label": "Vladimír Špidla",
+    "start": "2002-07-15",
+    "end": "2004-08-04"
+   },
+   {
+    "value": "Q348896",
+    "value_label": "Stanislav Gross",
+    "start": "2004-08-04",
+    "end": "2005-04-25"
+   },
+   {
+    "value": "Q161671",
+    "value_label": "Jiří Paroubek",
+    "start": "2005-04-25",
+    "end": "2006-08-16"
+   },
+   {
+    "value": "Q155880",
+    "value_label": "Mirek Topolánek",
+    "start": "2006-08-16",
+    "end": "2009-04-09"
+   },
+   {
+    "value": "Q193675",
+    "value_label": "Jan Fischer",
+    "start": "2009-04-09",
+    "end": "2010-06-28"
+   },
+   {
+    "value": "Q35786",
+    "value_label": "Petr Nečas",
+    "start": "2010-06-28",
+    "end": "2013-06-25"
+   },
+   {
+    "value": "Q12025475",
+    "value_label": "Jiří Rusnok",
+    "start": "2013-06-25",
+    "end": "2014-01-29"
+   },
+   {
+    "value": "Q890971",
+    "value_label": "Bohuslav Sobotka",
+    "start": "2014-01-29",
+    "end": "2017-12-06"
+   },
+   {
+    "value": "Q10819807",
+    "value_label": "Andrej Babiš",
+    "start": "2017-12-06",
+    "end": "2021-11-28"
+   },
+   {
+    "value": "Q3377548",
+    "value_label": "Petr Fiala",
+    "start": "2021-11-28",
+    "end": "2025-12-09"
+   },
+   {
+    "value": "Q10819807",
+    "value_label": "Andrej Babiš",
+    "start": "2025-12-09",
+    "end": null
+   }
+  ]
+ },
+ "Q262|P6": {
+  "subject_label": "Algeria",
+  "relation": "P6",
+  "periods": [
+   {
+    "value": "Q2821166",
+    "value_label": "Abdelmadjid Tebboune",
+    "start": "2017-05-25",
+    "end": "2017-08-16"
+   },
+   {
+    "value": "Q57613",
+    "value_label": "Ahmad Uyahya",
+    "start": "2017-08-16",
+    "end": "2019-03-11"
+   },
+   {
+    "value": "Q20109520",
+    "value_label": "Noureddine Bedoui",
+    "start": "2019-03-11",
+    "end": "2019-12-19"
+   },
+   {
+    "value": "Q80100650",
+    "value_label": "Abd al-Aziz Jarad",
+    "start": "2019-12-28",
+    "end": "2021-06-30"
+   },
+   {
+    "value": "Q96612848",
+    "value_label": "Ayman ibn Abd ar-Rahman",
+    "start": "2021-06-30",
+    "end": "2023-11-11"
+   },
+   {
+    "value": "Q109784588",
+    "value_label": "Nadir al-Arbawi",
+    "start": "2023-11-11",
+    "end": "2025-08-28"
+   },
+   {
+    "value": "Q133540883",
+    "value_label": "Sifi Ghrieb",
+    "start": "2025-08-28",
+    "end": null
+   }
+  ]
+ },
+ "Q1246|P35": {
+  "subject_label": "Kosovo",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q193148",
+    "value_label": "Fatmir Sejdiu",
+    "start": "2008-02-17",
+    "end": "2010-09-27"
+   },
+   {
+    "value": "Q123004",
+    "value_label": "Behgjet Pacolli",
+    "start": "2011-02-22",
+    "end": "2011-03-30"
+   },
+   {
+    "value": "Q57509",
+    "value_label": "Atifete Jahjaga",
+    "start": "2011-04-07",
+    "end": "2016-04-07"
+   },
+   {
+    "value": "Q57634",
+    "value_label": "Hashim Thaçi",
+    "start": "2016-04-07",
+    "end": "2020-11-05"
+   },
+   {
+    "value": "Q13047644",
+    "value_label": "Vjosa Osmani",
+    "start": "2021-04-04",
+    "end": "2026-04-04"
+   },
+   {
+    "value": "Q13036897",
+    "value_label": "Albulena Haxhiu",
+    "start": "2026-04-04",
+    "end": null
+   }
+  ]
+ },
+ "Q1050|P35": {
+  "subject_label": "Eswatini",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57340",
+    "value_label": "Mswati III",
+    "start": "1986-04-25",
+    "end": null
+   }
+  ]
+ },
+ "Q224|P35": {
+  "subject_label": "Croatia",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q183703",
+    "value_label": "Franjo Tuđman",
+    "start": "1990-05-30",
+    "end": "1999-12-10"
+   },
+   {
+    "value": "Q146496",
+    "value_label": "Stjepan Mesić",
+    "start": "2000-02-18",
+    "end": "2010-02-18"
+   },
+   {
+    "value": "Q57258",
+    "value_label": "Ivo Josipović",
+    "start": "2010-02-19",
+    "end": "2015-02-19"
+   },
+   {
+    "value": "Q3176299",
+    "value_label": "Kolinda Grabar-Kitarović",
+    "start": "2015-02-19",
+    "end": "2020-02-18"
+   },
+   {
+    "value": "Q57687",
+    "value_label": "Zoran Milanović",
+    "start": "2020-02-19",
+    "end": null
+   }
+  ]
+ },
+ "Q1044|P35": {
+  "subject_label": "Sierra Leone",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q57460",
+    "value_label": "Ernest Bai Koroma",
+    "start": "2007-09-17",
+    "end": "2018-04-04"
+   },
+   {
+    "value": "Q283829",
+    "value_label": "Julius Maada Bio",
+    "start": "2018-04-04",
+    "end": null
+   }
+  ]
+ },
+ "Q1042|P35": {
+  "subject_label": "Seychelles",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q1568174",
+    "value_label": "Wavel Ramkalawan",
+    "start": "2020-10-26",
+    "end": "2025-10-26"
+   },
+   {
+    "value": "Q16190544",
+    "value_label": "Patrick Herminie",
+    "start": "2025-10-26",
+    "end": null
+   }
+  ]
+ },
+ "Q781|P35": {
+  "subject_label": "Antigua and Barbuda",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q43274",
+    "value_label": "Charles III",
+    "start": "2022-09-08",
+    "end": null
+   }
+  ]
+ },
+ "Q672|P35": {
+  "subject_label": "Tuvalu",
+  "relation": "P35",
+  "periods": [
+   {
+    "value": "Q9682",
+    "value_label": "Elizabeth II",
+    "start": "1978-01-01",
+    "end": "2022-09-08"
+   },
+   {
+    "value": "Q43274",
+    "value_label": "Charles III",
+    "start": "2022-09-08",
+    "end": null
+   }
+  ]
+ },
+ "Q43|P36": {
+  "subject_label": "Turkey",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q3640",
+    "value_label": "Ankara",
+    "start": "1923-10-29",
+    "end": null
+   }
+  ]
+ },
+ "Q695|P36": {
+  "subject_label": "Palau",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q515229",
+    "value_label": "Ngerulmud",
+    "start": "2006-10-07",
+    "end": null
+   }
+  ]
+ },
+ "Q45|P36": {
+  "subject_label": "Portugal",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q45412",
+    "value_label": "Coimbra",
+    "start": "1129-01-01",
+    "end": "1255-01-01"
+   },
+   {
+    "value": "Q597",
+    "value_label": "Lisbon",
+    "start": "1385-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q36|P36": {
+  "subject_label": "Poland",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q31487",
+    "value_label": "Kraków",
+    "start": "1038-01-01",
+    "end": "1795-01-01"
+   },
+   {
+    "value": "Q270",
+    "value_label": "Warsaw",
+    "start": "1795-01-01",
+    "end": null
+   }
+  ]
+ },
+ "Q408|P36": {
+  "subject_label": "Australia",
+  "relation": "P36",
+  "periods": [
+   {
+    "value": "Q3141",
+    "value_label": "Melbourne",
+    "start": "1901-01-01",
+    "end": "1927-05-09"
+   },
+   {
+    "value": "Q3114",
+    "value_label": "Canberra",
+    "start": "1927-05-09",
+    "end": null
+   }
+  ]
+ },
+ "Q911132|P19": {
+  "subject_label": "Chua Soi Lek",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q2891912",
+    "value_label": "Batu Pahat",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q32777|P19": {
+  "subject_label": "Vladimír Špidla",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q1085",
+    "value_label": "Prague",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q10819807|P19": {
+  "subject_label": "Andrej Babiš",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q1780",
+    "value_label": "Bratislava",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q152871|P19": {
+  "subject_label": "Karl-Heinz Rummenigge",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q3943",
+    "value_label": "Lippstadt",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q548786|P19": {
+  "subject_label": "Josef Tošovský",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q591823",
+    "value_label": "Náchod",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q713909|P19": {
+  "subject_label": "Tan Cheng Lock",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q61089",
+    "value_label": "Malacca",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q74408|P19": {
+  "subject_label": "Anja Hajduk",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q2100",
+    "value_label": "Duisburg",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q155880|P19": {
+  "subject_label": "Mirek Topolánek",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q513417",
+    "value_label": "Vsetín",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q356647|P19": {
+  "subject_label": "Arnoldo Alemán",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q3274",
+    "value_label": "Managua",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q57434|P19": {
+  "subject_label": "Václav Klaus",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q1085",
+    "value_label": "Prague",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q193675|P19": {
+  "subject_label": "Jan Fischer",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q1085",
+    "value_label": "Prague",
+    "start": null,
+    "end": null
+   }
+  ]
+ },
+ "Q19664798|P19": {
+  "subject_label": "Hikmet Ersek",
+  "relation": "P19",
+  "periods": [
+   {
+    "value": "Q406",
+    "value_label": "Istanbul",
+    "start": null,
+    "end": null
+   }
+  ]
+ }
+}

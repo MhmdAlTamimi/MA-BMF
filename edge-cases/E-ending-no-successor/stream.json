@@ -1,0 +1,23 @@
+{
+ "description": "A document reports that the CEO left, without naming a successor. Question: is the CEO fact ended, and does the system then report no current CEO? Invented timeline: Ben Hartley 2015-03-01 to 2018-09-01, then no CEO recorded. Correct end state: no current CEO; Ben Hartley history (2015-2018). Documents are fed in the order listed; 'published' is the document date given to the framework.",
+ "episodes": [
+  {
+   "id": "E1",
+   "published": "2015-03-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "Ben Hartley",
+   "case": "first value",
+   "true_at_publication": true,
+   "text": "Ben Hartley is the chief executive officer of Norvale Systems."
+  },
+  {
+   "id": "E2",
+   "published": "2018-09-01",
+   "slot": "Norvale Systems|CEO",
+   "claim": "(none)",
+   "case": "ending without successor",
+   "true_at_publication": true,
+   "text": "Ben Hartley stepped down as chief executive officer of Norvale Systems."
+  }
+ ]
+}

@@ -1,0 +1,817 @@
+{
+"property": "P19",
+"label": "place of birth",
+"people": [
+"Q10310181",
+"Q104726645",
+"Q1049213",
+"Q106394059",
+"Q106828496",
+"Q106839042",
+"Q10819807",
+"Q109061855",
+"Q109784588",
+"Q111499041",
+"Q11358187",
+"Q114142",
+"Q11695766",
+"Q11978638",
+"Q12025475",
+"Q12037864",
+"Q123581652",
+"Q124488292",
+"Q1268462",
+"Q12695775",
+"Q12710998",
+"Q12859009",
+"Q129981509",
+"Q130747282",
+"Q133540883",
+"Q133879772",
+"Q133879859",
+"Q135551346",
+"Q1371357",
+"Q139373993",
+"Q140635488",
+"Q141455790",
+"Q142350679",
+"Q1445257",
+"Q152871",
+"Q155684",
+"Q155880",
+"Q156487",
+"Q161671",
+"Q1651741",
+"Q16855170",
+"Q1726200",
+"Q173175",
+"Q1735887",
+"Q18236073",
+"Q184941",
+"Q191337",
+"Q19360238",
+"Q19362193",
+"Q193675",
+"Q19664798",
+"Q20109520",
+"Q2076111",
+"Q23038705",
+"Q2391961",
+"Q244457",
+"Q26882272",
+"Q28152785",
+"Q2821166",
+"Q2827635",
+"Q29032",
+"Q29549453",
+"Q311355",
+"Q313662",
+"Q3155412",
+"Q3158707",
+"Q321125",
+"Q325511",
+"Q32777",
+"Q3377548",
+"Q345385",
+"Q348896",
+"Q355812",
+"Q355907",
+"Q356647",
+"Q3571335",
+"Q35786",
+"Q3619856",
+"Q4106859",
+"Q4198779",
+"Q4244636",
+"Q440509",
+"Q4423579",
+"Q44501",
+"Q447909",
+"Q50058323",
+"Q548786",
+"Q5660040",
+"Q56871982",
+"Q57348",
+"Q57402",
+"Q57434",
+"Q57595",
+"Q57613",
+"Q57641",
+"Q58014343",
+"Q58813097",
+"Q592418",
+"Q60055703",
+"Q608116",
+"Q63655",
+"Q6553703",
+"Q66793577",
+"Q67029500",
+"Q6757170",
+"Q706277",
+"Q7093818",
+"Q712775",
+"Q713909",
+"Q713971",
+"Q716871",
+"Q730612",
+"Q7396042",
+"Q74408",
+"Q773245",
+"Q7979293",
+"Q80100650",
+"Q80571272",
+"Q817078",
+"Q87125277",
+"Q890971",
+"Q9065426",
+"Q911132",
+"Q93372213",
+"Q94413",
+"Q96480013",
+"Q96612848",
+"Q98137599"
+],
+"query": "SELECT ?s ?v WHERE {\n  VALUES ?s { wd:Q10310181 wd:Q104726645 wd:Q1049213 wd:Q106394059 wd:Q106828496 wd:Q106839042 wd:Q10819807 wd:Q109061855 wd:Q109784588 wd:Q111499041 wd:Q11358187 wd:Q114142 wd:Q11695766 wd:Q11978638 wd:Q12025475 wd:Q12037864 wd:Q123581652 wd:Q124488292 wd:Q1268462 wd:Q12695775 wd:Q12710998 wd:Q12859009 wd:Q129981509 wd:Q130747282 wd:Q133540883 wd:Q133879772 wd:Q133879859 wd:Q135551346 wd:Q1371357 wd:Q139373993 wd:Q140635488 wd:Q141455790 wd:Q142350679 wd:Q1445257 wd:Q152871 wd:Q155684 wd:Q155880 wd:Q156487 wd:Q161671 wd:Q1651741 wd:Q16855170 wd:Q1726200 wd:Q173175 wd:Q1735887 wd:Q18236073 wd:Q184941 wd:Q191337 wd:Q19360238 wd:Q19362193 wd:Q193675 wd:Q19664798 wd:Q20109520 wd:Q2076111 wd:Q23038705 wd:Q2391961 wd:Q244457 wd:Q26882272 wd:Q28152785 wd:Q2821166 wd:Q2827635 wd:Q29032 wd:Q29549453 wd:Q311355 wd:Q313662 wd:Q3155412 wd:Q3158707 wd:Q321125 wd:Q325511 wd:Q32777 wd:Q3377548 wd:Q345385 wd:Q348896 wd:Q355812 wd:Q355907 wd:Q356647 wd:Q3571335 wd:Q35786 wd:Q3619856 wd:Q4106859 wd:Q4198779 wd:Q4244636 wd:Q440509 wd:Q4423579 wd:Q44501 wd:Q447909 wd:Q50058323 wd:Q548786 wd:Q5660040 wd:Q56871982 wd:Q57348 wd:Q57402 wd:Q57434 wd:Q57595 wd:Q57613 wd:Q57641 wd:Q58014343 wd:Q58813097 wd:Q592418 wd:Q60055703 wd:Q608116 wd:Q63655 wd:Q6553703 wd:Q66793577 wd:Q67029500 wd:Q6757170 wd:Q706277 wd:Q7093818 wd:Q712775 wd:Q713909 wd:Q713971 wd:Q716871 wd:Q730612 wd:Q7396042 wd:Q74408 wd:Q773245 wd:Q7979293 wd:Q80100650 wd:Q80571272 wd:Q817078 wd:Q87125277 wd:Q890971 wd:Q9065426 wd:Q911132 wd:Q93372213 wd:Q94413 wd:Q96480013 wd:Q96612848 wd:Q98137599 }\n  ?s p:P19 ?st . ?st ps:P19 ?v ; wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)\n}",
+"endpoint": "https://query.wikidata.org/sparql",
+"retrieved": "2026-12-14T14:29:07+00:00",
+"rows": [
+{
+"s": "Q104726645",
+"v": "Q675960",
+"s_label": "Dominique Mathieu",
+"v_label": "Arlon"
+},
+{
+"s": "Q106394059",
+"v": "Q145",
+"s_label": "Elliot Grainge",
+"v_label": "United Kingdom"
+},
+{
+"s": "Q106839042",
+"v": "Q6014",
+"s_label": "Lidiya Mikheyeva",
+"v_label": "Barnaul"
+},
+{
+"s": "Q109061855",
+"v": "Q956132",
+"s_label": "Marat Markaw",
+"v_label": "Luninyets"
+},
+{
+"s": "Q109784588",
+"v": "Q984575",
+"s_label": "Nadir al-Arbawi",
+"v_label": "Tébessa"
+},
+{
+"s": "Q111499041",
+"v": "Q26600",
+"s_label": "Sulpizio Shinzo Moriyama",
+"v_label": "Fukuoka"
+},
+{
+"s": "Q124488292",
+"v": "Q1781",
+"s_label": "Péter Magyar",
+"v_label": "Budapest"
+},
+{
+"s": "Q87125277",
+"v": "Q3616",
+"s_label": "Maryam Blumenthal",
+"v_label": "Tehran"
+},
+{
+"s": "Q93372213",
+"v": "Q1000030",
+"s_label": "Clarence Lester Ver Steeg",
+"v_label": "Orange City"
+},
+{
+"s": "Q96612848",
+"v": "Q3561",
+"s_label": "Ayman ibn Abd ar-Rahman",
+"v_label": "Algiers"
+},
+{
+"s": "Q98137599",
+"v": "Q861580",
+"s_label": "Mohamed Ould Bilal",
+"v_label": "Rosso"
+},
+{
+"s": "Q139373993",
+"v": "Q386862",
+"s_label": "Paul T Holden",
+"v_label": "Sylvania"
+},
+{
+"s": "Q133879859",
+"v": "Q649",
+"s_label": "Sergei Anokhin",
+"v_label": "Moscow"
+},
+{
+"s": "Q133540883",
+"v": "Q984575",
+"s_label": "Sifi Ghrieb",
+"v_label": "Tébessa"
+},
+{
+"s": "Q10310181",
+"v": "Q48344",
+"s_label": "José Múcio",
+"v_label": "Recife"
+},
+{
+"s": "Q1049213",
+"v": "Q15229419",
+"s_label": "Liow Tiong Lai",
+"v_label": "Jasin"
+},
+{
+"s": "Q10819807",
+"v": "Q1780",
+"s_label": "Andrej Babiš",
+"v_label": "Bratislava"
+},
+{
+"s": "Q11358187",
+"v": "Q130290",
+"s_label": "Fumiharu Mieno",
+"v_label": "Hyōgo Prefecture"
+},
+{
+"s": "Q114142",
+"v": "Q31489519",
+"s_label": "Violeta Barrios de Chamorro",
+"v_label": "Rivas"
+},
+{
+"s": "Q11695766",
+"v": "Q21650179",
+"s_label": "Dzmitryi Zhuk",
+"v_label": "Lietkaŭščyna"
+},
+{
+"s": "Q12025475",
+"v": "Q8385",
+"s_label": "Jiří Rusnok",
+"v_label": "Ostrava"
+},
+{
+"s": "Q12037864",
+"v": "Q25409",
+"s_label": "Miroslav Klivar",
+"v_label": "Košice"
+},
+{
+"s": "Q1268462",
+"v": "Q131243",
+"s_label": "Mike Eman",
+"v_label": "Oranjestad"
+},
+{
+"s": "Q12695775",
+"v": "Q3235637",
+"s_label": "Lee San Choon",
+"v_label": "Pekan"
+},
+{
+"s": "Q12710998",
+"v": "Q7258228",
+"s_label": "Tan Koon Swan",
+"v_label": "Puchong"
+},
+{
+"s": "Q12859009",
+"v": "Q193920",
+"s_label": "Marc Houalla",
+"v_label": "Rueil-Malmaison"
+},
+{
+"s": "Q1371357",
+"v": "Q3325436",
+"s_label": "Yahya Ould Ahmed El Waghef",
+"v_label": "Moudjeria"
+},
+{
+"s": "Q1445257",
+"v": "Q1780",
+"s_label": "Tomáš Kocian-Falkenbach",
+"v_label": "Bratislava"
+},
+{
+"s": "Q152871",
+"v": "Q3943",
+"s_label": "Karl-Heinz Rummenigge",
+"v_label": "Lippstadt"
+},
+{
+"s": "Q155684",
+"v": "Q1781",
+"s_label": "Gyula Horn",
+"v_label": "Budapest"
+},
+{
+"s": "Q155880",
+"v": "Q513417",
+"s_label": "Mirek Topolánek",
+"v_label": "Vsetín"
+},
+{
+"s": "Q156487",
+"v": "Q1781",
+"s_label": "Péter Medgyessy",
+"v_label": "Budapest"
+},
+{
+"s": "Q161671",
+"v": "Q81137",
+"s_label": "Jiří Paroubek",
+"v_label": "Olomouc"
+},
+{
+"s": "Q16855170",
+"v": "Q132830",
+"s_label": "Mason Ewing",
+"v_label": "Douala"
+},
+{
+"s": "Q1726200",
+"v": "Q3854",
+"s_label": "Willy Ngumbi Ngengele",
+"v_label": "Bujumbura"
+},
+{
+"s": "Q173175",
+"v": "Q1761",
+"s_label": "Eddie Jordan",
+"v_label": "Dublin"
+},
+{
+"s": "Q1735887",
+"v": "Q155226",
+"s_label": "Katharina Fegebank",
+"v_label": "Bad Oldesloe"
+},
+{
+"s": "Q184941",
+"v": "Q2600843",
+"s_label": "Zeine Ould Zeidane",
+"v_label": "Tamchekett"
+},
+{
+"s": "Q191337",
+"v": "Q214945",
+"s_label": "Ferenc Gyurcsány",
+"v_label": "Pápa"
+},
+{
+"s": "Q19360238",
+"v": "Q7903",
+"s_label": "Olivier Brandicourt",
+"v_label": "Casablanca"
+},
+{
+"s": "Q19362193",
+"v": "Q1055",
+"s_label": "Anna Gallina",
+"v_label": "Hamburg"
+},
+{
+"s": "Q193675",
+"v": "Q1085",
+"s_label": "Jan Fischer",
+"v_label": "Prague"
+},
+{
+"s": "Q19664798",
+"v": "Q406",
+"s_label": "Hikmet Ersek",
+"v_label": "Istanbul"
+},
+{
+"s": "Q20109520",
+"v": "Q2876387",
+"s_label": "Noureddine Bedoui",
+"v_label": "Aïn Taya"
+},
+{
+"s": "Q2076111",
+"v": "Q2303749",
+"s_label": "Herman Wijffels",
+"v_label": "Turkeye"
+},
+{
+"s": "Q23038705",
+"v": "Q43631",
+"s_label": "Evelyn Wever-Croes",
+"v_label": "Leiden"
+},
+{
+"s": "Q2391961",
+"v": "Q61089",
+"s_label": "Tan Siew Sin",
+"v_label": "Malacca"
+},
+{
+"s": "Q26882272",
+"v": "Q6855",
+"s_label": "Dietmar Koschmieder",
+"v_label": "Lörrach"
+},
+{
+"s": "Q28152785",
+"v": "Q187346",
+"s_label": "Mohamed Salah Mentouri",
+"v_label": "Constantine"
+},
+{
+"s": "Q2821166",
+"v": "Q2606114",
+"s_label": "Abdelmadjid Tebboune",
+"v_label": "Mécheria"
+},
+{
+"s": "Q29032",
+"v": "Q470369",
+"s_label": "Miloš Zeman",
+"v_label": "Kolín"
+},
+{
+"s": "Q311355",
+"v": "Q2215135",
+"s_label": "Enrique Bolaños",
+"v_label": "Nindirí"
+},
+{
+"s": "Q313662",
+"v": "Q735645",
+"s_label": "Maaouya Ould Sid'Ahmed Taya",
+"v_label": "Atar"
+},
+{
+"s": "Q3155412",
+"v": "Q895292",
+"s_label": "Ismail Ould Bedde Ould Cheikh Sidiya",
+"v_label": "Boutilimit"
+},
+{
+"s": "Q3158707",
+"v": "Q187153",
+"s_label": "Jacques Dermagne",
+"v_label": "14th arrondissement of Paris"
+},
+{
+"s": "Q321125",
+"v": "Q100",
+"s_label": "Abigail Johnson",
+"v_label": "Boston"
+},
+{
+"s": "Q325511",
+"v": "Q2844051",
+"s_label": "Cheikh El Avia Ould Mohamed Khouna",
+"v_label": "Amourj"
+},
+{
+"s": "Q32777",
+"v": "Q1085",
+"s_label": "Vladimír Špidla",
+"v_label": "Prague"
+},
+{
+"s": "Q3377548",
+"v": "Q14960",
+"s_label": "Petr Fiala",
+"v_label": "Brno"
+},
+{
+"s": "Q345385",
+"v": "Q895292",
+"s_label": "Moktar Ould Daddah",
+"v_label": "Boutilimit"
+},
+{
+"s": "Q348896",
+"v": "Q1085",
+"s_label": "Stanislav Gross",
+"v_label": "Prague"
+},
+{
+"s": "Q355812",
+"v": "Q1019082",
+"s_label": "Miklós Németh",
+"v_label": "Monok"
+},
+{
+"s": "Q355907",
+"v": "Q1781",
+"s_label": "József Antall",
+"v_label": "Budapest"
+},
+{
+"s": "Q356647",
+"v": "Q3274",
+"s_label": "Arnoldo Alemán",
+"v_label": "Managua"
+},
+{
+"s": "Q3571335",
+"v": "Q986057",
+"s_label": "Yahya Ould Hademine",
+"v_label": "Timbédra"
+},
+{
+"s": "Q35786",
+"v": "Q502993",
+"s_label": "Petr Nečas",
+"v_label": "Uherské Hradiště"
+},
+{
+"s": "Q3619856",
+"v": "Q220",
+"s_label": "Antonio Marzano",
+"v_label": "Rome"
+},
+{
+"s": "Q4106859",
+"v": "Q649",
+"s_label": "Evgeny Velikhov",
+"v_label": "Moscow"
+},
+{
+"s": "Q4198779",
+"v": "Q6610",
+"s_label": "Alexander Izosimov",
+"v_label": "Yakutsk"
+},
+{
+"s": "Q4244636",
+"v": "Q649",
+"s_label": "Anton Kudryashov",
+"v_label": "Moscow"
+},
+{
+"s": "Q440509",
+"v": "Q752257",
+"s_label": "Moulaye Ould Mohamed Laghdaf",
+"v_label": "Néma"
+},
+{
+"s": "Q4423579",
+"v": "Q193906",
+"s_label": "Mikhail Slobodin",
+"v_label": "Severouralsk"
+},
+{
+"s": "Q44501",
+"v": "Q197097",
+"s_label": "Bartholomew I of Constantinople",
+"v_label": "Zeytinliköy"
+},
+{
+"s": "Q447909",
+"v": "Q2107",
+"s_label": "Linda Kisabaka",
+"v_label": "Wuppertal"
+},
+{
+"s": "Q548786",
+"v": "Q591823",
+"s_label": "Josef Tošovský",
+"v_label": "Náchod"
+},
+{
+"s": "Q5660040",
+"v": "Q3944203",
+"s_label": "Agripino Núñez Collado",
+"v_label": "Sabana Iglesia"
+},
+{
+"s": "Q56871982",
+"v": "Q2807",
+"s_label": "César Velasco Muñoz",
+"v_label": "Madrid"
+},
+{
+"s": "Q57348",
+"v": "Q3642",
+"s_label": "Isaias Afwerki",
+"v_label": "Asmara"
+},
+{
+"s": "Q57402",
+"v": "Q2606938",
+"s_label": "Daniel Ortega",
+"v_label": "La Libertad"
+},
+{
+"s": "Q57434",
+"v": "Q1085",
+"s_label": "Václav Klaus",
+"v_label": "Prague"
+},
+{
+"s": "Q57595",
+"v": "Q81581",
+"s_label": "Gordon Bajnai",
+"v_label": "Szeged"
+},
+{
+"s": "Q57613",
+"v": "Q2223529",
+"s_label": "Ahmad Uyahya",
+"v_label": "Iboudraren"
+},
+{
+"s": "Q57641",
+"v": "Q130212",
+"s_label": "Viktor Orbán",
+"v_label": "Székesfehérvár"
+},
+{
+"s": "Q58014343",
+"v": "Q850435",
+"s_label": "Mohamed Salem Ould Béchir",
+"v_label": "Hodh El Gharbi"
+},
+{
+"s": "Q592418",
+"v": "Q162281",
+"s_label": "Mohamed Lemine Ould Guig",
+"v_label": "Oualata"
+},
+{
+"s": "Q608116",
+"v": "Q1652414",
+"s_label": "Juan José Omella Omella",
+"v_label": "Cretas"
+},
+{
+"s": "Q63655",
+"v": "Q187796",
+"s_label": "Thierry Mariani",
+"v_label": "Orange"
+},
+{
+"s": "Q6553703",
+"v": "Q1790832",
+"s_label": "Ling Liong Sik",
+"v_label": "Kuala Kangsar"
+},
+{
+"s": "Q66793577",
+"v": "Q1025",
+"s_label": "Moctar Ould Djay",
+"v_label": "Mauritania"
+},
+{
+"s": "Q67029500",
+"v": "Q18125",
+"s_label": "Paul Hudson",
+"v_label": "Manchester"
+},
+{
+"s": "Q6757170",
+"v": "Q14182",
+"s_label": "Marciano Norman",
+"v_label": "Banjarmasin"
+},
+{
+"s": "Q706277",
+"v": "Q933374",
+"s_label": "Péter Boross",
+"v_label": "Nagybajom"
+},
+{
+"s": "Q7093818",
+"v": "Q3239125",
+"s_label": "Ong Tee Keat",
+"v_label": "Petaling Street"
+},
+{
+"s": "Q712775",
+"v": "Q735645",
+"s_label": "Sidi Mohamed Ould Boubacar",
+"v_label": "Atar"
+},
+{
+"s": "Q713909",
+"v": "Q61089",
+"s_label": "Tan Cheng Lock",
+"v_label": "Malacca"
+},
+{
+"s": "Q713971",
+"v": "Q188096",
+"s_label": "Lim Chong Eu",
+"v_label": "Penang"
+},
+{
+"s": "Q716871",
+"v": "Q188953",
+"s_label": "Ong Ka Ting",
+"v_label": "Perak"
+},
+{
+"s": "Q730612",
+"v": "Q1356850",
+"s_label": "Mohamed Khouna Ould Haidalla",
+"v_label": "La Güera"
+},
+{
+"s": "Q74408",
+"v": "Q2100",
+"s_label": "Anja Hajduk",
+"v_label": "Duisburg"
+},
+{
+"s": "Q773245",
+"v": "Q752257",
+"s_label": "Sghair Ould M'Bareck",
+"v_label": "Néma"
+},
+{
+"s": "Q7979293",
+"v": "Q15229419",
+"s_label": "Wee Ka Siong",
+"v_label": "Jasin"
+},
+{
+"s": "Q80100650",
+"v": "Q1649570",
+"s_label": "Abd al-Aziz Jarad",
+"v_label": "Khenchela"
+},
+{
+"s": "Q817078",
+"v": "Q1755739",
+"s_label": "Benedito Gonçalves dos Santos",
+"v_label": "Paracatu"
+},
+{
+"s": "Q890971",
+"v": "Q2116416",
+"s_label": "Bohuslav Sobotka",
+"v_label": "Telnice"
+},
+{
+"s": "Q9065426",
+"v": "Q92161",
+"s_label": "Wang Zhongyu",
+"v_label": "Changchun"
+},
+{
+"s": "Q94413",
+"v": "Q11194",
+"s_label": "Boris Nemšić",
+"v_label": "Sarajevo"
+},
+{
+"s": "Q58014343",
+"v": "Q175596",
+"s_label": "Mohamed Salem Ould Béchir",
+"v_label": "Ayoun el Atrous"
+},
+{
+"s": "Q2827635",
+"v": "Q492778",
+"s_label": "Ahmed Ould Bouceif",
+"v_label": "Kiffa"
+},
+{
+"s": "Q80571272",
+"v": "Q3276485",
+"s_label": "Eugène Aouélé Aka",
+"v_label": "Maféré"
+},
+{
+"s": "Q7396042",
+"v": "Q1832744",
+"s_label": "Neo Yee Pan",
+"v_label": "Muar"
+},
+{
+"s": "Q911132",
+"v": "Q2891912",
+"s_label": "Chua Soi Lek",
+"v_label": "Batu Pahat"
+},
+{
+"s": "Q12025475",
+"v": "Q733581",
+"s_label": "Jiří Rusnok",
+"v_label": "Vítkovice"
+},
+{
+"s": "Q66793577",
+"v": "Q3325436",
+"s_label": "Moctar Ould Djay",
+"v_label": "Moudjeria"
+}
+]
+}

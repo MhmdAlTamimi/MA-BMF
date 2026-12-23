@@ -50,7 +50,6 @@ from __future__ import annotations
 import csv
 import json
 import re
-import sqlite3
 import sys
 import unicodedata
 from collections import Counter, defaultdict
@@ -58,6 +57,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from mabmf.common import mem0_restored  # noqa: E402
 from mabmf.methods import REPO_ROOT, get_dataset, get_method  # noqa: E402
 
 PREDICATE = {"P169": "CEO_OF", "P19": "BORN_IN", "P286": "HEAD_COACH_OF", "P488": "CHAIRPERSON_OF",
@@ -170,18 +170,6 @@ def graphiti_answer(edges, slot: str, truth: Truth, when: date) -> set[str]:
     return out
 
 
-def mabmf_answer(rec, slot: str, truth: Truth) -> set[str]:
-    t = truth.tl[slot]
-    pred = PREDICATE[t["relation"]]
-    acc = (rec.get("mabmf") or {}).get("accepted")
-    if acc is None:
-        raise ValueError("trace has no accepted values")
-    rows = [a for a in acc if a["predicate"] == pred and a["value_name"]]
-    best = max((level(a["subject_name"], t["subject_label"]) for a in rows), default=0)
-    return {truth.canon(slot, a["value_name"]) for a in rows
-            if best and level(a["subject_name"], t["subject_label"]) == best}
-
-
 def graphiti_states(trace):
     state = {}
     for rec in trace:
@@ -205,6 +193,8 @@ def mem0_graph_states(trace):
             state[key(e)] = e
         for e in g.get("removed", []):
             state.pop(key(e), None)
+        for k in mem0_restored(g, state):
+            state[k] = {**state[k], "valid": True}
         yield rec, [{"source": e["source"], "relation": e["relationship"], "target": e["target"]}
                     for e in state.values() if str(e.get("valid", True)).lower() != "false"]
 
@@ -358,9 +348,7 @@ def evaluate_run(run: Path, variant: dict, stream: dict, truth: Truth) -> dict |
         return {"current": None, "decisions": None, "documents": len(trace),
                 "seconds_per_document": sum(r.get("seconds", 0) for r in trace) / len(trace) if trace else None,
                 "conflict": conflict_metrics(run, trace, labels, [], truth, kind)}
-    if is_mabmf:
-        states = ((rec, None) for rec in trace)
-    elif kind == "mem0":
+    if kind == "mem0":
         states = mem0_graph_states(trace)
     else:
         states = graphiti_states(trace)
@@ -374,7 +362,7 @@ def evaluate_run(run: Path, variant: dict, stream: dict, truth: Truth) -> dict |
         pub = d(ep["published"])
         now[slot] = max(now.get(slot, pub), pub)
         when = now[slot]
-        ans = mabmf_answer(rec, slot, truth) if is_mabmf else graphiti_answer(edges, slot, truth, when)
+        ans = graphiti_answer(edges, slot, truth, when)
         sc = truth.score(slot, ans, when)
         before = prev.get(slot, set())
         current.append({"episode": ep["id"], "slot": slot, "relation": ep["relation"], "case": ep["case"],
@@ -398,7 +386,7 @@ def evaluate_run(run: Path, variant: dict, stream: dict, truth: Truth) -> dict |
             for c in (rec.get("mabmf") or {}).get("conflicts", []):
                 ep = labels[rec["episode"]]
                 # the fact the conflict is about: normally the document's own fact; otherwise
-                # (a recompute on another fact) a fact of that kind holding one of the two values
+                # (a document that also mentions another fact) a fact of that kind holding one of the two values
                 pred = c["fact_id"].split("|")[-1]
                 slot = ep["slot"]
                 if PREDICATE[truth.tl[slot]["relation"]] != pred:
@@ -424,49 +412,16 @@ def history(run: Path, variant: dict, stream: dict, truth: Truth) -> list[dict] 
     points = defaultdict(set)
     for ep in stream["episodes"]:
         points[ep["slot"]].add(d(ep["published"]))
-    if variant.get("options", {}).get("mabmf"):
-        if not (run / "mabmf.db").exists():
-            return None
-        db = sqlite3.connect(str(run / "mabmf.db"))
-        db.row_factory = sqlite3.Row
-        facts = []
-        for f in db.execute("SELECT * FROM facts"):
-            first = db.execute("SELECT value_name FROM observations WHERE fact_id=? AND kind='first value' "
-                               "ORDER BY id LIMIT 1", (f["fact_id"],)).fetchone()
-            ch = db.execute("SELECT time, to_value FROM changes WHERE fact_id=? AND active=1 ORDER BY time",
-                            (f["fact_id"],)).fetchall()
-            facts.append((f["subject_name"], f["predicate"], first["value_name"] if first else None,
-                          [(d(c["time"]), c["to_value"]) for c in ch]))
-
-        def answer(slot, when):
-            t = truth.tl[slot]
-            out = set()
-            mine = [f for f in facts if f[1] == PREDICATE[t["relation"]]]
-            best = max((level(f[0], t["subject_label"]) for f in mine), default=0)
-            for subj, pred, first, changes in mine:
-                if not best or level(subj, t["subject_label"]) != best:
-                    continue
-                v = first
-                for ct, cv in changes:
-                    if ct <= when:
-                        v = cv
-                if v:
-                    out.add(truth.canon(slot, v))
-            return out
-    else:
-        if not (run / "edges_final.csv").exists():
-            return None
-        with (run / "edges_final.csv").open(encoding="utf-8") as fh:
-            edges = list(csv.DictReader(fh))
-
-        def answer(slot, when):
-            return graphiti_answer(edges, slot, truth, when)
+    if not (run / "edges_final.csv").exists():
+        return None
+    with (run / "edges_final.csv").open(encoding="utf-8") as fh:
+        edges = list(csv.DictReader(fh))
     rows = []
     for slot, pts in points.items():
         for p in sorted(pts):
             if truth.at(slot, p) is None:
                 continue
-            a = answer(slot, p)
+            a = graphiti_answer(edges, slot, truth, p)
             rows.append({"slot": slot, "date": p.isoformat(), "truth": truth.at(slot, p), "answer": sorted(a),
                          "score": truth.score(slot, a, p)})
     return rows

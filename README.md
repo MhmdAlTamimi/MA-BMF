@@ -8,7 +8,8 @@ Mutability-Aware Belief Maintenance Framework: research code for the Phase 2 pro
 
 | Included | Not included |
 |---|---|
-| `src/` (our method and the framework adapters) and `scripts/` | `results/` and `reports/`: run outputs and written findings. The main numbers are in NOTES.md, sections 5 and 6. Ask for a copy if you need the details. |
+| `src/` (our method and the framework adapters), `scripts/` and `tests/` | `results/`: run outputs. The main numbers are in NOTES.md, sections 5 and 6. Ask for a copy if you need the details. |
+| `reports/ma-bmf-first-version.md` (the MA-BMF design) and `reports/ma-bmf-questions-and-answers.md` (every design question, its options and our answers) | the other files in `reports/`: written findings per step |
 | `data/processed/`: the document streams every experiment reads | `data/raw/hoh/`: only needed to rebuild `hoh-edited` (command below) |
 | `data/raw/wikidata/`: our dated Wikidata snapshot | `docs/`: the proposal (v6) |
 | `edge-cases/`: small invented tests and their findings | `.env`: your own passwords |

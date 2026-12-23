@@ -85,3 +85,15 @@ def iso(v) -> str | None:
     if isinstance(v, datetime):
         return v.isoformat()
     return str(v)
+
+
+def mem0_restored(graph: dict, state: dict) -> list:
+    """Keys of relations in ``state`` that this document switched back on.
+
+    When Mem0 1.0.11 stores a relation it had ended before, it sets the same relation to
+    valid again. The runner's snapshot difference ("added", "invalidated") does not show
+    that; Mem0's own reply ("relations_returned") does. Keys are (source, relationship, target).
+    """
+    returned = (graph.get("relations_returned") or {}).get("added_entities") or []
+    stored = {(r["source"], r["relationship"], r["target"]) for group in returned for r in group}
+    return [k for k in state if k in stored]

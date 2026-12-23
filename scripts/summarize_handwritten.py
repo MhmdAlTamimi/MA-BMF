@@ -60,9 +60,6 @@ def mabmf_parts(r: dict) -> list[str]:
     for c in m.get("conflicts", []):
         verdict = "**accept new**" if c["decision"] == "accept_new" else "**keep old**"
         parts.append(f"conflict {c['old_value']} → {c['new_value']}: belief {c['belief']:.2f} ⇒ {verdict}")
-    for c in m.get("recomputed", []):
-        flip = " (flipped)" if c["decision"] != c["previous"] else ""
-        parts.append(f"recomputed {c['old_value']} → {c['new_value']}: {c['belief']:.2f} ⇒ {c['decision']}{flip}")
     return parts
 
 
@@ -89,19 +86,11 @@ def graphiti_detail(trace: list[dict]) -> list[str]:
         out.append(f"> {r['text']}")
         out.append("")
         m = r.get("mabmf") or {}
-        for o in m.get("observations", []):
-            out.append(f"- MA-BMF observation: ({o['subject_name']}, {o['predicate']}) = {o['value_name']}: {o['kind']}")
         for c in m.get("conflicts", []):
-            i = c["inputs"] if isinstance(c["inputs"], dict) else json.loads(c["inputs"])
-            out.append(f"- **MA-BMF conflict** {c['old_value']} → {c['new_value']}: belief {c['belief']:.3f} "
-                       f"(threshold {c['threshold']}) ⇒ {c['decision']}. Inputs: initial mutability "
-                       f"{i['initial_mutability']:.2f}, refined {i['refined_mutability']:.2f}, past changes {i['past_changes']}, "
-                       f"years since change {i['years_since_change']:.2f}, years since old value seen {i['years_since_old_seen']:.2f}")
-        for c in m.get("recomputed", []):
-            out.append(f"- **MA-BMF recomputed** {c['old_value']} → {c['new_value']}: belief {c['belief']:.3f} ⇒ "
-                       f"{c['decision']} (was {c['previous']})")
-        for n in m.get("notes", []):
-            out.append(f"- MA-BMF note: {n['what']}")
+            i = c["inputs"]
+            out.append(f"- **MA-BMF conflict** {c['old_value']} → {c['new_value']}: chance of a change {c['belief']:.3f} "
+                       f"(threshold {c['threshold']}) ⇒ {c['decision']}. Claude's estimate {i['estimate']:.3f}, accepted "
+                       f"changes {i['accepted_changes']}, years since the last change {i['years_since_last_change']:.2f}")
         for e in r["created"]:
             inv = f", invalid {d(e['invalid_at'])}" if e["invalid_at"] else ""
             out.append(f"- new `{e['source']} -[{e['relation']}]-> {e['target']}` valid {d(e['valid_at'])}{inv}")

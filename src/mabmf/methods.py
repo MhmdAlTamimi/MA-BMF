@@ -145,72 +145,26 @@ METHODS: dict[str, dict] = {
                        "in the shape Mem0's OpenAI provider returns."]},
 }
 
-# ---- MA-BMF (ours), always on top of graphiti-0.32.1-edgetypes
-_MAIN = "mabmf-graphiti-E4-W1-t0.50"
-_CONFIG_TEXT = {
-    "E1": "Initial mutability only (LLM estimate, no history)",
-    "E2": "Refined mutability only, no other belief inputs",
-    "E4": "Full MABMF",
-    "E5": "Full MABMF without the initial LLM estimate",
-    "E6": "Full MABMF without the time inputs",
-    "E6a": "Full MABMF without time since the last change",
-    "E6b": "Full MABMF without time since the old value was last seen",
-}
-
-
-def _mabmf(config: str, threshold: float, counting: str = "belief_stated", start_count: float = 0.0,
-           changes: list[str] | None = None, reuse: list[str] | None = None) -> dict:
-    settings = {"config": config, "weights": "W1", "threshold": threshold, "counting": counting}
-    if start_count:
-        settings["start_count"] = start_count
-    return {
-        "framework": "graphiti", "version": "0.32.1", "kind": "mabmf", "python_env": ".venv",
-        "options": {"edge_types": "dataset", "mabmf": settings,
-                    "reuse_llm_cache_from": reuse or ["graphiti-0.32.1-edgetypes", _MAIN]},
-        "changes": changes or [f"As {_MAIN}, but configuration {config} ({_CONFIG_TEXT[config]}) and threshold "
-                               f"{threshold:g}."],
-        "deviations": ["LLM replies recorded by earlier methods are reused for identical requests."],
-    }
-
-
-_COMMON = ["MA-BMF components 4-6 replace Graphiti's conflict rule for the declared facts; configuration E4 (full), "
-           "weight set W1, threshold 0.5. Builds on graphiti-0.32.1-edgetypes.",
-           "Initial mutability is estimated from the kind of fact only (no entity name), so all facts of one kind "
-           "share one estimate."]
-METHODS[_MAIN] = _mabmf(
-    "E4", 0.5,
-    changes=_COMMON + ["Past changes are counted as belief + stated: a change a document states (end date) counts 1, "
-                       "a conflict counts with its current belief whatever the decision; each value's period is "
-                       "counted once. For the fact being judged, conflicts away from its current value are left out."],
-    reuse=["graphiti-0.32.1-edgetypes", "mabmf-graphiti-E4-W1-t0.50-entityprompt-accepted"])
-METHODS[_MAIN]["deviations"] = ["Same providers as graphiti-0.32.1-default. LLM replies recorded by "
-                                "graphiti-0.32.1-edgetypes are reused for identical requests, so differences come "
-                                "from conflict settling, not LLM variance."]
-METHODS[_MAIN + "-accepted"] = _mabmf(
-    "E4", 0.5, counting="accepted",
-    changes=_COMMON + ["Past changes are counted only when MA-BMF accepted them (first counting rule, kept for "
-                       "comparison). Expected to feed back on itself: rejected changes are never counted."])
-METHODS[_MAIN + "-start1"] = _mabmf(
-    "E4", 0.5, counting="accepted", start_count=1.0,
-    changes=_COMMON + ["Past changes counted only when accepted, but the count starts at 1 for every kind of fact "
-                       "(smoothing). Comparison for the counting decision; expected side effect: unchanging facts "
-                       "(birthplace) look changeable."])
-for _cfg in _CONFIG_TEXT:
-    for _t in (0.25, 0.5, 0.75):
-        _name = f"mabmf-graphiti-{_cfg}-W1-t{_t:.2f}"
-        METHODS.setdefault(_name, _mabmf(_cfg, _t))
+# ---- MA-BMF (ours), always on top of graphiti-0.32.1-edgetypes. Design: reports/ma-bmf-first-version.md
+MABMF = "mabmf-graphiti-t0.25"
+METHODS[MABMF] = {
+    "framework": "graphiti", "version": "0.32.1", "kind": "mabmf", "python_env": ".venv",
+    "options": {"edge_types": "dataset", "mabmf": {"threshold": 0.25, "strength": 1.0},
+                "reuse_llm_cache_from": ["graphiti-0.32.1-edgetypes"]},
+    "changes": ["Builds on graphiti-0.32.1-edgetypes. When Graphiti's rule replaces the value of a declared fact, "
+                "MA-BMF calculates the chance that the fact has changed by now, from Claude's estimate for this kind of "
+                "fact and the fact's own accepted changes. Below the threshold the new value is refused and deleted."],
+    "deviations": ["Same providers as graphiti-0.32.1-default. Claude replies recorded by graphiti-0.32.1-edgetypes are "
+                   "reused for identical requests, so differences come from the decisions, not from Claude's variation."]}
 
 # Which methods have been run on which dataset (evaluation reads these, in this order).
-_STEP1_MABMF = [_MAIN, _MAIN + "-accepted", _MAIN + "-start1"] + [
-    f"mabmf-graphiti-{c}-W1-t{t:.2f}" for c in _CONFIG_TEXT for t in (0.25, 0.5, 0.75)
-    if f"mabmf-graphiti-{c}-W1-t{t:.2f}" != _MAIN]
 DATASETS["handwritten-ceo"]["methods"] = [
     "graphiti-0.32.1-default", "graphiti-0.32.1-edgetypes", "mem0-2.2.1-default", "mem0-1.0.11-vector",
-    "mem0-1.0.11-vector-factprompt", "mem0-1.0.11-graph", "mem0-1.0.11-graph-factprompt", *_STEP1_MABMF]
+    "mem0-1.0.11-vector-factprompt", "mem0-1.0.11-graph", "mem0-1.0.11-graph-factprompt"]
 for _ds in ("wikidata-v1/dev", "wikidata-synthetic-v2/dev", "wikidata-synthetic-v2/test"):
-    DATASETS[_ds]["methods"] = ["graphiti-0.32.1-default", "graphiti-0.32.1-edgetypes", _MAIN]
+    DATASETS[_ds]["methods"] = ["graphiti-0.32.1-default", "graphiti-0.32.1-edgetypes"]
 for _ds in ("wikidata-synthetic-v2/dev", "wikidata-synthetic-v2/test"):  # main-comparison Mem0 baseline (decided 2026-12-19)
-    DATASETS[_ds]["methods"] += ["mem0-1.0.11-graph"]  # mem0-2.2.1-default dropped: never updates or deletes
+    DATASETS[_ds]["methods"] += ["mem0-1.0.11-graph", MABMF]  # mem0-2.2.1-default dropped: never updates or deletes
 for _ds in ("hoh-edited/dev", "hoh-edited/test"):  # main baselines only: edge types and MA-BMF need declared relation types
     DATASETS[_ds]["methods"] = ["graphiti-0.32.1-default", "mem0-1.0.11-graph"]
 

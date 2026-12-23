@@ -46,6 +46,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from mabmf.common import mem0_restored  # noqa: E402
 from mabmf.methods import get_dataset, get_method  # noqa: E402
 
 DATASET = get_dataset("handwritten-ceo")
@@ -185,27 +186,11 @@ def mem0_graph_states(trace):
             state[key(e)] = e
         for e in g.get("removed", []):
             state.pop(key(e), None)
+        for k in mem0_restored(g, state):
+            state[k] = {**state[k], "valid": True}
         edges = [{"source": e["source"], "relation": e["relationship"], "target": e["target"],
                   "valid": str(e.get("valid", True)).lower() != "false"} for e in state.values()]
         yield rec, edges
-
-
-def mabmf_answer(rec, subject: str) -> set[str]:
-    acc = (rec.get("mabmf") or {}).get("accepted")
-    if acc is None:
-        raise ValueError("trace has no accepted values; re-run the variant")
-    pred = "BORN_IN" if subject == "Nadella birthplace" else "CEO_OF"
-    out = set()
-    for a in acc:
-        if a["predicate"] != pred or not a["value_name"]:
-            continue
-        if pred == "BORN_IN":
-            if person(a["subject_name"] or "") == "Satya Nadella":
-                out.add("Hyderabad" if any(k in a["value_name"].lower() for k in ("hyderabad", "india"))
-                        else a["value_name"])
-        elif company(a["subject_name"] or "") == subject:
-            out.add(person(a["value_name"]) or a["value_name"])
-    return out
 
 
 def evaluate_variant(name: str, variant: dict) -> list[dict] | None:
@@ -214,10 +199,7 @@ def evaluate_variant(name: str, variant: dict) -> list[dict] | None:
         return None
     trace = [json.loads(line) for line in path.open(encoding="utf-8")]
     fw, opts = variant["framework"], variant.get("options", {})
-    if fw == "graphiti" and opts.get("mabmf"):
-        states = ((rec, None) for rec in trace)
-        mode = "mabmf"
-    elif fw == "graphiti":
+    if fw == "graphiti":
         states, mode = graphiti_states(trace), "graphiti"
     elif fw == "mem0" and opts.get("graph"):
         states, mode = mem0_graph_states(trace), "mem0-graph"
@@ -231,10 +213,7 @@ def evaluate_variant(name: str, variant: dict) -> list[dict] | None:
             pub = d(rec["published"])
             now[subject] = max(now.get(subject, pub), pub)
             when = now[subject]
-            if mode == "mabmf":
-                ans = mabmf_answer(rec, subject)
-            else:
-                ans = answer_from_edges(edges, subject, when, dated=(mode == "graphiti"))
+            ans = answer_from_edges(edges, subject, when, dated=(mode == "graphiti"))
             rows.append({"episode": rec["episode"], "subject": subject, "date": when.isoformat(),
                          "case": label["case"], "group": group_of(label["case"]), "truth": truth_at(subject, when),
                          "answer": sorted(ans), "score": score(ans, subject, when)})
@@ -254,45 +233,14 @@ def checkpoints(stream) -> dict[str, list[date]]:
 
 def history_rows(name: str, variant: dict, points) -> list[dict] | None:
     import csv
-    import sqlite3
     run = RESULTS / name
-    opts = variant.get("options", {})
     if variant["framework"] != "graphiti" or not (run / "edges_final.csv").exists():
         return None
-    if opts.get("mabmf"):
-        db = sqlite3.connect(str(run / "mabmf.db"))
-        db.row_factory = sqlite3.Row
-        timeline = {}
-        for f in db.execute("SELECT * FROM facts"):
-            first = db.execute("SELECT value_name FROM observations WHERE fact_id=? AND kind='first value' "
-                               "ORDER BY id LIMIT 1", (f["fact_id"],)).fetchone()
-            ch = db.execute("SELECT time, to_value FROM changes WHERE fact_id=? AND active=1 ORDER BY time",
-                            (f["fact_id"],)).fetchall()
-            timeline[(f["subject_name"], f["predicate"])] = ([first["value_name"]] if first else [None],
-                                                             [(d(c["time"]), c["to_value"]) for c in ch])
+    with (run / "edges_final.csv").open(encoding="utf-8") as fh:
+        edges = list(csv.DictReader(fh))
 
-        def answer(subject, when):
-            out = set()
-            for (subj, pred), (first, changes) in timeline.items():
-                if subject == "Nadella birthplace":
-                    if pred != "BORN_IN" or person(subj or "") != "Satya Nadella":
-                        continue
-                elif pred != "CEO_OF" or company(subj or "") != subject:
-                    continue
-                value = first[0]
-                for t, v in changes:
-                    if t <= when:
-                        value = v
-                if value:
-                    out.add(("Hyderabad" if any(k in value.lower() for k in ("hyderabad", "india")) else value)
-                            if pred == "BORN_IN" else (person(value) or value))
-            return out
-    else:
-        with (run / "edges_final.csv").open(encoding="utf-8") as fh:
-            edges = [{**r, "relation": r["relation"]} for r in csv.DictReader(fh)]
-
-        def answer(subject, when):
-            return answer_from_edges(edges, subject, when, dated=True)
+    def answer(subject, when):
+        return answer_from_edges(edges, subject, when, dated=True)
     rows = []
     for subject, pts in points.items():
         for p in pts:
@@ -346,8 +294,7 @@ def main() -> None:
                         if name in history else "n/a (no dates)") + " |")
     lines += ["", "Not scored (no notion of a current value): " + ", ".join(f"`{s}`" for s in skipped), ""]
 
-    # per-document detail for the baselines and the main MA-BMF variant
-    show = [n for n in results if not n.startswith("mabmf")] + [n for n in ("mabmf-graphiti-E4-W1-t0.50",) if n in results]
+    show = list(results)
     lines += ["## Per document", "", "| Doc | Company | Case | Truth | " + " | ".join(f"`{n}`" for n in show) + " |",
               "|---|---|---|---|" + "---|" * len(show)]
     ref = results[show[0]]

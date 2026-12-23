@@ -15,15 +15,15 @@ The guiding document is `docs/Phase_2_Solution_Design_and_Methodology_v6.docx` (
 NOTES.md            this file: datasets, methods, experiment log, decision log
 README.md           short entry point
 src/mabmf/          the Python package
-  belief.py           OUR METHOD: refined mutability and conflict belief (components 5-6), plain Python
-  store.py            OUR METHOD: per-fact record kept next to the graph (SQLite)
-  graphiti_policy.py  OUR METHOD plugged into Graphiti: replaces its conflict rule (components 4-6)
+  belief.py           OUR METHOD: the chance that a fact has changed by now, plain Python
+  graphiti_policy.py  OUR METHOD plugged into Graphiti: may a new value replace the stored one?
   fact_types.py       the declared relation types (used by MA-BMF and by one Graphiti baseline)
   methods.py          every dataset and method (baselines and MA-BMF) with its settings
   common.py           small helpers for the scripts
   frameworks/         plumbing: run Graphiti / Mem0 on the Claude CLI and a local embedder
     llm.py, graphiti.py, mem0.py
 scripts/            command-line steps (fetch data, build streams, run, evaluate)
+tests/              checks of our method, without Neo4j or Claude
 data/raw/           downloads exactly as fetched, one folder per source and fetch date
 data/processed/     streams the experiments read, one folder per dataset (and dev/test split)
 results/<dataset>/<method>/   one folder per run (trace, final graph, LLM cache, run_info.json)
@@ -34,7 +34,7 @@ edge-cases/         side investigation, kept apart from the main work: small inv
 docs/               proposal (latest version), figures; docs/older/ has earlier versions
 ```
 
-Rule kept in the code: `belief.py` and `store.py` never import a framework, so our method can be tested without Graphiti.
+Rule kept in the code: `belief.py` never imports a framework, so the calculation can be checked by hand.
 
 ## 2. How to run
 
@@ -60,9 +60,12 @@ Commands, from the repository root:
 
 # runs: one method on one dataset -> results/<dataset>/<method>/
 .venv/Scripts/python scripts/run_graphiti.py --dataset wikidata-synthetic-v2/dev --method graphiti-0.32.1-edgetypes
-.venv/Scripts/python scripts/run_graphiti.py --dataset wikidata-synthetic-v2/dev --method mabmf-graphiti-E4-W1-t0.50
+.venv/Scripts/python scripts/run_graphiti.py --dataset wikidata-synthetic-v2/dev --method mabmf-graphiti-t0.25
 .venv/Scripts/python scripts/run_mem0.py --dataset handwritten-ceo --method mem0-2.2.1-default
 .venvs/mem0-1.0.11/Scripts/python scripts/run_mem0.py --dataset handwritten-ceo --method mem0-1.0.11-graph
+
+# checks of our method (seconds, no Neo4j or Claude)
+.venv/Scripts/python tests/test_mabmf.py
 
 # evaluation
 .venv/Scripts/python scripts/evaluate_wikidata.py wikidata-synthetic-v2/dev
@@ -159,37 +162,47 @@ Each document is one case. A document is a **clash** when it is labelled genuine
 
 Not used: token-overlap F1 and BLEU-1 (Mem0 paper, LOCOMO), because our answers are names, so exact match is enough; LLM-as-judge for the same reason. Calibration measures (Brier, ECE) apply only to methods that output a belief.
 
-### Ours: MA-BMF on Graphiti
+### Ours: MA-BMF on Graphiti (`mabmf-graphiti-t0.25`, first version agreed 2026-12-21)
 
-MA-BMF keeps Graphiti's extraction, matching, conflict detection, storage and retrieval (v6 components 1-3, 7-8). It replaces only the step where a detected conflict is settled: Graphiti's `edge_operations._apply_temporal_invalidation` is swapped for `MabmfPolicy.hook` in `graphiti_policy.py`. It applies only to the declared relation types; all other facts keep Graphiti's rule.
+The design, with examples, is in `reports/ma-bmf-first-version.md`. In the code:
 
-- **Initial mutability** (component 4). The LLM estimates the chance that this kind of fact changes within 5 years. It sees the kind of fact only, never the entity name.
-- **Refined mutability** (component 5). `m = (1 − a) · initial + a · observed`, with `a = T / (T + 5 years)`. `T` is the years observed for the fact plus the other facts of the same kind (pooled). The observed rate is turned into the same 5-year scale.
-- **Belief** (component 6). `sigmoid(w0 + w1·m + w2·log(1+past changes) + w3·log(1+years since last change) + w4·log(1+years since the old value was last seen))`.
-  - Weight set **W1**: w0 −3, w1 5, w2 0.5, w3 0.25, w4 0.75. The reason for each value is in `belief.py`.
-  - The belief is recomputed whenever a new document about the fact arrives, and can reverse.
-- **Decision.** At or above the user's threshold the new value is accepted; otherwise the old one is kept. Both claims are kept either way.
-- **Counting past changes ("belief + stated").** A change a document states counts 1. A conflict counts at its belief, whatever the decision.
-- **Method names** read `mabmf-graphiti-<configuration>-<weights>-t<threshold>[-variant]`:
+1. Graphiti extracts facts, detects conflicts and applies its own rule, all unchanged. `MabmfPolicy.hook` wraps that rule (`edge_operations._apply_temporal_invalidation`).
+2. When a new value replaced the stored value of a declared fact, `chance_of_change` in `belief.py` gives the chance that the fact has changed by now.
+3. At or above the threshold (0.25) Graphiti's result stays. Below it the stored value is put back and the new one is deleted from the graph.
 
-| Configuration (v6 §5.5) | Belief uses |
-|---|---|
-| E1 | initial mutability only |
-| E2 | refined mutability only |
-| E4 | everything (the full method) |
-| E5 | everything except the initial LLM estimate |
-| E6 | everything except the two time inputs |
-| E6a | everything except time since the last change |
-| E6b | everything except time since the old value was last seen |
+- **Why a refused value is deleted.** Graphiti attaches a repeated sentence to the edge it already has, without looking for a conflict. A refused value left in the graph would never be judged again.
+- **Scoring.** MA-BMF's answer is read from the graph, exactly as for Graphiti.
+- **It can only refuse.** It never accepts a change that Graphiti did not make, so it cannot accept more real changes than Graphiti's detection allows.
+- **Not judged:** relation types that are not declared, and a conflict Graphiti does not detect (both values then stay, as in Graphiti). A declared fact ended by a relation with another name would also not be judged; this did not happen in the recorded `graphiti-0.32.1-edgetypes` run, where all 56 replacements were a new value of a declared fact.
+- **Left in Graphiti after a refusal:** the document itself and the entity (e.g. "Kolonia"). Whether entity summaries mention the refused value was not checked.
+- **Upload time as the date** when a document has none is agreed but not coded, because every document in our dataset has a date.
 
-  Variants `-accepted` and `-start1` count only accepted changes; `-start1` starts the count at 1. Both were kept for the counting decision.
-- **Choices not given by v6.** The 5-year horizon, the blend constant 5, the log(1+x) transforms and the W1 values were set during implementation. They are the first things to revisit (see Open questions).
+The earlier version (weighted belief, configurations E1-E6b, SQLite store) is in git at `1c57bf1`; its runs are in `results/` and its scores in `reports/step2-wikidata-synthetic-v2-dev.md`. The current scripts do not read those runs.
 
 E3 (LLM judge baseline) is not implemented yet.
 
 ---
 
 ## 5. Experiment log (newest first)
+
+**2026-12-21 · first-version MA-BMF, checks before the full run (no full run yet)**
+- **Tests:** `tests/test_mabmf.py`, 6 checks without Neo4j or Claude, all pass.
+- **25-document check on Neo4j:** works. Kolonia (capital of Canada, a false claim) refused at 0.007 and removed from the graph. Two real changes refused: Voronin for Moldova (0.07, 0.6 years after the stored value) and Mentouri (0.16, 0.8 years). Output removed; Claude's replies kept.
+- **Claude's estimates for one year**, by kind of fact: capital 0.01, CEO 0.13, head of government 0.25, head of state 0.12, chairperson 0.22, head coach 0.33.
+- **Offline replay of the recorded dev documents** (an estimate, not a run; it assumes Graphiti detects the same conflicts, and detects a refused value again when it comes back). Threshold 0.25, Claude's real estimates:
+
+| | Count accepted changes (the code now) | Count every arrived value |
+|---|---|---|
+| Real changes accepted, of the 43 that Graphiti accepted | 35 | 35 |
+| False claims accepted, of the 5 that reached MA-BMF | 1 | 3 |
+
+  - Capital of Canada: Kolonia (2000) and Yogyakarta (2022) are both false. Counting accepted: Yogyakarta gets 0.17, refused. Counting arrived: Kolonia counts as a change, Yogyakarta gets 0.30, accepted.
+  - Capital of Myanmar: Naypyidaw (2005) is a real change and is refused. A second document in 2013 gets 0.11 counting accepted (refused again) and 0.30 counting arrived (accepted). With an estimate of 0.01, a capital's first change needs about 40 years to be accepted.
+  - So the first version would accept about 35 real changes instead of Graphiti's 43, which misses the goal of not losing real changes.
+- **A price that changes every day for a year** (a calculation, not our data): asking for a chance within a year, 181 of 365 changes are accepted counting accepted (the first after 22 days) and 352 of 365 counting arrived (the first after 5 days). Our dataset has no daily facts.
+
+**2026-12-21 · baseline results organized by dataset (no new runs)** → `reports/baseline-results.md`
+- 16 of Graphiti's 18 missed changes on wikidata-synthetic-v2/dev come from two facts (Q2867818 chairperson, Q1025 head of government); it accepts 39/41 on the rest.
 
 **2026-12-20/21 · hoh-edited/dev (run under its first name, `hoh/dev`) · the two main baselines** → `results/hoh-edited/dev/metrics.md`
 
@@ -215,14 +228,14 @@ E3 (LLM judge baseline) is not implemented yet.
 | | Stock Graphiti | Mem0 1.0.11 graph | Mem0 2.2.1 |
 |---|---|---|---|
 | Detection P / R / F1 | 1.00 / 0.59 / 0.74 | 0.84 / 1.00 / 0.92 | - / 0.00 / - |
-| Acceptance P / R / F1 | 0.86 / 0.70 / 0.78 | 0.80 / 0.87 / 0.84 | n/a |
-| Genuine changes / wrong values / outdated accepted | 43/61, 7/10, 0/21 | 53/61, 10/10, 3/21 | n/a |
-| Current value correct (per document) | 257/317 | 241/317 (41 missing) | n/a |
-| Final value correct (per fact) | 46/54 | 36/54 | n/a |
+| Acceptance P / R / F1 | 0.86 / 0.70 / 0.78 | 0.65 / 0.87 / 0.75 | n/a |
+| Genuine changes / wrong values / outdated accepted | 43/61, 7/10, 0/21 | 53/61, 10/10, 18/21 | n/a |
+| Current value correct (per document) | 257/317 | 260/317 (5 missing) | n/a |
+| Final value correct (per fact) | 46/54 | 40/54 | n/a |
 
 - Mem0 2.2.1 adds one memory per document ("User shared reference content published on 2000-01-01 stating that Bern is the capital of Switzerland") and never updates or deletes, so it has no current value and detects nothing by design. Scoring it would need a question-answering step (search, then an LLM answer), as in the Mem0 and Zep papers.
 - Mem0 1.0.11 graph notices every clash and accepts every wrong value. Its 17 flagged confirmations are mostly (15) clashes with a value it held wrongly at the time. It stores no dates, so there is no history.
-- It sometimes loses a fact: after "Kolonia is the capital of Canada", the later "Ottawa is the capital of Canada" invalidated the Kolonia relation but stored only "ottawa mentioned_in_publication_dated 2000-10-24", so no capital is left (41 missing answers).
+- **Corrected 2026-12-21** (see Decision log): this table first showed 3/21 outdated accepted, F1 0.84 and 41 missing, and said Mem0 "sometimes loses a fact". That was our scoring bug. Mem0 stores the repeated value again, so it accepts 18 of 21 outdated restatements and behaves almost like "believe every document".
 
 **2026-12-19 · conflict metrics computed for wikidata-synthetic-v2/dev (no new runs)** → `results/wikidata-synthetic-v2/dev/metrics.md`, section "Conflict metrics"
 
@@ -279,6 +292,21 @@ E3 (LLM judge baseline) is not implemented yet.
 
 Each entry: the decision, why, and who decided. "Team" means the user (Mohammad) and Areen; "proposed" means suggested by Claude and not yet confirmed.
 
+Every question asked about MA-BMF, with its options and the exact answers, is in `reports/ma-bmf-questions-and-answers.md`.
+
+- **2026-12-21 · Questions raised after the code change (open unless stated).** Details in `reports/ma-bmf-questions-and-answers.md`, Part 2.
+  - **Graphiti is what we measure against, not a structure to keep (team).** "my idea was to compare scientifically not to stick to something". MA-BMF may change any step; detection stays Graphiti's only for the first version.
+  - **A. Current formula or the sigmoid with weights: open.** Claude replaced v6's sigmoid as a result of the answers on speed and history, but never asked about it directly. Claude suggests the current formula for the first run.
+  - **B. Count accepted changes or every arrived value: open.** Counting only accepted changes was on the design page but never asked as its own question. It brings back the loop found on 2026-12-14 (a refused real change is never counted, so the next one is refused too), which was solved then by counting belief plus stated changes; Claude did not point this out. Mohammad agrees with accepted "if MABMF can fix that", and sees a gap in arrived: a batch of values on one fact would change it. Numbers in the experiment log above.
+  - **C. Remember refused values: open.** Suggested by Claude: keep a refused value and raise its belief when a later document repeats it; if it is then accepted it counts as a change. This would change the earlier answer that refused values are not kept. Limit: a real change that only one document mentions can still be refused, and it does not help prices, where each value is new.
+  - **D. Ask Claude "how many times a year" instead of a chance: no (team).** "it just doesn't make sense to be a mutability question." The question stays a chance from 0 to 1 within a year. For daily or monthly facts, a period that fits the fact (a day, a year, ten years) is on the later list.
+  - **E. Full run on the dev half: not started**, waiting for the team.
+
+- **2026-12-21 · MA-BMF code rewritten for the first version (team asked; code choices by Claude).** The decision now follows Graphiti's own rule instead of replacing it, and MA-BMF is scored from the graph like Graphiti. Removed: weights, configurations E1-E6b, changing old decisions, confirmations, history of similar facts, SQLite store. Checks: the recomputed scores of Graphiti and Mem0 on wikidata-synthetic-v2/dev equal the saved ones. A 25-document check on Neo4j worked (output removed, Claude's replies kept). The full run has not been done.
+- **2026-12-21 · What MA-BMF is, first version (team).** Every fact has a normal speed of change; a new value that comes much too soon is refused. Claude estimates the chance of a change within one year, and the fact's own accepted changes soon count more, because relying on history is the premise. Threshold 0.25, a setting to adjust on dev. Refused values are not kept. Detection stays Graphiti's, so the comparison with the baseline is fair. Works if it accepts fewer false claims than Graphiti (7 of 10) without losing real changes (43 of 61). Differs from v6 in the formula, in using only the fact's own history, and in not keeping refused values. For later: wait for a second document, confirmations, history of similar facts, better detection, daily or monthly facts, conflict types.
+- **2026-12-21 · `wikidata-synthetic-v2` is the only dataset for now (team).** It has real changes, outdated repeats and false claims with known answers, a long history, and facts that never change. HoH is set aside. Known limits: we wrote the sentences, and there are only 10 false claims. To check again if the research question changes.
+- **2026-12-21 · Mem0 on hoh-edited dropped from the results (Claude, after the team asked to drop unreliable results).** Our substitute embedding model may cause its errors, so it does not measure Mem0 fairly. The run is kept but not reported.
+- **2026-12-21 · Scoring fix for Mem0 graph (Claude, bug).** Mem0 1.0.11 sets an ended relation valid again when the same relation is stored again. The runner's log does not list that, so the scoring treated the relation as still ended. `mem0_restored` in `common.py` now reads it from Mem0's own reply. Check: the reconstructed valid relations equal `graph_final.csv` on all three datasets (86, 507, 757; before the fix 2, 14 and 19 were missing). Changed: Mem0 graph scores on wikidata-synthetic-v2/dev and two documents (E05, E12) on handwritten-ceo. HoH is unaffected, because it asks Mem0 directly.
 - **2026-12-21 · `wikidata-v2` renamed `wikidata-synthetic-v2` (team).** We wrote all of its sentences and added its confirmations, outdated restatements and wrong values, and the old name did not show that. Data and results are unchanged. The report file was renamed too. The saved `run_info.json` files and the Neo4j groups keep the old name, because they record the original runs. `wikidata-v1` (superseded) is synthetic in the same way and keeps its name.
 - **2026-12-21 · HoH stream kept with our additions, renamed `hoh-edited` (team).** A proof of concept may use synthetic documents, but it must say so. The name, each document's `origin`, the metrics report and the table in §3 now do. No document text, date or result changed. The raw download keeps the name `hoh`. Neo4j still holds the run's graph under the old group `hoh-dev-...`, so `ask_graphiti_summaries.py` needs a new run first; its saved output is unaffected.
 - **2026-12-20 · HoH added (team); stream and scoring design (proposed).** Chosen by Claude while the team was away, to confirm: 80 questions per split; article title put in front of each passage and question; confirmations and outdated restatements placed by us; no wrong values; current value read by asking the question. MA-BMF and `graphiti-0.32.1-edgetypes` were not run: both need declared relation types and HoH's questions are open-domain (see Open questions 8).
@@ -342,12 +370,13 @@ Each entry: the decision, why, and who decided. "Team" means the user (Mohammad)
 
 ## 7. Open questions
 
-1. **Weights and blend constant.** Choose them on dev (v6 §5.3). On wikidata-synthetic-v2/dev the belief now separates true from false conflicts, but its level is too low.
-2. **Counting past changes.** Keep "belief + stated" and let the weights compensate, or change how unresolved conflicts count (a method change).
+0. **MA-BMF design questions A, B, C, E** from 2026-12-21 (Decision log): formula or sigmoid, what to count as a past change, remembering refused values, starting the full run. Claude suggests deciding A first.
+1. **Threshold and strength of Claude's estimate.** Start values 0.25 and 1 change. Adjust on dev only (v6 §5.3).
+2. **Real changes that come quickly.** In the 25-document check, two real changes less than a year after the stored value were refused. The offline replay suggests about 8 of Graphiti's 43 accepted real changes would be refused. The full run will show the real number.
 3. **Missed conflicts for declared facts** (deferred above). Should any different value of a declared fact count as a conflict? This would change component 3.
 4. **Size of the false-claim sample.** Dev has 10 wrong values and 21 outdated restatements. Options: a larger stream, or a higher wrong-value rate as a variant.
 5. **How to frame the contribution.** The user's framing is interpretability plus better or equal conflict detection. Proposed instead: a calibrated, revisable belief per conflict, with its explanation, since MA-BMF does not change Graphiti's detection. Not decided.
-6. **Housekeeping.** Merge the two evaluation scripts into one. Committed to git on 2026-12-21, without results and reports (see README).
+6. **Housekeeping.** Merge the two evaluation scripts into one. Committed to git on 2026-12-21, without results and reports (see README). The first MA-BMF version, its tests and its two design reports are on branch `ma-bmf`.
 7. **Template wording in the Wikidata stream.** Repeated sentences are identical, so Graphiti's exact-sentence shortcut handles outdated restatements and confirmations without Claude (edge-cases F0). Should the stream vary its wording? This would be a data-design change.
 8. **MA-BMF on HoH (blocker).** HoH has no relation types, and many of its facts are numbers about one thing, which Graphiti does not store as links. Options: a HoH subset that fits our declared relations, or a way to define a fact without a declared relation (a method change).
 9. **Embedder for Mem0.** Its graph merges similar numbers with our local embedder. A fair Mem0 result on HoH needs its default embedder (OpenAI) or an agreed substitute.

@@ -8,14 +8,13 @@ Datasets and methods are defined in src/mabmf/methods.py; the run goes to
 
 Usage:
     .venv/Scripts/python scripts/run_graphiti.py --dataset handwritten-ceo --method graphiti-0.32.1-default
-    .venv/Scripts/python scripts/run_graphiti.py --dataset wikidata-synthetic-v2/dev --method mabmf-graphiti-E4-W1-t0.50
+    .venv/Scripts/python scripts/run_graphiti.py --dataset wikidata-synthetic-v2/dev --method mabmf-graphiti-t0.25
     [--limit N] [--keep]
 """
 
 from __future__ import annotations
 
 import argparse
-import dataclasses
 import asyncio
 import csv
 import json
@@ -40,13 +39,9 @@ from graphiti_core.utils.maintenance.graph_data_operations import clear_data  # 
 
 from graphiti_core.utils.maintenance import edge_operations  # noqa: E402
 
-from mabmf.belief import CONFIGS, WEIGHT_SETS  # noqa: E402
 from mabmf.frameworks.graphiti import ClaudeCliGraphitiClient, LocalEmbedder, NoRerank  # noqa: E402
 from mabmf.graphiti_policy import MabmfPolicy  # noqa: E402
-from mabmf.store import FactStore  # noqa: E402
 from mabmf.frameworks.llm import ClaudeCLI  # noqa: E402
-
-from pydantic import BaseModel  # noqa: E402
 
 
 
@@ -94,17 +89,11 @@ async def ask(graphiti: Graphiti, group: str, question: str) -> list[dict]:
              "invalid_at": iso(e.invalid_at), "expired_at": iso(e.expired_at)} for e in edges]
 
 
-def dump_store(store: FactStore, path: Path) -> None:
-    """The fact store as readable JSON (the SQLite file stays the source)."""
-    out = {}
-    for t in ("facts", "accepted", "changes", "conflicts", "observations"):
-        rows = [dict(r) for r in store.db.execute(f"SELECT * FROM {t}").fetchall()]
-        for r in rows:
-            for k in ("inputs", "recomputations"):
-                if k in r and isinstance(r[k], str):
-                    r[k] = json.loads(r[k])
-        out[t] = rows
-    path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+def write_facts(policy: MabmfPolicy, path: Path) -> None:
+    """Everything MA-BMF knew and decided, as readable JSON."""
+    facts = {k: {**vars(f), "value": policy.names.get(f.value)} for k, f in policy.facts.items()}
+    path.write_text(json.dumps({"facts": facts, "conflicts": policy.conflicts}, indent=2, ensure_ascii=False,
+                               default=str), encoding="utf-8")
 
 
 async def main() -> None:
@@ -143,19 +132,11 @@ async def main() -> None:
     policy = None
     mab = variant["options"].get("mabmf")
     if mab:
-        db_path = OUT / "mabmf.db"
-        db_path.unlink(missing_ok=True)
-        mut_seeds = [RESULTS / v / "mutability_cache.jsonl"
-                     for v in variant["options"].get("reuse_llm_cache_from", [])]
-        policy = MabmfPolicy(
-            store=FactStore(db_path),
-            cfg=dataclasses.replace(CONFIGS[mab["config"]], counting=mab.get("counting", "belief_stated"),
-                                    start_count=float(mab.get("start_count", 0.0))),
-            weights=WEIGHT_SETS[mab["weights"]],
-            threshold=float(mab["threshold"]),
-            mutability_cli=ClaudeCLI.from_env(cache_path=OUT / "mutability_cache.jsonl", seed_caches=mut_seeds),
-            original_rule=edge_operations._apply_temporal_invalidation)
-        # Components 4-6 take the place of Graphiti's conflict rule (see mabmf/graphiti_policy.py).
+        if args.keep:
+            raise SystemExit("--keep cannot be used with MA-BMF: its facts are kept in memory for one run")
+        # MA-BMF runs in place of Graphiti's rule and calls it (see mabmf/graphiti_policy.py).
+        policy = MabmfPolicy(ClaudeCLI.from_env(cache_path=OUT / "mutability_cache.jsonl"),
+                             edge_operations._apply_temporal_invalidation, **mab)
         edge_operations._apply_temporal_invalidation = policy.hook
 
     graphiti = Graphiti(
@@ -187,17 +168,7 @@ async def main() -> None:
             )
             mab_rec = None
             if policy:
-                await policy.after_episode(res, graphiti.driver)
-                obs = policy.store.db.execute(
-                    "SELECT o.fact_id, f.subject_name, f.predicate, o.value_name, o.kind FROM observations o "
-                    "JOIN facts f ON o.fact_id=f.fact_id WHERE o.episode=?", (ep.id,)).fetchall()
-                mab_rec = {"conflicts": policy.store.conflicts_for_episode(ep.id),
-                           "recomputed": policy.store.recomputed_in_episode(ep.id),
-                           "observations": [dict(o) for o in obs], "notes": policy.notes,
-                           # what retrieval returns after this document (component 8: accepted values only)
-                           "accepted": [dict(r) for r in policy.store.db.execute(
-                               "SELECT f.subject_name, f.predicate, a.value_name, a.edge_uuid FROM accepted a "
-                               "JOIN facts f ON a.fact_id=f.fact_id").fetchall()]}
+                mab_rec = {"conflicts": await policy.after_episode(res, graphiti.driver)}
             after = await snapshot(graphiti, GROUP)
             d = diff(before, after)
             rec = {
@@ -226,7 +197,7 @@ async def main() -> None:
             for e in sorted(before.values(), key=lambda x: (x["source"] or "", x["relation"] or "", x["valid_at"] or "")):
                 w.writerow(e)
         if policy:
-            dump_store(policy.store, OUT / "mabmf_facts.json")
+            write_facts(policy, OUT / "mabmf_facts.json")
         questions = list(dict.fromkeys(ep.question for ep in stream if ep.question))
         if questions:  # every question once more at the end of the stream
             with (OUT / "final_retrieval.jsonl").open("w", encoding="utf-8") as f:

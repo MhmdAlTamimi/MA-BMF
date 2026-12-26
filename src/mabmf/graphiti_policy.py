@@ -22,12 +22,12 @@ out by the runner.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 from datetime import datetime
 
 from graphiti_core.edges import EntityEdge
 
-from mabmf.belief import STRENGTH, THRESHOLD, chance_of_change
+from mabmf.approach import Fact, decide
+from mabmf.belief import THRESHOLD
 from mabmf.fact_types import FACT_TYPES
 
 ESTIMATE_SYSTEM = (
@@ -42,30 +42,13 @@ ESTIMATE_SCHEMA = {
 }
 
 
-def years_between(a: datetime, b: datetime) -> float:
-    return (b - a).total_seconds() / (365.25 * 24 * 3600)
-
-
-@dataclass
-class Fact:
-    """What MA-BMF knows about one fact, e.g. the CEO of VimpelCom."""
-
-    subject: str
-    predicate: str
-    estimate: float            # Claude's chance of a change within one year
-    explanation: str           # Claude's reason for it
-    first_document: datetime
-    last_change: datetime      # when the current value was accepted
-    accepted_changes: int = 0
-    value: str | None = None   # node uuid of the current value
-
-
 class MabmfPolicy:
-    def __init__(self, cli, original_rule, threshold: float = THRESHOLD, strength: float = STRENGTH):
+    """Connects MA-BMF's decision (approach.py) to Graphiti. Here a fact's value is a node uuid."""
+
+    def __init__(self, cli, original_rule, threshold: float = THRESHOLD):
         self.cli = cli                  # asks Claude for the estimates
         self.original = original_rule   # Graphiti's own rule
         self.threshold = threshold
-        self.strength = strength
         self.facts: dict[str, Fact] = {}
         self.conflicts: list[dict] = []  # every decision, in order
         self.names: dict[str, str] = {}  # node uuid -> name
@@ -111,23 +94,13 @@ class MabmfPolicy:
         new_value = self.split(new_edge)[1]
         old_values = [self.split(e)[1] for e in replaced]
         old_value = fact.value if fact.value in old_values else old_values[0]
-        observed = years_between(fact.first_document, self.now)
-        elapsed = years_between(fact.last_change, self.now)
-        chance, speed = chance_of_change(fact.estimate, fact.accepted_changes, observed, elapsed, self.strength)
-        accept = chance >= self.threshold
+        out = decide(fact, new_value, self.now, self.threshold)
         self.conflicts.append({
             "id": len(self.conflicts) + 1, "episode": self.episode, "time": self.now.isoformat(),
             "fact_id": fact_id, "subject": fact.subject,
             "old_value_uuid": old_value, "new_value_uuid": new_value,
-            "old_value": self.names.get(old_value), "new_value": self.names.get(new_value),
-            "belief": chance, "threshold": self.threshold, "decision": "accept_new" if accept else "keep_old",
-            "inputs": {"estimate": fact.estimate, "accepted_changes": fact.accepted_changes,
-                       "years_since_first_document": observed, "years_since_last_change": elapsed,
-                       "strength": self.strength, "speed": speed}})
-        if accept:
-            fact.value, fact.last_change = new_value, self.now
-            fact.accepted_changes += 1
-        return accept
+            "old_value": self.names.get(old_value), "new_value": self.names.get(new_value), **out})
+        return out["decision"] == "accept_new"
 
     # ------------------------------------------- after each document
     async def after_episode(self, res, driver) -> list[dict]:

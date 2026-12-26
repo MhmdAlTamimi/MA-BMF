@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1010" viewBox="0 0 920 1010" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+    <style>
+      .g  { fill:#eeeeee; stroke:#9a9a9a; stroke-width:1.2; }
+      .c  { fill:#ffd9cc; stroke:#e0603a; stroke-width:1.4; }
+      .t  { font-size:14px; font-weight:600; fill:#222; text-anchor:middle; }
+      .s  { font-size:12px; fill:#555; text-anchor:middle; }
+      .l  { font-size:12px; fill:#666; }
+      .sec{ font-size:12px; font-weight:700; fill:#888; letter-spacing:1px; }
+      .a  { stroke:#666; stroke-width:1.4; fill:none; marker-end:url(#arr); }
+    </style>
+  </defs>
+
+  <rect width="920" height="1010" fill="#ffffff"/>
+
+  <text class="sec" x="40" y="40">INGESTION</text>
+
+  <!-- Graphiti ingestion pipeline (unchanged) -->
+  <rect class="g" x="300" y="20" width="400" height="44" rx="8"/>
+  <text class="t" x="500" y="47">Dated document / episode</text>
+  <line class="a" x1="500" y1="64" x2="500" y2="88"/>
+
+  <rect class="g" x="300" y="90" width="400" height="44" rx="8"/>
+  <text class="t" x="500" y="117">Entity extraction + resolution</text>
+  <line class="a" x1="500" y1="134" x2="500" y2="158"/>
+
+  <rect class="g" x="300" y="160" width="400" height="56" rx="8"/>
+  <text class="t" x="500" y="184">Edge extraction with strict custom edge types</text>
+  <text class="s" x="500" y="203">relation canonicalization</text>
+  <line class="a" x1="500" y1="216" x2="500" y2="240"/>
+
+  <rect class="g" x="300" y="242" width="400" height="56" rx="8"/>
+  <text class="t" x="500" y="266">Candidate search (top-10 hybrid)</text>
+  <text class="s" x="500" y="285">+ LLM duplicate / contradiction call</text>
+  <line class="a" x1="500" y1="298" x2="500" y2="320"/>
+
+  <!-- Decision -->
+  <polygon class="g" points="500,322 610,360 500,398 390,360"/>
+  <text class="t" x="500" y="356">In-scope</text>
+  <text class="t" x="500" y="373">relation?</text>
+
+  <!-- no: stock path -->
+  <line class="a" x1="390" y1="360" x2="242" y2="360"/>
+  <text class="l" x="305" y="352">no</text>
+  <rect class="g" x="40" y="330" width="200" height="60" rx="8"/>
+  <text class="t" x="140" y="356">Stock temporal</text>
+  <text class="s" x="140" y="375">invalidation (unchanged)</text>
+  <line class="a" x1="140" y1="390" x2="140" y2="778"/>
+
+  <!-- yes: MA-BMF -->
+  <line class="a" x1="500" y1="398" x2="500" y2="418"/>
+  <text class="l" x="508" y="413">yes</text>
+
+  <rect x="300" y="420" width="400" height="320" rx="12" fill="#fff4ef" stroke="#e0603a" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="500" y="442" font-size="13" font-weight="700" fill="#c4491f" text-anchor="middle">MA-BMF: new or replaced</text>
+
+  <rect class="c" x="320" y="455" width="360" height="44" rx="8"/>
+  <text class="t" x="500" y="473">A. Slot lookup</text>
+  <text class="s" x="500" y="490">same functional entity + relation</text>
+  <line class="a" x1="500" y1="499" x2="500" y2="508"/>
+
+  <rect class="c" x="320" y="510" width="360" height="44" rx="8"/>
+  <text class="t" x="500" y="528">B. Conflict typing</text>
+  <text class="s" x="500" y="545">deterministic matrix</text>
+  <line class="a" x1="500" y1="554" x2="500" y2="563"/>
+
+  <rect class="c" x="320" y="565" width="360" height="44" rx="8"/>
+  <text class="t" x="500" y="583">C. Mutability model</text>
+  <text class="s" x="500" y="600">LLM prior + pooled history (Gamma–Poisson)</text>
+  <line class="a" x1="500" y1="609" x2="500" y2="618"/>
+
+  <rect class="c" x="320" y="620" width="360" height="44" rx="8"/>
+  <text class="t" x="500" y="638">D. Belief update</text>
+  <text class="s" x="500" y="655">prior × evidence odds → status (replaces stock rule)</text>
+  <line class="a" x1="500" y1="664" x2="500" y2="673"/>
+
+  <rect class="c" x="320" y="675" width="360" height="44" rx="8"/>
+  <text class="t" x="500" y="693">E. Conflict record + explanation</text>
+  <text class="s" x="500" y="710">every term of the belief, per conflict</text>
+
+  <!-- writes -->
+  <line class="a" x1="400" y1="740" x2="400" y2="778"/>
+  <text class="l" x="408" y="764">edges + status</text>
+  <line class="a" x1="650" y1="740" x2="650" y2="778"/>
+  <text class="l" x="658" y="764">belief + terms</text>
+
+  <!-- storage -->
+  <rect class="g" x="40" y="780" width="520" height="60" rx="8"/>
+  <text class="t" x="300" y="806">Graphiti store (Neo4j)</text>
+  <text class="s" x="300" y="825">bi-temporal edges, nothing deleted</text>
+
+  <rect class="c" x="600" y="780" width="280" height="60" rx="8"/>
+  <text class="t" x="740" y="806">SQLite sidecar</text>
+  <text class="s" x="740" y="825">slots · conflicts · priors</text>
+
+  <!-- query time -->
+  <text class="sec" x="40" y="878">QUERY TIME</text>
+  <line class="a" x1="295" y1="840" x2="295" y2="888"/>
+  <line class="a" x1="630" y1="840" x2="630" y2="888"/>
+
+  <rect class="g" x="40" y="890" width="110" height="56" rx="8"/>
+  <text class="t" x="95" y="923">Query</text>
+  <line class="a" x1="150" y1="918" x2="188" y2="918"/>
+
+  <rect class="g" x="190" y="890" width="210" height="56" rx="8"/>
+  <text class="t" x="295" y="923">Graphiti hybrid search</text>
+  <line class="a" x1="400" y1="918" x2="438" y2="918"/>
+
+  <rect class="c" x="440" y="890" width="220" height="56" rx="8"/>
+  <text class="t" x="550" y="914">Join sidecar</text>
+  <text class="s" x="550" y="933">by edge uuid</text>
+  <line class="a" x1="660" y1="918" x2="698" y2="918"/>
+
+  <rect class="g" x="700" y="890" width="180" height="56" rx="8"/>
+  <text class="t" x="790" y="914">Facts + belief + reasons</text>
+  <text class="s" x="790" y="933">→ generator / reviewer</text>
+
+  <!-- legend -->
+  <rect class="g" x="40" y="972" width="22" height="16" rx="3"/>
+  <text class="l" x="70" y="985">Graphiti, unchanged</text>
+  <rect class="c" x="220" y="972" width="22" height="16" rx="3"/>
+  <text class="l" x="250" y="985">new or replaced (this project)</text>
+</svg>

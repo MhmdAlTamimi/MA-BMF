@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="850" viewBox="0 0 960 850" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+    <marker id="arrc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c4491f"/>
+    </marker>
+    <style>
+      .g  { fill:#eeeeee; stroke:#9a9a9a; stroke-width:1.2; }
+      .c  { fill:#ffd9cc; stroke:#e0603a; stroke-width:1.4; }
+      .t  { font-size:14.5px; font-weight:600; fill:#222; text-anchor:middle; }
+      .s  { font-size:12.5px; fill:#444; text-anchor:middle; }
+      .o  { font-size:12.5px; font-style:italic; fill:#1f4e79; text-anchor:middle; }
+      .l  { font-size:12px; fill:#555; }
+      .lc { font-size:12px; fill:#c4491f; }
+      .sec{ font-size:12.5px; font-weight:700; fill:#888; letter-spacing:1px; }
+      .a  { stroke:#666; stroke-width:1.4; fill:none; marker-end:url(#arr); }
+      .ac { stroke:#c4491f; stroke-width:1.4; fill:none; marker-end:url(#arrc); }
+      .fb { stroke:#c4491f; stroke-width:1.4; fill:none; stroke-dasharray:6 4; marker-end:url(#arrc); }
+    </style>
+  </defs>
+
+  <rect width="960" height="850" fill="#ffffff"/>
+
+  <!-- column headers -->
+  <text class="sec" x="40" y="26">BASE FRAMEWORK (e.g., GRAPHITI OR MEM0)</text>
+  <text class="sec" x="510" y="26">MABMF (THIS PROJECT)</text>
+
+  <!-- ============ left column: base framework ============ -->
+  <rect class="g" x="40" y="40" width="400" height="38" rx="8"/>
+  <text class="t" x="240" y="64">Dated document</text>
+  <line class="a" x1="240" y1="78" x2="240" y2="98"/>
+
+  <rect class="g" x="40" y="100" width="400" height="74" rx="8"/>
+  <text class="t" x="240" y="122">1. Document ingestion and claim extraction</text>
+  <text class="s" x="240" y="142">an LLM extracts claims from the document</text>
+  <text class="o" x="240" y="162">→ claims: subject, predicate, value, source, dates</text>
+  <line class="a" x1="240" y1="174" x2="240" y2="194"/>
+
+  <rect class="g" x="40" y="196" width="400" height="74" rx="8"/>
+  <text class="t" x="240" y="218">2. Fact identification and matching</text>
+  <text class="s" x="240" y="238">entity resolution and similarity search</text>
+  <text class="o" x="240" y="258">→ the new claim + similar stored claims</text>
+  <line class="a" x1="240" y1="270" x2="240" y2="290"/>
+
+  <rect class="g" x="40" y="292" width="400" height="74" rx="8"/>
+  <text class="t" x="240" y="314">3. Conflict detection</text>
+  <text class="s" x="240" y="334">an LLM compares the new claim with them</text>
+  <text class="o" x="240" y="354">→ new fact · supporting · conflicting</text>
+
+  <!-- the framework's own resolution rule, replaced -->
+  <line x1="240" y1="366" x2="240" y2="398" stroke="#9a9a9a" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="240" y="388" font-size="20" font-weight="700" fill="#c4491f" text-anchor="middle">✕</text>
+  <rect x="70" y="400" width="340" height="40" rx="8" fill="#fafafa" stroke="#bbbbbb" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="240" y="425" font-size="13.5px" fill="#999" text-anchor="middle" text-decoration="line-through">framework's resolution rule (e.g., newer wins)</text>
+  <text class="lc" x="240" y="460" text-anchor="middle">replaced for conflicts by components 4–6</text>
+
+  <!-- optional human review at ingestion -->
+  <path class="fb" d="M510,494 L412,494"/>
+  <rect x="70" y="472" width="340" height="52" rx="8" fill="#fff4ef" stroke="#e0603a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="240" y="493" font-size="13.5" font-weight="600" fill="#222" text-anchor="middle">Human review (optional)</text>
+  <text x="240" y="513" font-size="12" fill="#555" text-anchor="middle">sees why a decision was made; may overrule it</text>
+
+  <!-- every claim goes to the store -->
+  <path class="a" d="M40,329 L18,329 L18,580 L38,580"/>
+  <text class="l" x="12" y="470" text-anchor="middle" transform="rotate(-90 12 470)">every claim is stored</text>
+
+  <!-- ============ right column: MABMF ============ -->
+  <rect class="c" x="510" y="196" width="400" height="74" rx="8"/>
+  <text class="t" x="710" y="218">4. Initial mutability estimation</text>
+  <text class="s" x="710" y="238">an LLM rates how changeable the fact is</text>
+  <text class="o" x="710" y="258">→ mutability 0–1 with a short reason</text>
+  <line class="a" x1="710" y1="270" x2="710" y2="290"/>
+
+  <rect class="c" x="510" y="292" width="400" height="74" rx="8"/>
+  <text class="t" x="710" y="314">5. Historical mutability refinement</text>
+  <text class="s" x="710" y="334">blend of the LLM estimate and the observed change rate</text>
+  <text class="o" x="710" y="354">→ refined mutability 0–1</text>
+  <line class="a" x1="710" y1="366" x2="710" y2="386"/>
+
+  <rect class="c" x="510" y="388" width="400" height="112" rx="8"/>
+  <text class="t" x="710" y="410">6. Conflict belief maintenance</text>
+  <text class="s" x="710" y="430">a sigmoid function of: refined mutability, past changes,</text>
+  <text class="s" x="710" y="448">time since last change, time since old value last seen</text>
+  <text class="s" x="710" y="466">a user-set threshold turns the belief into a decision</text>
+  <text class="o" x="710" y="488">→ belief 0–1 + decision: accept new value or keep old</text>
+
+  <!-- framework outcomes routed to MABMF -->
+  <path class="ac" d="M440,316 L468,316 L468,233 L508,233"/>
+  <text class="lc" x="463" y="286" text-anchor="end">new fact</text>
+  <path class="ac" d="M440,346 L482,346 L482,430 L508,430"/>
+  <text class="lc" x="477" y="393" text-anchor="end">conflicting</text>
+
+  <!-- MABMF writes to the store -->
+  <line class="a" x1="710" y1="500" x2="710" y2="538"/>
+  <text class="l" x="718" y="524">mutability, belief, decision, inputs</text>
+
+  <!-- store reads back into 5 and 6 -->
+  <path class="fb" d="M910,590 L932,590 L932,329 L912,329"/>
+  <path class="fb" d="M932,440 L912,440"/>
+  <text x="952" y="470" font-size="12" fill="#c4491f" text-anchor="middle" transform="rotate(-90 952 470)">change history and dates</text>
+
+  <!-- ============ temporal knowledge store ============ -->
+  <rect class="g" x="40" y="540" width="870" height="112" rx="10"/>
+  <text class="t" x="475" y="562">7. Temporal knowledge storage</text>
+  <rect x="56" y="574" width="270" height="66" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"/>
+  <text class="t" x="191" y="594" style="font-size:13.5px">Claims</text>
+  <text class="s" x="191" y="612">subject, predicate, value, source</text>
+  <text class="s" x="191" y="629">valid time and recorded time</text>
+  <rect x="340" y="574" width="270" height="66" rx="6" fill="#ffd9cc" stroke="#e0603a" stroke-width="1"/>
+  <text class="t" x="475" y="594" style="font-size:13.5px">Mutability per fact</text>
+  <text class="s" x="475" y="612">initial and refined estimate</text>
+  <text class="s" x="475" y="629">number of changes, period observed</text>
+  <rect x="624" y="574" width="270" height="66" rx="6" fill="#ffd9cc" stroke="#e0603a" stroke-width="1"/>
+  <text class="t" x="759" y="594" style="font-size:13.5px">Conflicts</text>
+  <text class="s" x="759" y="612">both claims kept, nothing deleted</text>
+  <text class="s" x="759" y="629">belief, decision and inputs</text>
+
+  <!-- ============ query time ============ -->
+  <text class="sec" x="40" y="690">QUERY TIME</text>
+  <line class="a" x1="380" y1="652" x2="380" y2="702"/>
+
+  <rect class="g" x="40" y="704" width="140" height="64" rx="8"/>
+  <text class="t" x="110" y="741">Question</text>
+  <line class="a" x1="180" y1="736" x2="208" y2="736"/>
+
+  <rect class="g" x="210" y="704" width="340" height="64" rx="8"/>
+  <text class="t" x="380" y="730">8. Retrieval</text>
+  <text class="o" x="380" y="753">→ the accepted value of each relevant fact</text>
+
+  <line class="a" x1="550" y1="736" x2="608" y2="736"/>
+  <rect class="g" x="610" y="704" width="300" height="64" rx="8"/>
+  <text class="t" x="760" y="741">Downstream RAG (LLM answer)</text>
+
+  <!-- legend -->
+  <rect class="g" x="40" y="804" width="22" height="16" rx="3"/>
+  <text class="l" x="70" y="817">base framework, used as is</text>
+  <rect class="c" x="290" y="804" width="22" height="16" rx="3"/>
+  <text class="l" x="320" y="817">MABMF (this project)</text>
+  <text x="520" y="817" font-size="12" font-style="italic" fill="#1f4e79">→ output of each component</text>
+</svg>

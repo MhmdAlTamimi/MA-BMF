@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="880" viewBox="0 0 920 880" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+    <marker id="arrc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c4491f"/>
+    </marker>
+    <style>
+      .g  { fill:#eeeeee; stroke:#9a9a9a; stroke-width:1.2; }
+      .c  { fill:#ffd9cc; stroke:#e0603a; stroke-width:1.4; }
+      .t  { font-size:15px; font-weight:600; fill:#222; text-anchor:middle; }
+      .s  { font-size:12.5px; fill:#555; text-anchor:middle; }
+      .l  { font-size:12.5px; fill:#666; }
+      .sec{ font-size:12px; font-weight:700; fill:#888; letter-spacing:1px; }
+      .a  { stroke:#666; stroke-width:1.4; fill:none; marker-end:url(#arr); }
+      .fb { stroke:#c4491f; stroke-width:1.4; fill:none; stroke-dasharray:6 4; marker-end:url(#arrc); }
+    </style>
+  </defs>
+
+  <rect width="920" height="880" fill="#ffffff"/>
+  <text class="sec" x="40" y="36">INGESTION</text>
+
+  <rect class="g" x="300" y="20" width="400" height="40" rx="8"/>
+  <text class="t" x="500" y="45">Dated document</text>
+  <line class="a" x1="500" y1="60" x2="500" y2="82"/>
+
+  <rect class="g" x="300" y="84" width="400" height="48" rx="8"/>
+  <text class="t" x="500" y="104">1. Document ingestion and fact extraction</text>
+  <text class="s" x="500" y="122">entities and facts, with sources and dates</text>
+  <line class="a" x1="500" y1="132" x2="500" y2="154"/>
+
+  <rect class="g" x="300" y="156" width="400" height="48" rx="8"/>
+  <text class="t" x="500" y="176">2. Relation normalisation</text>
+  <text class="s" x="500" y="194">each fact gets one relation type from a fixed list</text>
+  <line class="a" x1="500" y1="204" x2="500" y2="226"/>
+
+  <polygon class="g" points="500,228 612,266 500,304 388,266"/>
+  <text class="t" x="500" y="262">In-scope</text>
+  <text class="t" x="500" y="280">relation?</text>
+
+  <line class="a" x1="388" y1="266" x2="242" y2="266"/>
+  <text class="l" x="305" y="257">no</text>
+  <rect class="g" x="40" y="236" width="200" height="60" rx="8"/>
+  <text class="t" x="140" y="262">Graphiti's original</text>
+  <text class="s" x="140" y="281">conflict handling</text>
+  <line class="a" x1="140" y1="296" x2="140" y2="652"/>
+
+  <line class="a" x1="500" y1="304" x2="500" y2="324"/>
+  <text class="l" x="508" y="319">yes</text>
+
+  <rect x="300" y="326" width="400" height="290" rx="12" fill="#fff4ef" stroke="#e0603a" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="500" y="348" font-size="13" font-weight="700" fill="#c4491f" text-anchor="middle">MABMF: new or replaced</text>
+
+  <rect class="c" x="320" y="360" width="360" height="48" rx="8"/>
+  <text class="t" x="500" y="380">3. Slot matching</text>
+  <text class="s" x="500" y="398">find all earlier claims on the same entity + relation</text>
+  <line class="a" x1="500" y1="408" x2="500" y2="424"/>
+
+  <rect class="c" x="320" y="426" width="360" height="48" rx="8"/>
+  <text class="t" x="500" y="446">4. Conflict detection and typing</text>
+  <text class="s" x="500" y="464">support · transition · possible change · dispute</text>
+  <line class="a" x1="500" y1="474" x2="500" y2="490"/>
+  <text class="l" x="508" y="486">possible change</text>
+
+  <rect class="c" x="320" y="492" width="360" height="48" rx="8"/>
+  <text class="t" x="500" y="512">5. Mutability estimation</text>
+  <text class="s" x="500" y="530">language-model estimate, refined by history</text>
+  <line class="a" x1="500" y1="540" x2="500" y2="556"/>
+
+  <rect class="c" x="320" y="558" width="360" height="48" rx="8"/>
+  <text class="t" x="500" y="578">6. Belief maintenance</text>
+  <text class="s" x="500" y="596">belief that the change is genuine + status</text>
+
+  <line class="a" x1="400" y1="616" x2="400" y2="652"/>
+  <line class="a" x1="650" y1="616" x2="650" y2="652"/>
+
+  <!-- 7. storage -->
+  <text class="sec" x="152" y="646">7. STORAGE</text>
+  <rect class="g" x="40" y="654" width="520" height="56" rx="8"/>
+  <text class="t" x="300" y="678">Graphiti graph store</text>
+  <text class="s" x="300" y="697">every fact with its dates and sources, nothing deleted</text>
+  <rect class="c" x="600" y="654" width="280" height="56" rx="8"/>
+  <text class="t" x="740" y="678">Conflict records</text>
+  <text class="s" x="740" y="697">beliefs and their reasons</text>
+
+  <!-- feedback loop: history refines mutability -->
+  <path class="fb" d="M880,668 L904,668 L904,516 L682,516"/>
+  <text x="716" y="508" font-size="12" fill="#c4491f">history feeds back</text>
+
+  <!-- query time -->
+  <text class="sec" x="40" y="748">QUERY TIME</text>
+  <line class="a" x1="395" y1="710" x2="395" y2="760"/>
+  <path class="a" d="M740,710 L740,736 L520,736 L520,760"/>
+
+  <rect class="g" x="40" y="762" width="150" height="56" rx="8"/>
+  <text class="t" x="115" y="795">Question</text>
+  <line class="a" x1="190" y1="790" x2="228" y2="790"/>
+
+  <rect class="c" x="230" y="762" width="330" height="56" rx="8"/>
+  <text class="t" x="395" y="786">8. Retrieval with belief</text>
+  <text class="s" x="395" y="805">facts + belief + competing claims + reasons</text>
+  <line class="a" x1="560" y1="790" x2="598" y2="790"/>
+
+  <rect class="g" x="600" y="762" width="280" height="56" rx="8"/>
+  <text class="t" x="740" y="795">Generator / human reviewer</text>
+
+  <rect class="g" x="40" y="844" width="22" height="16" rx="3"/>
+  <text class="l" x="70" y="857">Graphiti, unchanged</text>
+  <rect class="c" x="220" y="844" width="22" height="16" rx="3"/>
+  <text class="l" x="250" y="857">new or replaced (this project)</text>
+</svg>

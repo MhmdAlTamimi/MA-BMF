@@ -16,7 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from graphiti_core.edges import EntityEdge  # noqa: E402
 from graphiti_core.utils.maintenance.edge_operations import _apply_temporal_invalidation  # noqa: E402
 
-from mabmf.belief import chance_of_change  # noqa: E402
+from mabmf.approach import Fact, decide  # noqa: E402
+from mabmf.belief import belief_of_change, fact_pace, normal_pace  # noqa: E402
 from mabmf.graphiti_policy import MabmfPolicy  # noqa: E402
 
 
@@ -25,20 +26,36 @@ def day(s):
 
 
 class Calculation(unittest.TestCase):
-    def test_examples_in_the_report(self):
-        self.assertAlmostEqual(chance_of_change(0.20, 0, 2.33, 2.33)[0], 0.29, places=2)   # VimpelCom
-        self.assertAlmostEqual(chance_of_change(0.001, 0, 0.70, 0.70)[0], 0.0007, places=4)  # Canada
+    def test_coach_example(self):
+        # agreed example: coach (Claude 0.33), watched 2 years, 2 changes, new coach 1 year after the last change
+        p = fact_pace(0.33, 2, 2.0)
+        self.assertAlmostEqual(p["normal_pace"], 0.40, places=2)
+        self.assertAlmostEqual(p["lookback_years"], 7.49, places=2)
+        self.assertAlmostEqual(p["expected_changes_not_watched"], 2.20, places=2)
+        self.assertAlmostEqual(p["fact_pace"], 0.56, places=2)
+        self.assertAlmostEqual(belief_of_change(p["fact_pace"], 1.0), 0.43, places=2)
 
-    def test_history_takes_over(self):
-        # the same estimate, but 10 changes in 10 years: close to 1 change per year
-        self.assertAlmostEqual(chance_of_change(0.05, 10, 10, 1)[1], 0.37, places=2)
-        # no history at all: exactly Claude's estimate
-        self.assertAlmostEqual(chance_of_change(0.05, 0, 0, 1)[0], 0.05)
+    def test_extremes(self):
+        normal = normal_pace(0.13)
+        self.assertAlmostEqual(fact_pace(0.13, 0, 0.0)["fact_pace"], normal)        # nothing watched: Claude's pace
+        lookback = 3 / normal
+        self.assertAlmostEqual(fact_pace(0.13, 6, 50.0)["fact_pace"], 6 / lookback)  # watched long: only what was seen
+        self.assertAlmostEqual(fact_pace(0.01, 0, 12.0)["fact_pace"], normal_pace(0.01) * (1 - 12 / (3 / normal_pace(0.01))))
 
     def test_limits(self):
-        self.assertEqual(chance_of_change(0.0, 0, 5, 5)[0], 0.0)
-        self.assertLess(chance_of_change(1.0, 0, 5, 5)[0], 1.0)
-        self.assertEqual(chance_of_change(0.5, 0, -1, -1)[0], 0.0)  # an older document arriving late
+        self.assertEqual(belief_of_change(fact_pace(0.0, 0, 5)["fact_pace"], 5), 0.0)  # a kind of fact that never changes
+        self.assertLess(belief_of_change(fact_pace(1.0, 0, 5)["fact_pace"], 5), 1.0)
+        self.assertEqual(belief_of_change(0.5, -1), 0.0)  # an older document arriving late
+
+    def test_only_changes_in_lookback_count(self):
+        # coach look-back is 7.5 years: a change 9.6 years ago is not counted. One change in 7.5 years is
+        # slower than normal (0.13 a year), so a new coach 1 year after the last change is refused (12.5%).
+        f = Fact("club", "HEAD_COACH_OF", 0.33, "", first_document=day("2000-01-01"), last_change=day("2009-01-01"),
+                 value="B", changes=[day("2000-06-01"), day("2009-01-01")])
+        out = decide(f, "C", day("2010-01-01"))
+        self.assertEqual(out["inputs"]["changes_in_lookback"], 1)
+        self.assertAlmostEqual(out["belief"], 0.125, places=3)
+        self.assertEqual((out["decision"], f.value), ("keep_old", "B"))
 
 
 class Decisions(unittest.TestCase):
@@ -70,7 +87,7 @@ class Decisions(unittest.TestCase):
         c = self.policy.conflicts[0]
         self.assertEqual((c["old_value"], c["new_value"], c["decision"]), ("Lunder", "Izosimov", "accept_new"))
         fact = self.policy.facts["VimpelCom|CEO_OF"]
-        self.assertEqual((fact.accepted_changes, fact.value, fact.last_change), (1, "Izosimov", day("2003-10-27")))
+        self.assertEqual((fact.value, fact.last_change), ("Izosimov", day("2003-10-27")))
         self.driver.execute_query.assert_not_called()
 
     def test_refuse_then_judge_again(self):
@@ -82,7 +99,7 @@ class Decisions(unittest.TestCase):
         self.assertIsNone(old.expired_at)
         self.assertEqual(self.driver.execute_query.call_args.kwargs["uuids"], [new.uuid])  # deleted from the graph
         fact = self.policy.facts["Canada|CAPITAL_OF"]
-        self.assertEqual((fact.accepted_changes, fact.value, fact.last_change), (0, "Ottawa", day("2000-02-10")))
+        self.assertEqual((fact.value, fact.last_change), ("Ottawa", day("2000-02-10")))
         self.document("Kolonia", "Canada", "2001-10-24", [old], name="CAPITAL_OF")
         self.assertEqual([c["decision"] for c in self.policy.conflicts], ["keep_old", "keep_old"])
         self.assertAlmostEqual(self.policy.conflicts[1]["inputs"]["years_since_last_change"], 1.7, places=2)

@@ -1,31 +1,52 @@
-"""MA-BMF: the chance that a fact has really changed by now.
+"""MA-BMF: the belief that a fact has really changed since its last accepted change.
 
-Design: reports/ma-bmf-first-version.md. Plain functions, no framework code, so
-every number can be checked by hand. Times are in years.
+Design: reports/ma-bmf-first-version.md and NOTES.md (decision log, 2026-12-27).
+Plain functions, no framework code, so every number can be checked by hand.
+Times are in years.
 
-The speed of a fact is its expected number of changes per year. It starts at
-Claude's estimate and moves to the fact's own history as the history grows.
+1. Normal pace: Claude's chance that this kind of fact changes within a year,
+   turned into changes per year, so it can be added to counted changes.
+2. Look-back time: the time in which this kind of fact normally changes
+   LOOKBACK_CHANGES times.
+3. The fact's pace: the changes counted within the look-back time, plus the
+   changes the normal pace expects in the part of it not watched yet, divided
+   by the look-back time.
+4. Belief: the chance of at least one change, at the fact's pace, in the time
+   since the last accepted change.
 """
 
 from __future__ import annotations
 
 import math
 
-THRESHOLD = 0.25  # the lowest chance at which a new value is accepted
-STRENGTH = 1.0    # Claude's estimate counts as much as this many changes of history
+THRESHOLD = 0.25        # the lowest belief at which a new value is accepted
+LOOKBACK_CHANGES = 3    # look back over the time of this many normal changes
 
 
-def chance_of_change(estimate: float, accepted_changes: int, years_since_first_document: float,
-                     years_since_last_change: float, strength: float = STRENGTH) -> tuple[float, float]:
-    """Return (chance that the fact has changed since the last accepted change, speed per year).
+def normal_pace(estimate: float) -> float:
+    """Changes per year for a kind of fact, from Claude's chance (0 to 1) of a change within one year."""
+    estimate = min(max(estimate, 0.0), 0.999)  # 1 would mean an infinite pace
+    return -math.log(1.0 - estimate)
 
-    estimate: Claude's chance, 0 to 1, that this kind of fact changes within one year.
-    years_since_last_change: since the current value was accepted.
+
+def fact_pace(estimate: float, changes_in_lookback: int, years_watched: float,
+              lookback_changes: float = LOOKBACK_CHANGES) -> dict:
+    """The fact's own pace in changes per year, and the numbers it came from.
+
+    changes_in_lookback: changes counted within the look-back time.
+    years_watched: years since the first document about the fact.
     """
-    estimate = min(max(estimate, 0.0), 0.999)  # 1 would mean an infinite speed
-    if estimate == 0.0:
-        return 0.0, 0.0  # a kind of fact that never changes
-    estimated_speed = -math.log(1.0 - estimate)
-    observed = max(years_since_first_document, 0.0)
-    speed = (strength + accepted_changes) / (strength / estimated_speed + observed)
-    return 1.0 - math.exp(-speed * max(years_since_last_change, 0.0)), speed
+    normal = normal_pace(estimate)
+    if normal == 0.0:  # a kind of fact that never changes
+        return {"normal_pace": 0.0, "lookback_years": math.inf, "years_watched_in_lookback": max(years_watched, 0.0),
+                "expected_changes_not_watched": 0.0, "fact_pace": 0.0}
+    lookback = lookback_changes / normal
+    watched = min(max(years_watched, 0.0), lookback)
+    expected = normal * (lookback - watched)
+    return {"normal_pace": normal, "lookback_years": lookback, "years_watched_in_lookback": watched,
+            "expected_changes_not_watched": expected, "fact_pace": (changes_in_lookback + expected) / lookback}
+
+
+def belief_of_change(pace: float, years_since_last_change: float) -> float:
+    """Chance of at least one change, at ``pace`` changes per year, in the time since the last change."""
+    return 1.0 - math.exp(-pace * max(years_since_last_change, 0.0))

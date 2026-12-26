@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1090" viewBox="0 0 920 1090" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+    <marker id="arrc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c4491f"/>
+    </marker>
+    <style>
+      .g  { fill:#eeeeee; stroke:#9a9a9a; stroke-width:1.2; }
+      .c  { fill:#ffd9cc; stroke:#e0603a; stroke-width:1.4; }
+      .t  { font-size:16px; font-weight:600; fill:#222; text-anchor:middle; }
+      .s  { font-size:13.5px; fill:#444; text-anchor:middle; }
+      .q  { font-size:13.5px; font-style:italic; font-weight:600; fill:#c4491f; text-anchor:middle; }
+      .l  { font-size:13px; fill:#555; }
+      .sec{ font-size:12.5px; font-weight:700; fill:#888; letter-spacing:1px; }
+      .a  { stroke:#666; stroke-width:1.4; fill:none; marker-end:url(#arr); }
+      .fb { stroke:#c4491f; stroke-width:1.4; fill:none; stroke-dasharray:6 4; marker-end:url(#arrc); }
+    </style>
+  </defs>
+
+  <rect width="920" height="1090" fill="#ffffff"/>
+
+  <!-- ===================== INGESTION ===================== -->
+  <text class="sec" x="40" y="30">INGESTION: WHEN A NEW DOCUMENT ARRIVES</text>
+
+  <rect class="g" x="160" y="44" width="600" height="56" rx="8"/>
+  <text class="t" x="460" y="67">New dated document</text>
+  <text class="s" x="460" y="88">a news article, report or web page, with its publication date</text>
+  <line class="a" x1="460" y1="100" x2="460" y2="128"/>
+
+  <!-- existing framework group -->
+  <rect x="130" y="130" width="660" height="212" rx="12" fill="none" stroke="#9a9a9a" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text x="460" y="151" font-size="13.5" font-weight="700" fill="#777" text-anchor="middle">Existing framework (e.g., Graphiti or Mem0)</text>
+
+  <rect class="g" x="160" y="162" width="600" height="74" rx="8"/>
+  <text class="t" x="460" y="185">Fact extraction</text>
+  <text class="s" x="460" y="206">A language model turns each statement into a fact: entity – relation – value,</text>
+  <text class="s" x="460" y="224">e.g., (Company A, CEO, Person Y), stored in a knowledge graph with its source.</text>
+  <line class="a" x1="460" y1="236" x2="460" y2="252"/>
+
+  <rect class="g" x="160" y="254" width="600" height="74" rx="8"/>
+  <text class="t" x="460" y="277">Conflict detection</text>
+  <text class="s" x="460" y="298">The new fact is compared with stored facts about the same entity and relation.</text>
+  <text class="s" x="460" y="316">A different value is flagged and settled by the framework's own rule (e.g., newer wins).</text>
+  <line class="a" x1="460" y1="328" x2="460" y2="364"/>
+
+  <!-- MABMF group -->
+  <rect x="130" y="366" width="660" height="466" rx="12" fill="#fff4ef" stroke="#e0603a" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="460" y="388" font-size="13.5" font-weight="700" fill="#c4491f" text-anchor="middle">MABMF (this project): replaces that rule with a belief and a user-set threshold</text>
+
+  <rect class="c" x="160" y="400" width="600" height="96" rx="8"/>
+  <text class="t" x="460" y="423">1. Initial mutability estimation</text>
+  <text class="q" x="460" y="443">How changeable is this kind of fact?</text>
+  <text class="s" x="460" y="464">A language model gives a first estimate from the kind of fact:</text>
+  <text class="s" x="460" y="482">a company's CEO changes every few years; a person's birthplace never.</text>
+  <line class="a" x1="460" y1="496" x2="460" y2="512"/>
+
+  <rect class="c" x="160" y="514" width="600" height="96" rx="8"/>
+  <text class="t" x="460" y="537">2. Historical mutability refinement</text>
+  <text class="q" x="460" y="557">How often has it actually changed?</text>
+  <text class="s" x="460" y="578">The estimate is refined from the change history: how many times this fact</text>
+  <text class="s" x="460" y="596">and similar facts have changed, and how far apart the changes were.</text>
+  <line class="a" x1="460" y1="610" x2="460" y2="626"/>
+
+  <rect class="c" x="160" y="628" width="600" height="96" rx="8"/>
+  <text class="t" x="460" y="651">3. Conflict belief maintenance</text>
+  <text class="q" x="460" y="671">Does this disagreement reflect a genuine change?</text>
+  <text class="s" x="460" y="692">Mutability, change history and time gaps give a belief from 0 to 1;</text>
+  <text class="s" x="460" y="710">a user-set threshold decides: accept the new value or keep the old.</text>
+  <line class="a" x1="460" y1="724" x2="460" y2="740"/>
+
+  <rect class="c" x="160" y="742" width="600" height="74" rx="8"/>
+  <text class="t" x="460" y="765">4. Evidence-preserving storage</text>
+  <text class="s" x="460" y="786">Both claims are kept with sources, dates, mutability, belief and decision.</text>
+  <text class="s" x="460" y="804">Nothing is overwritten or deleted.</text>
+  <line class="a" x1="460" y1="816" x2="460" y2="852"/>
+
+  <!-- optional human review at ingestion -->
+  <path class="fb" d="M160,676 L124,676"/>
+  <rect x="8" y="632" width="114" height="90" rx="8" fill="#fff4ef" stroke="#e0603a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="65" y="656" font-size="13.5" font-weight="600" fill="#222" text-anchor="middle">Human review</text>
+  <text x="65" y="673" font-size="12" fill="#555" text-anchor="middle">(optional)</text>
+  <text x="65" y="692" font-size="12" fill="#555" text-anchor="middle">sees why;</text>
+  <text x="65" y="709" font-size="12" fill="#555" text-anchor="middle">may overrule</text>
+
+  <!-- temporal knowledge store -->
+  <rect class="g" x="160" y="854" width="600" height="74" rx="8"/>
+  <text class="t" x="460" y="877">Temporal knowledge store (knowledge graph)</text>
+  <text class="s" x="460" y="898">every fact with when it was true (valid time)</text>
+  <text class="s" x="460" y="916">and when the system recorded it (transaction time)</text>
+
+  <!-- feedback: history and dates read back from the store -->
+  <path class="fb" d="M760,891 L870,891 L870,562 L762,562"/>
+  <path class="fb" d="M870,676 L762,676"/>
+  <text x="886" y="740" font-size="13" fill="#c4491f" text-anchor="middle" transform="rotate(-90 886 740)">change history and dates</text>
+
+  <!-- ===================== QUERY TIME ===================== -->
+  <text class="sec" x="40" y="960">QUERY TIME: WHEN A QUESTION IS ASKED</text>
+  <line class="a" x1="410" y1="928" x2="410" y2="972"/>
+
+  <rect class="g" x="40" y="974" width="150" height="70" rx="8"/>
+  <text class="t" x="115" y="1014">Question</text>
+  <line class="a" x1="190" y1="1009" x2="228" y2="1009"/>
+
+  <rect class="g" x="230" y="974" width="360" height="70" rx="8"/>
+  <text class="t" x="410" y="997">Retrieval</text>
+  <text class="s" x="410" y="1018">relevant facts, with their</text>
+  <text class="s" x="410" y="1036">accepted values</text>
+
+  <line class="a" x1="590" y1="1009" x2="646" y2="1009"/>
+  <rect class="g" x="648" y="974" width="232" height="70" rx="8"/>
+  <text class="t" x="764" y="1004">LLM answer</text>
+  <text class="t" x="764" y="1024">generation</text>
+
+  <!-- legend -->
+  <rect class="g" x="40" y="1062" width="22" height="16" rx="3"/>
+  <text class="l" x="70" y="1075">existing framework (e.g., Graphiti or Mem0)</text>
+  <rect class="c" x="380" y="1062" width="22" height="16" rx="3"/>
+  <text class="l" x="410" y="1075">MABMF (this project)</text>
+</svg>

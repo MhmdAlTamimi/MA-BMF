@@ -16,7 +16,8 @@ NOTES.md            this file: datasets, methods, experiment log, decision log
 README.md           short entry point
 src/mabmf/          the Python package
   belief.py           OUR METHOD: the chance that a fact has changed by now, plain Python
-  graphiti_policy.py  OUR METHOD plugged into Graphiti: may a new value replace the stored one?
+  approach.py         OUR METHOD as one block: what it knows about a fact, and its decision on a new value
+  graphiti_policy.py  connects approach.py to Graphiti
   fact_types.py       the declared relation types (used by MA-BMF and by one Graphiti baseline)
   methods.py          every dataset and method (baselines and MA-BMF) with its settings
   common.py           small helpers for the scripts
@@ -24,6 +25,8 @@ src/mabmf/          the Python package
     llm.py, graphiti.py, mem0.py
 scripts/            command-line steps (fetch data, build streams, run, evaluate)
 tests/              checks of our method, without Neo4j or Claude
+simulator/          a page to try MA-BMF on one made-up fact: points (time, correct or false) and settings in,
+                    decisions and the belief line out; runs the real code (approach.py); no dataset
 data/raw/           downloads exactly as fetched, one folder per source and fetch date
 data/processed/     streams the experiments read, one folder per dataset (and dev/test split)
 results/<dataset>/<method>/   one folder per run (trace, final graph, LLM cache, run_info.json)
@@ -66,6 +69,10 @@ Commands, from the repository root:
 
 # checks of our method (seconds, no Neo4j or Claude)
 .venv/Scripts/python tests/test_mabmf.py
+.venv/Scripts/python tests/test_simulator.py   # the simulator gives the real run's decisions
+
+# simulator: starts a page on this computer (http://127.0.0.1:8765) and opens it; Ctrl+C to stop
+.venv/Scripts/python simulator/serve.py
 
 # evaluation
 .venv/Scripts/python scripts/evaluate_wikidata.py wikidata-synthetic-v2/dev
@@ -185,6 +192,23 @@ E3 (LLM judge baseline) is not implemented yet.
 
 ## 5. Experiment log (newest first)
 
+**2026-12-23 · wikidata-synthetic-v2/dev · first full MA-BMF run (`mabmf-graphiti-t0.25`)** → `results/wikidata-synthetic-v2/dev/metrics.md`
+- 317 documents, 190 live Claude calls, 724 recorded replies reused, no errors. Code at `2540dc6`.
+
+| | Stock Graphiti | Graphiti, edge types (MA-BMF's base) | MA-BMF |
+|---|---|---|---|
+| Real changes accepted, of 61 | 43 | 41 | 37 |
+| False claims accepted, of 10 | 7 | 5 | 3 |
+| Outdated repeats accepted, of 21 | 0 | 0 | 0 |
+| Final value correct, of 54 facts | 46 | 46 | 47 |
+
+- **Goal not met:** fewer false claims than Graphiti (3 vs 7), but 6 fewer real changes (37 vs 43).
+- MA-BMF judged 64 replacements: 47 real changes (37 accepted, 10 refused), 7 false claims (3 accepted, 4 refused) and 10 repeats of a real change it had refused earlier (4 accepted, 6 refused). Graphiti noticed 47 real changes here instead of 44, because the graph it compares against differs after refusals.
+- **The 10 refused real changes:** 8 came less than a year after the last accepted value (two of them after an accepted false claim: Ismail Ould Bedde after Gorbach, Paunović after Cocca). The other 2 are slow kinds of fact: Naypyidaw (capital, 0.05) and Izosimov (CEO, 0.22).
+- **Refusals that were later put right** by a repeat of the new value: Voronin (refused 2001, accepted 2008), Izosimov (2003, 2005), Moulaye Ould Mohamed Laghdaf (2008, 2009), Óscar García Junyent (2024, 2025). Naypyidaw was refused 5 times (2005 to 2024) and is never accepted.
+- **The 3 accepted false claims** arrived at a normal time for facts that change often: Hannibal Sehested and Alfons Gorbach for Mauritania's head of government (after 5 and 6 accepted changes), Diego Cocca for Guadalajara's head coach.
+- The offline replay of 2026-12-21 predicted 35 real changes and fewer false claims; it assumed the same detection as the recorded Graphiti run.
+
 **2026-12-21 · first-version MA-BMF, checks before the full run (no full run yet)**
 - **Tests:** `tests/test_mabmf.py`, 6 checks without Neo4j or Claude, all pass.
 - **25-document check on Neo4j:** works. Kolonia (capital of Canada, a false claim) refused at 0.007 and removed from the graph. Two real changes refused: Voronin for Moldova (0.07, 0.6 years after the stored value) and Mentouri (0.16, 0.8 years). Output removed; Claude's replies kept.
@@ -294,6 +318,10 @@ Each entry: the decision, why, and who decided. "Team" means the user (Mohammad)
 
 Every question asked about MA-BMF, with its options and the exact answers, is in `reports/ma-bmf-questions-and-answers.md`.
 
+- **2026-12-27 · Belief from the fact's pace, with a look-back time (team).** Agreed step by step in conversation. When a new value arrives: (1) normal pace = Claude's chance that this kind of fact changes within a year, turned into changes per year (`-ln(1 - chance)`), so it can be added to counted changes; (2) look-back time = the time for 3 normal changes of this kind (coach 7.5 years, CEO 21, capital 300), because history that is too short may be chance and history that is too old may no longer fit; (3) the fact's pace = the changes MA-BMF accepted within the look-back time, plus the changes the normal pace expects in the part of it not watched yet, divided by the look-back time; (4) belief = `1 - e^(-fact's pace x years since the last change)`; (5) accept at 25% or more. Counting accepted changes is for now; arrived or weighted counting is for later. Left out for now: support for the new value, support for the current value, how sure we are in the current value. Example (coach, watched 2 years, 2 changes, new coach 1 year after the last change): pace 0.56 a year, belief 43%, accepted. Replaces the simple model below. Code: `belief.py`, `approach.py`; checks in `tests/test_mabmf.py`. Not yet run on data.
+- **2026-12-26 · Simple belief model (team).** The belief now uses only Claude's chance per year for the kind of fact and the time since the last accepted change: `belief = 1 - e^(-speed x years since the last accepted change)`, `speed = -ln(1 - Claude's chance)`. Dropped: the number of accepted changes, the years the fact has been watched, and the weight of Claude's estimate (the fact's own pace). Why: the team found these inputs hard to follow, and on the first half of wikidata-synthetic-v2 they changed almost nothing. In the simulator (every clash noticed), with and without them: true values accepted / refused 55 / 15 both, false values 2 / 8 both, facts right at the end 51 vs 52 of 54; only 6 decisions differed, 3 each way. The fact's own pace may come back with data where facts differ from their kind. Next, as agreed: test it in the simulator, then add the count of earlier documents with the same new value. The real run of 2026-12-23 used the earlier model (code `2540dc6`); no real run of the simple model yet.
+- **2026-12-26/27 · Simulator (team).** It runs MA-BMF's real code (`src/mabmf/approach.py`) as one block; it holds no copies or variants of the approach. Agreed on 2026-12-27: one made-up fact per simulation (first value at time 0); each point is a new value with a time in years and a correct or false label (no names); the label only colours points and fills four counts (correct accepted, correct refused, false accepted, false refused); sliders for initial mutability (with buttons for Claude's six real answers), threshold, and the number of normal changes to look back over; one line showing the belief a new value would get at each moment; nothing from our dataset.
+
 - **2026-12-21 · Questions raised after the code change (open unless stated).** Details in `reports/ma-bmf-questions-and-answers.md`, Part 2.
   - **Graphiti is what we measure against, not a structure to keep (team).** "my idea was to compare scientifically not to stick to something". MA-BMF may change any step; detection stays Graphiti's only for the first version.
   - **A. Current formula or the sigmoid with weights: open.** Claude replaced v6's sigmoid as a result of the answers on speed and history, but never asked about it directly. Claude suggests the current formula for the first run.
@@ -371,12 +399,12 @@ Every question asked about MA-BMF, with its options and the exact answers, is in
 ## 7. Open questions
 
 0. **MA-BMF design questions A, B, C, E** from 2026-12-21 (Decision log): formula or sigmoid, what to count as a past change, remembering refused values, starting the full run. Claude suggests deciding A first.
-1. **Threshold and strength of Claude's estimate.** Start values 0.25 and 1 change. Adjust on dev only (v6 §5.3).
+1. **Threshold.** Start value 0.25. Adjust on dev only (v6 §5.3). (The strength of Claude's estimate was dropped with the simple model, 2026-12-26.)
 2. **Real changes that come quickly.** In the 25-document check, two real changes less than a year after the stored value were refused. The offline replay suggests about 8 of Graphiti's 43 accepted real changes would be refused. The full run will show the real number.
 3. **Missed conflicts for declared facts** (deferred above). Should any different value of a declared fact count as a conflict? This would change component 3.
 4. **Size of the false-claim sample.** Dev has 10 wrong values and 21 outdated restatements. Options: a larger stream, or a higher wrong-value rate as a variant.
 5. **How to frame the contribution.** The user's framing is interpretability plus better or equal conflict detection. Proposed instead: a calibrated, revisable belief per conflict, with its explanation, since MA-BMF does not change Graphiti's detection. Not decided.
 6. **Housekeeping.** Merge the two evaluation scripts into one. Committed to git on 2026-12-21, without results and reports (see README). The first MA-BMF version, its tests and its two design reports are on branch `ma-bmf`.
-7. **Template wording in the Wikidata stream.** Repeated sentences are identical, so Graphiti's exact-sentence shortcut handles outdated restatements and confirmations without Claude (edge-cases F0). Should the stream vary its wording? This would be a data-design change.
+7. **Template wording in the Wikidata stream.** Repeated sentences are identical, so Graphiti's exact-sentence shortcut handles outdated restatements and confirmations without Claude (edge-cases F0). Should the stream vary its wording? This would be a data-design change. **Team, 2026-12-26: yes, vary the wording so repeats say the same thing in different words; do it when we reach the data step, before the design is fixed.**
 8. **MA-BMF on HoH (blocker).** HoH has no relation types, and many of its facts are numbers about one thing, which Graphiti does not store as links. Options: a HoH subset that fits our declared relations, or a way to define a fact without a declared relation (a method change).
 9. **Embedder for Mem0.** Its graph merges similar numbers with our local embedder. A fair Mem0 result on HoH needs its default embedder (OpenAI) or an agreed substitute.

@@ -2,6 +2,8 @@
 
 From our discussion on 2026-12-21. It may still change. The code follows it, but it has not been run on the full dataset yet.
 
+**Changed on 2026-12-26: simple model.** The belief now uses only Claude's estimate and the time since the last accepted change; the fact's own history (step 2 below and the strength setting) was dropped. See the new calculation at the end and NOTES.md, decision log.
+
 Questions raised after this page was written are still open: the current formula or the sigmoid with weights, what to count as a past change, and whether to remember refused values. They are in `ma-bmf-questions-and-answers.md`, Part 2.
 
 ## The problem
@@ -73,8 +75,12 @@ It accepts fewer false claims than Graphiti (7 of 10) without losing real change
 
 ## The calculation
 
-- Claude's estimate as a speed: `s0 = -ln(1 - estimate)`
-- Corrected speed: `s = (1 + accepted changes) / (1 / s0 + years since the first document)`
+Now (simple model, 2026-12-26):
+- Claude's estimate as a speed: `speed = -ln(1 - estimate)`
+- Chance of a change so far: `1 - e^(-speed x years since the last accepted change)`
+
+Before (first version, 2026-12-21, run on dev on 2026-12-23):
+- Corrected speed: `s = (1 + accepted changes) / (1 / speed + years since the first document)`
 - Chance of a change so far: `1 - e^(-s x years since the last accepted change)`
 
 ## Different from the proposal

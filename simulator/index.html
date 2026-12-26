@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MA-BMF simulator</title>
+<style>
+  :root { --surface: #ffffff; --page: #f9f9f9; --text: #191919; --text2: #666666; --grid: #e6e6e6; --axis: #b3b3b3;
+          --correct: #257de0; --false: #f47230; --line: #444444; --border: #dddddd; --err: #dc3c3d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --surface: #191919; --page: #0b0b0b; --text: #efefef; --text2: #9c9c9c; --grid: #2e2e2e; --axis: #555555;
+            --correct: #338ced; --false: #e76624; --line: #cfcfcf; --border: #333333; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 22px 0 8px; }
+  p { margin: 4px 0; }
+  .muted { color: var(--text2); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-top: 12px; }
+  .row { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: end; }
+  label { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--text2); }
+  select, input[type=number], button {
+    font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; }
+  button { cursor: pointer; }
+  input[type=number] { width: 80px; }
+  input[type=range] { width: 170px; }
+  .pair { display: flex; gap: 6px; align-items: center; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .kinds button { font-size: 12px; }
+  svg { user-select: none; }
+  svg text { fill: var(--text2); font-size: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  th { color: var(--text2); font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .boxes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .box { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+  .box .n { font-size: 24px; font-weight: 600; }
+  .box .what { font-size: 13px; color: var(--text2); }
+  #tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--text); border: 1px solid var(--border);
+         border-radius: 6px; padding: 8px 10px; font-size: 12px; max-width: 340px; box-shadow: 0 2px 8px rgba(0,0,0,.18); display: none; z-index: 10; }
+  .err { color: var(--err); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; font-size: 13px; color: var(--text2); align-items: center; }
+  .legend svg { vertical-align: middle; }
+  dl { margin: 0; } dt { font-weight: 600; margin-top: 8px; } dd { margin: 2px 0 0 0; color: var(--text2); }
+</style>
+</head>
+<body>
+<main>
+  <h1>MA-BMF simulator</h1>
+  <p class="muted">One fact. Its first value is at time 0. Each point is a new value claimed for it later, labelled correct or false.
+    MA-BMF's real code (src/mabmf/approach.py) decides on each point; it never sees the label. Points are made up, not from our data.</p>
+  <p class="err" id="netErr"></p>
+
+  <div class="card">
+    <div class="row">
+      <label>Initial mutability: Claude's chance that this kind of fact changes within a year
+        <span class="pair"><input type="range" id="estR" min="0" max="0.99" step="0.01"><input type="number" id="est" min="0" max="1" step="0.01"></span>
+        <span class="kinds" id="kinds"></span></label>
+      <label>Threshold
+        <span class="pair"><input type="range" id="thrR" min="0.01" max="0.99" step="0.01"><input type="number" id="thr" min="0.01" max="0.99" step="0.01"></span></label>
+      <label>Look back over this many normal changes
+        <span class="pair"><input type="range" id="lbR" min="1" max="10" step="1"><input type="number" id="lb" min="0.5" max="50" step="0.5"></span></label>
+      <label>Chart ends at (years)
+        <input type="number" id="hor" min="1" max="1000" step="1"></label>
+    </div>
+  </div>
+
+  <div class="card">
+    <svg id="chart" viewBox="0 0 1040 380" width="100%" role="img" aria-label="Belief over time with the points"></svg>
+    <div class="legend" id="legend"></div>
+    <p class="muted" style="margin-top:6px">Click on the chart to add a point at that time. Click a point to switch correct / false. Right-click a point to delete it.</p>
+  </div>
+
+  <h2>How the decisions turned out</h2>
+  <div class="boxes">
+    <div class="box"><div class="n" id="cA">0</div><div class="what">correct and accepted (good)</div></div>
+    <div class="box"><div class="n" id="cR">0</div><div class="what">correct and refused (a real change lost)</div></div>
+    <div class="box"><div class="n" id="fA">0</div><div class="what">false and accepted (a false claim let in)</div></div>
+    <div class="box"><div class="n" id="fR">0</div><div class="what">false and refused (good)</div></div>
+  </div>
+
+  <h2>The points</h2>
+  <div class="card">
+    <table id="list"></table>
+    <div class="row" style="margin-top:8px"><button id="add">Add a point</button><button id="clear">Remove all points</button></div>
+  </div>
+
+  <h2>What everything means</h2>
+  <div class="card"><dl>
+    <dt>Initial mutability</dt><dd>Claude's chance that this kind of fact changes at least once within a year. The buttons set it to Claude's real answers in our run.</dd>
+    <dt>Threshold</dt><dd>A new value is accepted when its belief is at or above this line. Otherwise the old value stays.</dd>
+    <dt>Look back over this many normal changes</dt><dd>How far back MA-BMF looks at the fact's own changes: the time in which this kind of fact normally changes this many times.</dd>
+    <dt>Belief</dt><dd>How MA-BMF gets it: (1) normal pace = the initial mutability turned into changes per year; (2) look-back time = the time for the chosen number of normal changes; (3) the fact's pace = the changes MA-BMF accepted in the look-back time, plus the normal pace for the part of it not watched yet, divided by the look-back time; (4) belief = 1 − e^(−fact's pace × years since the last accepted change).</dd>
+    <dt>The line</dt><dd>The belief a new value would get at each moment. It drops to 0 at each accepted point and climbs again; refused points leave it unchanged.</dd>
+    <dt>Correct / false</dt><dd>Your label for the point. MA-BMF never sees it; it only colours the point and fills the four boxes.</dd>
+  </dl></div>
+</main>
+<div id="tip"></div>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const pct = (x) => (x * 100 < 1 ? (x * 100).toFixed(2) : (x * 100).toFixed(0)) + "%";
+const KINDS = [["capital", 0.01], ["head of state", 0.12], ["CEO", 0.13], ["chairperson", 0.22], ["head of government", 0.25], ["head coach", 0.33]];
+let points = [], nextId = 1, last = null, seq = 0, timer = null;
+
+// an example to start with: a head coach
+function example() { points = [[2.0, true], [2.3, false], [4.5, true], [5.0, true], [8.0, true]].map(([time, correct]) => ({ id: String(nextId++), time, correct })); }
+
+// ---------- talking to MA-BMF (simulator/serve.py)
+function horizon() { const maxT = Math.max(0, ...points.map((p) => p.time)); return Math.max(+$("hor").value || 20, maxT * 1.05 + 0.1); }
+function request() { clearTimeout(timer); timer = setTimeout(send, 80); }
+async function send() {
+  const my = ++seq;
+  const body = { points, estimate: +$("est").value, threshold: +$("thr").value, lookback: +$("lb").value, horizon: horizon() };
+  try {
+    const r = await fetch("/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const out = await r.json();
+    if (my !== seq) return;
+    if (out.error) { $("netErr").textContent = out.error; return; }
+    $("netErr").textContent = ""; last = out; draw();
+  } catch (e) { $("netErr").textContent = "The simulator is not running. Start it with: .venv/Scripts/python simulator/serve.py"; }
+}
+
+// ---------- chart
+const W = 1040, H = 380, M = { l: 52, r: 16, t: 16, b: 44 }, NS = "http://www.w3.org/2000/svg";
+let X = null, Xinv = null;
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e; }
+const Y = (v) => M.t + (1 - v) * (H - M.t - M.b);
+function ticks(h) { const step = [0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].find((s) => h / s <= 12) || 1000; const out = []; for (let v = 0; v <= h + 1e-9; v += step) out.push(+v.toFixed(6)); return out; }
+function showTip(ev, html) { const tip = $("tip"); tip.innerHTML = html; tip.style.display = "block";
+  tip.style.left = Math.min(ev.clientX + 14, window.innerWidth - 360) + "px"; tip.style.top = (ev.clientY + 14) + "px"; }
+function hideTip() { $("tip").style.display = "none"; }
+function pointHtml(r) {
+  const i = r.inputs;
+  return `<b>${r.time.toFixed(2)} years: ${r.correct ? "correct" : "false"}</b><br>belief ${pct(r.belief)}, <b>${r.accept ? "accepted" : "refused"}</b><br>` +
+    `<span class="muted">${i.changes_in_lookback} change(s) accepted in the last ${i.lookback_years.toFixed(1)} years; ` +
+    `fact's pace ${i.fact_pace.toFixed(3)} a year; ${i.years_since_last_change.toFixed(2)} years since the last change</span>`;
+}
+
+function draw() {
+  const svg = $("chart"); svg.innerHTML = "";
+  const h = horizon();
+  X = (t) => M.l + t / h * (W - M.l - M.r); Xinv = (x) => (x - M.l) / (W - M.l - M.r) * h;
+  const g = el("g", {}, svg);
+  el("rect", { x: M.l, y: M.t, width: W - M.l - M.r, height: H - M.t - M.b, fill: "transparent" }, g);
+  for (const v of [0, 0.25, 0.5, 0.75, 1]) {
+    el("line", { x1: M.l, x2: W - M.r, y1: Y(v), y2: Y(v), stroke: "var(--grid)" }, g);
+    el("text", { x: M.l - 8, y: Y(v) + 4, "text-anchor": "end" }, g).textContent = (v * 100) + "%";
+  }
+  for (const t of ticks(h)) {
+    el("line", { x1: X(t), x2: X(t), y1: H - M.b, y2: H - M.b + 4, stroke: "var(--axis)" }, g);
+    el("text", { x: X(t), y: H - M.b + 18, "text-anchor": "middle" }, g).textContent = t;
+  }
+  el("text", { x: (M.l + W - M.r) / 2, y: H - 6, "text-anchor": "middle" }, g).textContent = "years since the first value";
+  const thr = +$("thr").value;
+  el("line", { x1: M.l, x2: W - M.r, y1: Y(thr), y2: Y(thr), stroke: "var(--text2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, g);
+  el("text", { x: W - M.r - 4, y: Y(thr) - 6, "text-anchor": "end" }, g).textContent = `threshold ${pct(thr)}`;
+  if (!last) return;
+
+  const stretches = {};
+  for (const p of last.line) (stretches[p.stretch] = stretches[p.stretch] || []).push(`${X(p.time).toFixed(1)},${Y(p.belief).toFixed(1)}`);
+  for (const k in stretches) el("polyline", { points: stretches[k].join(" "), fill: "none", stroke: "var(--line)", "stroke-width": 2 }, g);
+
+  const mg = el("g", {}, svg);
+  for (const r of last.points) {
+    const x = X(r.time), y = Y(r.belief), color = r.correct ? "var(--correct)" : "var(--false)";
+    el("circle", { cx: x, cy: y, r: 9, fill: "var(--surface)" }, mg);
+    el("circle", { cx: x, cy: y, r: 7, fill: r.accept ? color : "var(--surface)", stroke: color, "stroke-width": 2.5 }, mg);
+    const hit = el("circle", { cx: x, cy: y, r: 12, fill: "transparent", style: "cursor:pointer" }, mg);
+    hit.addEventListener("mousemove", (ev) => showTip(ev, pointHtml(r)));
+    hit.addEventListener("mouseleave", hideTip);
+    hit.addEventListener("click", (ev) => { ev.stopPropagation(); const p = points.find((q) => q.id === r.id); p.correct = !p.correct; hideTip(); request(); });
+    hit.addEventListener("contextmenu", (ev) => { ev.preventDefault(); ev.stopPropagation(); points = points.filter((q) => q.id !== r.id); hideTip(); request(); });
+  }
+
+  const c = last.counts;
+  $("cA").textContent = c.correct_accepted; $("cR").textContent = c.correct_refused;
+  $("fA").textContent = c.false_accepted; $("fR").textContent = c.false_refused;
+  drawList();
+}
+
+function drawList() {
+  const byId = Object.fromEntries(last.points.map((r) => [r.id, r]));
+  const rows = [...points].sort((a, b) => a.time - b.time);
+  const t = $("list");
+  t.innerHTML = `<tr><th>Time (years)</th><th>Label</th><th class="num">Belief</th><th>Decision</th><th></th></tr>`;
+  if (!rows.length) { t.innerHTML += `<tr><td colspan="5" class="muted">No points. Click on the chart or use "Add a point".</td></tr>`; return; }
+  for (const p of rows) {
+    const r = byId[p.id], tr = document.createElement("tr");
+    tr.innerHTML = `<td><input type="number" min="0" step="0.1" value="${p.time}"></td>` +
+      `<td><select><option value="1">correct</option><option value="0">false</option></select></td>` +
+      `<td class="num">${r ? pct(r.belief) : ""}</td><td>${r ? (r.accept ? "<b>accepted</b>" : "refused") : ""}</td>` +
+      `<td><button title="Delete this point">Delete</button></td>`;
+    const [timeIn] = tr.getElementsByTagName("input"), [sel] = tr.getElementsByTagName("select"), [del] = tr.getElementsByTagName("button");
+    sel.value = p.correct ? "1" : "0";
+    timeIn.addEventListener("change", () => { const v = parseFloat(timeIn.value); if (v >= 0) { p.time = v; request(); } });
+    sel.addEventListener("change", () => { p.correct = sel.value === "1"; request(); });
+    del.addEventListener("click", () => { points = points.filter((q) => q.id !== p.id); request(); });
+    t.append(tr);
+  }
+}
+
+function drawLegend() {
+  const box = $("legend");
+  const item = (inner, text) => { const s = document.createElement("span"); s.innerHTML = `<svg width="22" height="16" viewBox="0 0 22 16">${inner}</svg> ${text}`; box.append(s); };
+  item(`<line x1="1" x2="21" y1="8" y2="8" stroke="var(--line)" stroke-width="2"/>`, "belief a new value would get");
+  item(`<line x1="1" x2="21" y1="8" y2="8" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="4 3"/>`, "threshold");
+  item(`<circle cx="11" cy="8" r="6" fill="var(--correct)" stroke="var(--correct)" stroke-width="2"/>`, "correct, accepted");
+  item(`<circle cx="11" cy="8" r="6" fill="var(--surface)" stroke="var(--correct)" stroke-width="2"/>`, "correct, refused");
+  item(`<circle cx="11" cy="8" r="6" fill="var(--false)" stroke="var(--false)" stroke-width="2"/>`, "false, accepted");
+  item(`<circle cx="11" cy="8" r="6" fill="var(--surface)" stroke="var(--false)" stroke-width="2"/>`, "false, refused");
+}
+
+// ---------- controls
+function link(rangeEl, numEl) {
+  rangeEl.addEventListener("input", () => { numEl.value = rangeEl.value; request(); });
+  numEl.addEventListener("input", () => { rangeEl.value = numEl.value; request(); });
+}
+$("est").value = $("estR").value = 0.33; $("thr").value = $("thrR").value = 0.25; $("lb").value = $("lbR").value = 3; $("hor").value = 20;
+link($("estR"), $("est")); link($("thrR"), $("thr")); link($("lbR"), $("lb"));
+$("hor").addEventListener("input", request);
+for (const [name, v] of KINDS) {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = `${name} ${v}`;
+  b.addEventListener("click", () => { $("est").value = $("estR").value = v; request(); }); $("kinds").append(b);
+}
+$("chart").addEventListener("click", (ev) => {
+  if (!Xinv) return;
+  const pt = $("chart").createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+  const p = pt.matrixTransform($("chart").getScreenCTM().inverse());
+  if (p.x < M.l || p.x > W - M.r || p.y < M.t || p.y > H - M.b) return;
+  points.push({ id: String(nextId++), time: +Math.max(0, Xinv(p.x)).toFixed(2), correct: true }); request();
+});
+$("add").addEventListener("click", () => { const maxT = Math.max(0, ...points.map((p) => p.time)); points.push({ id: String(nextId++), time: +(maxT + 1).toFixed(2), correct: true }); request(); });
+$("clear").addEventListener("click", () => { points = []; request(); });
+drawLegend(); example(); draw(); request();
+</script>
+</body>
+</html>

@@ -149,11 +149,11 @@ METHODS: dict[str, dict] = {
 MABMF = "mabmf-graphiti-t0.25"
 METHODS[MABMF] = {
     "framework": "graphiti", "version": "0.32.1", "kind": "mabmf", "python_env": ".venv",
-    "options": {"edge_types": "dataset", "mabmf": {"threshold": 0.25, "strength": 1.0},
+    "options": {"edge_types": "dataset", "mabmf": {"threshold": 0.25},
                 "reuse_llm_cache_from": ["graphiti-0.32.1-edgetypes"]},
     "changes": ["Builds on graphiti-0.32.1-edgetypes. When Graphiti's rule replaces the value of a declared fact, "
                 "MA-BMF calculates the chance that the fact has changed by now, from Claude's estimate for this kind of "
-                "fact and the fact's own accepted changes. Below the threshold the new value is refused and deleted."],
+                "fact, the fact's own accepted changes within a look-back time of 3 normal changes, and the time since the last accepted change (2026-12-27). Below the threshold the new value is refused and deleted."],
     "deviations": ["Same providers as graphiti-0.32.1-default. Claude replies recorded by graphiti-0.32.1-edgetypes are "
                    "reused for identical requests, so differences come from the decisions, not from Claude's variation."]}
 

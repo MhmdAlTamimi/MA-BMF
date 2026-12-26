@@ -1,5 +1,7 @@
 # Does mutability improve replacement decisions?
 
+**Phases 1 and 2 completed on dev.** See [results, error analysis and reproduction steps](../reports/history-dev.md). Phase 3 and held-out evaluation remain separate.
+
 The primary question is whether initial mutability improves **accept/refuse accuracy on conflicting claims**, especially for rarely changing facts. Then ask which observations improve that decision and whether mutability still helps once those observations are available. Interpretability is a secondary design consideration.
 
 Scope is one current value per subject and relation. A replacement can be correct because reality changed or because memory was wrong. An accurate decision today can still leave the system vulnerable to a later stale report, so evaluate both individual decisions and complete streams.

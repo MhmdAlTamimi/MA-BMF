@@ -21,10 +21,10 @@
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-top: 12px; }
   .row { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: end; }
   label { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--text2); }
-  select, input[type=number], button {
+  select, input[type=text], input[type=date], input[type=number], button {
     font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; }
   button { cursor: pointer; }
-  input[type=number] { width: 80px; }
+  input[type=text], input[type=number] { width: 80px; }
   input[type=range] { width: 170px; }
   .pair { display: flex; gap: 6px; align-items: center; }
   .kinds { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
@@ -50,12 +50,22 @@
 <body>
 <main>
   <h1>MA-BMF simulator</h1>
-  <p class="muted">One fact. Its first value is at time 0. Each point is a new value claimed for it later, labelled correct or false.
-    MA-BMF's real code (src/mabmf/approach.py) decides on each point; it never sees the label. Points are made up, not from our data.</p>
+  <p class="muted">Start with one stored value on 1 January 2000. Compare how the same observations affect different replacement rules.
+    Correctness labels are used only for evaluation.</p>
   <p class="err" id="netErr"></p>
 
   <div class="card">
     <div class="row">
+      <label>First value<input type="text" id="initial" value="A"></label>
+      <label>Decision rule<select id="policy">
+        <option value="lookback">Original look-back</option><option value="initial">Initial rate</option>
+        <option value="confirmed">Since confirmation</option><option value="return">Previous value penalty</option>
+        <option value="candidate">Repeated candidate</option><option value="incumbent">Incumbent support</option>
+        <option value="sources">Independent sources</option>
+        <option value="smooth1">Smoothed · 1 year</option><option value="smooth5">Smoothed · 5 years</option>
+        <option value="smooth20">Smoothed · 20 years</option></select></label>
+      <button id="repeat">Try repeated reports</button>
+    </div><p id="rule" class="muted"></p><div class="row">
       <label>Initial mutability: Claude's chance that this kind of fact changes within a year
         <span class="pair"><input type="range" id="estR" min="0" max="0.99" step="0.01"><input type="number" id="est" min="0" max="1" step="0.01"></span>
         <span class="kinds" id="kinds"></span></label>
@@ -82,8 +92,9 @@
     <div class="box"><div class="n" id="fR">0</div><div class="what">false and refused (good)</div></div>
   </div>
 
-  <h2>The points</h2>
-  <div class="card">
+  <h2>Observations</h2>
+  <p class="muted">A blank value is unique. Reuse a name to repeat a claim. Give copies the same source ID. Confirmations do not count as replacement decisions.</p>
+  <div class="card" style="overflow:auto">
     <table id="list"></table>
     <div class="row" style="margin-top:8px"><button id="add">Add a point</button><button id="clear">Remove all points</button></div>
   </div>
@@ -91,10 +102,10 @@
   <h2>What everything means</h2>
   <div class="card"><dl>
     <dt>Initial mutability</dt><dd>Claude's chance that this kind of fact changes at least once within a year. The buttons set it to Claude's real answers in our run.</dd>
-    <dt>Threshold</dt><dd>A new value is accepted when its belief is at or above this line. Otherwise the old value stays.</dd>
+    <dt>Threshold</dt><dd>A new value is accepted when its score is at or above this line. Otherwise the old value stays.</dd>
     <dt>Look back over this many normal changes</dt><dd>How far back MA-BMF looks at the fact's own changes: the time in which this kind of fact normally changes this many times.</dd>
-    <dt>Belief</dt><dd>How MA-BMF gets it: (1) normal pace = the initial mutability turned into changes per year; (2) look-back time = the time for the chosen number of normal changes; (3) the fact's pace = the changes MA-BMF accepted in the look-back time, plus the normal pace for the part of it not watched yet, divided by the look-back time; (4) belief = 1 − e^(−fact's pace × years since the last accepted change).</dd>
-    <dt>The line</dt><dd>The belief a new value would get at each moment. It drops to 0 at each accepted point and climbs again; refused points leave it unchanged.</dd>
+    <dt>Score</dt><dd>The time model estimates the chance of any change. History rules can adjust its odds. Neither percentage measures the probability that a document is true.</dd>
+    <dt>The line</dt><dd>The score for an unseen value. Named claims can differ from the line. Hover a point to see the inputs.</dd>
     <dt>Correct / false</dt><dd>Your label for the point. MA-BMF never sees it; it only colours the point and fills the four boxes.</dd>
   </dl></div>
 </main>
@@ -111,16 +122,20 @@ let points = [], nextId = 1, last = null, seq = 0, timer = null;
 function example() { points = [[2.0, true], [2.3, false], [4.5, true], [5.0, true], [8.0, true]].map(([time, correct]) => ({ id: String(nextId++), time, correct })); }
 
 // ---------- talking to MA-BMF (simulator/serve.py)
-function horizon() { const maxT = Math.max(0, ...points.map((p) => p.time)); return Math.max(+$("hor").value || 20, maxT * 1.05 + 0.1); }
+function horizon() { const maxT = Math.max(0, ...points.map((p) => p.time)); return Math.min(1000, Math.max(+$("hor").value || 20, maxT * 1.05 + 0.1)); }
 function request() { clearTimeout(timer); timer = setTimeout(send, 80); }
 async function send() {
   const my = ++seq;
-  const body = { points, estimate: +$("est").value, threshold: +$("thr").value, lookback: +$("lb").value, horizon: horizon() };
+  const body = { points, policy: $('policy').value, initial: $('initial').value, estimate: +$("est").value, threshold: +$("thr").value, lookback: +$("lb").value, horizon: horizon() };
   try {
     const r = await fetch("/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const out = await r.json();
     if (my !== seq) return;
     if (out.error) { $("netErr").textContent = out.error; return; }
+    if (out.points.some(p => !("current" in p))) {
+      $("netErr").textContent = "An older simulator is serving this page. Start simulator/serve.py again and open the URL it prints.";
+      return;
+    }
     $("netErr").textContent = ""; last = out; draw();
   } catch (e) { $("netErr").textContent = "The simulator is not running. Start it with: .venv/Scripts/python simulator/serve.py"; }
 }
@@ -136,9 +151,11 @@ function showTip(ev, html) { const tip = $("tip"); tip.innerHTML = html; tip.sty
 function hideTip() { $("tip").style.display = "none"; }
 function pointHtml(r) {
   const i = r.inputs;
-  return `<b>${r.time.toFixed(2)} years: ${r.correct ? "correct" : "false"}</b><br>belief ${pct(r.belief)}, <b>${r.accept ? "accepted" : "refused"}</b><br>` +
-    `<span class="muted">${i.changes_in_lookback} change(s) accepted in the last ${i.lookback_years.toFixed(1)} years; ` +
-    `fact's pace ${i.fact_pace.toFixed(3)} a year; ${i.years_since_last_change.toFixed(2)} years since the last change</span>`;
+  return "Change prior " + pct(i.prior) + " · odds × " + i.factor.toFixed(2) +
+    "<br>Score " + pct(r.belief) + " · " + (r.accept ? "accepted" : "refused") +
+    "<br>Earlier candidate reports " + i.candidate + " · independent " + i.independent +
+    "<br>Incumbent confirmations " + i.incumbent + "<br>Years since replacement " + i.elapsed.toFixed(2) +
+    "<br>Changes per year " + i.pace.toFixed(3);
 }
 
 function draw() {
@@ -167,6 +184,7 @@ function draw() {
 
   const mg = el("g", {}, svg);
   for (const r of last.points) {
+    if (r.confirm) continue;
     const x = X(r.time), y = Y(r.belief), color = r.correct ? "var(--correct)" : "var(--false)";
     el("circle", { cx: x, cy: y, r: 9, fill: "var(--surface)" }, mg);
     el("circle", { cx: x, cy: y, r: 7, fill: r.accept ? color : "var(--surface)", stroke: color, "stroke-width": 2.5 }, mg);
@@ -187,15 +205,23 @@ function drawList() {
   const byId = Object.fromEntries(last.points.map((r) => [r.id, r]));
   const rows = [...points].sort((a, b) => a.time - b.time);
   const t = $("list");
-  t.innerHTML = `<tr><th>Time (years)</th><th>Label</th><th class="num">Belief</th><th>Decision</th><th></th></tr>`;
-  if (!rows.length) { t.innerHTML += `<tr><td colspan="5" class="muted">No points. Click on the chart or use "Add a point".</td></tr>`; return; }
+  t.innerHTML = `<tr><th>Years</th><th>Date</th><th>Claim</th><th>Source</th><th>Label</th><th class="num">Score</th><th>Decision</th><th>Stored</th><th></th></tr>`;
+  if (!rows.length) { t.innerHTML += `<tr><td colspan="9" class="muted">No points. Click on the chart or use "Add a point".</td></tr>`; return; }
   for (const p of rows) {
     const r = byId[p.id], tr = document.createElement("tr");
     tr.innerHTML = `<td><input type="number" min="0" step="0.1" value="${p.time}"></td>` +
+      '<td><input type="date" min="2000-01-01"></td><td><input type="text" placeholder="Unique"></td><td><input type="text"></td>' +
       `<td><select><option value="1">correct</option><option value="0">false</option></select></td>` +
-      `<td class="num">${r ? pct(r.belief) : ""}</td><td>${r ? (r.accept ? "<b>accepted</b>" : "refused") : ""}</td>` +
-      `<td><button title="Delete this point">Delete</button></td>`;
-    const [timeIn] = tr.getElementsByTagName("input"), [sel] = tr.getElementsByTagName("select"), [del] = tr.getElementsByTagName("button");
+      `<td class="num">${r && !r.confirm ? pct(r.belief) : "—"}</td><td>${r ? (r.confirm ? "confirmed" : r.accept ? "<b>accepted</b>" : "refused") : ""}</td>` +
+      `<td class="stored"></td><td><button title="Delete this point">Delete</button></td>`;
+    const [timeIn, date, value, source] = tr.getElementsByTagName("input"), [sel] = tr.getElementsByTagName("select"), [del] = tr.getElementsByTagName("button");
+    tr.querySelector(".stored").textContent = r?.current || "";
+    const epoch = Date.UTC(2000,0,1), year = 365.25*86400000;
+    date.valueAsNumber = epoch + Math.round(p.time*365.25)*86400000;
+    date.onchange = () => { if (date.value && date.validity.valid) { p.time = (date.valueAsNumber-epoch)/year; request(); } };
+    value.value = p.value || ""; source.value = p.source || "";
+    value.onchange = () => { p.value = value.value; request(); };
+    source.onchange = () => { p.source = source.value; request(); };
     sel.value = p.correct ? "1" : "0";
     timeIn.addEventListener("change", () => { const v = parseFloat(timeIn.value); if (v >= 0) { p.time = v; request(); } });
     sel.addEventListener("change", () => { p.correct = sel.value === "1"; request(); });
@@ -207,7 +233,7 @@ function drawList() {
 function drawLegend() {
   const box = $("legend");
   const item = (inner, text) => { const s = document.createElement("span"); s.innerHTML = `<svg width="22" height="16" viewBox="0 0 22 16">${inner}</svg> ${text}`; box.append(s); };
-  item(`<line x1="1" x2="21" y1="8" y2="8" stroke="var(--line)" stroke-width="2"/>`, "belief a new value would get");
+  item(`<line x1="1" x2="21" y1="8" y2="8" stroke="var(--line)" stroke-width="2"/>`, "score for an unseen value");
   item(`<line x1="1" x2="21" y1="8" y2="8" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="4 3"/>`, "threshold");
   item(`<circle cx="11" cy="8" r="6" fill="var(--correct)" stroke="var(--correct)" stroke-width="2"/>`, "correct, accepted");
   item(`<circle cx="11" cy="8" r="6" fill="var(--surface)" stroke="var(--correct)" stroke-width="2"/>`, "correct, refused");
@@ -236,7 +262,29 @@ $("chart").addEventListener("click", (ev) => {
 });
 $("add").addEventListener("click", () => { const maxT = Math.max(0, ...points.map((p) => p.time)); points.push({ id: String(nextId++), time: +(maxT + 1).toFixed(2), correct: true }); request(); });
 $("clear").addEventListener("click", () => { points = []; request(); });
-drawLegend(); example(); draw(); request();
+function explain() {
+  const m = $("policy").value;
+  $("lb").disabled = $("lbR").disabled = m !== "lookback";
+  $("rule").textContent = ({
+    lookback: "Use accepted changes within the look-back window and the initial rate for unobserved time.",
+    initial: "Use the annual rate and time since the last replacement.",
+    confirmed: "Reset elapsed time on a matching observation.",
+    return: "Divide odds by 1 + 3 / (1 + years since supersession) for a previous value.",
+    candidate: "Double odds per earlier matching report in the last year since replacement, up to three.",
+    incumbent: "Halve odds per recent confirmation since replacement, up to three in one year.",
+    sources: "Double odds per other known source supporting the claim in the last year since replacement, up to three. Unknown provenance adds no weight."
+  })[m] || "Average accepted turnover with the initial rate using the selected number of prior years.";
+}
+$("policy").onchange = () => { explain(); request(); };
+$("initial").onchange = request;
+$("repeat").onclick = () => {
+  $("initial").value = "A"; $("policy").value = "sources";
+  $("est").value = $("estR").value = .33; $("thr").value = $("thrR").value = .25;
+  $("hor").value = 1;
+  points = ["x","y","z"].map((source,i)=>({id:String(nextId++),time:[.1,.2,.4][i],value:"B",source,correct:true}));
+  explain(); request();
+};
+explain(); drawLegend(); example(); draw(); request();
 </script>
 </body>
 </html>

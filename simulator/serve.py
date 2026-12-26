@@ -2,8 +2,8 @@
 
     .venv/Scripts/python simulator/serve.py
 
-Then open http://127.0.0.1:8765 (the command opens it for you). Every change on the
-page is sent here and run through MA-BMF's real code (src/mabmf/approach.py).
+The command opens the local URL it prints. The original look-back rule calls
+MA-BMF's real decision. Experimental alternatives run in history_probe.py.
 Only this computer can reach the page. Stop it with Ctrl+C.
 """
 
@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import simulate  # noqa: E402
+from mabmf.history_probe import POLICIES
 
 HOST, PORT = "127.0.0.1", 8765
 PAGE = Path(__file__).resolve().parent / "index.html"
@@ -54,7 +55,12 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(b"not found", "text/plain", 404)
         try:
             req = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
-            points = [{"id": str(p["id"]), "time": number(p["time"], 0, MAX_YEARS), "correct": bool(p["correct"])}
+            policy = req.get("policy", "lookback")
+            if policy not in POLICIES[:-2] or len(req["points"]) > MAX_POINTS:
+                raise ValueError("Unknown policy or more than 500 observations")
+            initial = str(req.get("initial", "")).strip() or "A"
+            points = [{"id": str(p["id"]), "time": number(p["time"], 0, MAX_YEARS), "correct": bool(p["correct"]),
+                       "value": str(p.get("value", "")), "source": str(p.get("source", ""))}
                       for p in req["points"][:MAX_POINTS]]
             estimate = number(req["estimate"], 0, 1)
             threshold = number(req["threshold"], 0, 1)
@@ -62,15 +68,23 @@ class Handler(BaseHTTPRequestHandler):
             horizon = number(req["horizon"], 0.1, MAX_YEARS)
         except (KeyError, TypeError, ValueError) as e:
             return self._json({"error": f"bad request: {e}"}, 400)
-        self._json(simulate.run(points, estimate, threshold, lookback, horizon))
+        self._json(simulate.run(points, estimate, threshold, lookback, horizon, policy=policy, initial=initial))
 
     def log_message(self, *args):  # keep the terminal quiet
         pass
 
 
+class SimulatorServer(ThreadingHTTPServer):
+    # Windows can otherwise bind two Python servers to the same port.
+    allow_reuse_address = False
+
+
 def main() -> None:
-    server = ThreadingHTTPServer((HOST, PORT), Handler)
-    url = f"http://{HOST}:{PORT}"
+    try:
+        server = SimulatorServer((HOST, PORT), Handler)
+    except OSError:
+        server = SimulatorServer((HOST, 0), Handler)
+    url = f"http://{HOST}:{server.server_port}"
     print(f"MA-BMF simulator running at {url}  (Ctrl+C to stop)")
     if "--no-browser" not in sys.argv:
         webbrowser.open(url)
@@ -78,6 +92,8 @@ def main() -> None:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
+    finally:
+        server.server_close()
 
 
 if __name__ == "__main__":

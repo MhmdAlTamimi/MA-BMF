@@ -1,6 +1,6 @@
 # Does mutability improve replacement decisions?
 
-**Phases 1 and 2 completed on dev.** See [results, error analysis and reproduction steps](../reports/history-dev.md). Phase 3 and held-out evaluation remain separate.
+**Phases 1–3 completed.** See [development replay](../reports/history-dev.md), [Phase 3 model comparisons](../reports/phase3.md) and [dataset adequacy and sampling plan](../reports/phase3-data.md). Production integration and held-out evaluation remain separate.
 
 The primary question is whether initial mutability improves **accept/refuse accuracy on conflicting claims**, especially for rarely changing facts. Then ask which observations improve that decision and whether mutability still helps once those observations are available. Interpretability is a secondary design consideration.
 

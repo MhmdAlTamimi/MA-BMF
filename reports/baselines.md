@@ -1,5 +1,7 @@
 # When does the training-free rule beat taking the latest claim?
 
+See [how the datasets were generated](../docs/dataset-generation.md) for the sampling design, assumed probabilities, a worked example, and the counts behind each denominator.
+
 **On the Wikidata-based benchmark, the rule made nine more correct replacement decisions than latest, but stored the correct value after four fewer documents.** On a fresh simulation, the rule improved both measures. The strongest simple baseline depended on whether corroboration was available.
 
 ## Wikidata synthetic v2 test replay

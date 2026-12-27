@@ -192,6 +192,8 @@ E3 (LLM judge baseline) is not implemented yet.
 
 ## 5. Experiment log (newest first)
 
+**2026-12-27 — [Historical observations pilot](reports/hoh-history.md).** Dated pairs and longer original HoH histories each scored 7/10 by majority across three orders. History helped one correction and hurt one incoming error. Archived predictions support offline replay.
+
 **2026-12-27 — [Blinded HoH assessment pilot](reports/hoh-assessment.md).** On seven selected original revision pairs, plain, dated and dated plus explicit mutability each matched five retrospective labels. Dates changed two predictions, explicit mutability changed none. One batch per condition.
 
 **2026-12-27 — Conflict assessment and resolution feasibility.** [Research decision and protocol](reports/conflict-research.md) and [literature, released data and failure analysis](reports/conflict-evidence.md). Five selected original HoH revisions illustrate why an updated answer can require different treatment of prior history. A matched subset of 53 synthetic v2 dev cases compares adoption across four saved runs. These are exploratory diagnostics. No new framework run or threshold changes.

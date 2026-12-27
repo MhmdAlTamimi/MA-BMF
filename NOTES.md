@@ -192,6 +192,8 @@ E3 (LLM judge baseline) is not implemented yet.
 
 ## 5. Experiment log (newest first)
 
+**2026-12-27 — Conflict assessment and resolution feasibility.** [Research decision and protocol](reports/conflict-research.md) and [literature, released data and failure analysis](reports/conflict-evidence.md). Five selected original HoH revisions illustrate why an updated answer can require different treatment of prior history. A matched subset of 53 synthetic v2 dev cases compares adoption across four saved runs. These are exploratory diagnostics. No new framework run or threshold changes.
+
 **2026-12-23 · wikidata-synthetic-v2/dev · first full MA-BMF run (`mabmf-graphiti-t0.25`)** → `results/wikidata-synthetic-v2/dev/metrics.md`
 - 317 documents, 190 live Claude calls, 724 recorded replies reused, no errors. Code at `2540dc6`.
 

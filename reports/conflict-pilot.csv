@@ -1,0 +1,6 @@
+id,prior,scope,assessment,action,preferred,confidence
+HD0012,HD0006,role,succession,advance,new,supported
+HD0083,HD0054,fixed,incoming_error,retain,old,provisional
+HD0109,HD0089,nationality,equivalent,merge,either,supported
+HD0133,HD0102,fixed,correction,correct,new,supported
+HD0144,HD0083,fixed,correction,correct,new,provisional

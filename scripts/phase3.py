@@ -65,7 +65,10 @@ def replay(p, model=None):
             replace = observed[current[observed] != p.truth[t, observed]]
             new = p.truth[t, replace]
         else:
-            accept = np.ones(len(i), bool) if model == "latest" else predict(model, x) >= .5
+            if callable(model):
+                accept = model(x, t) >= .5
+            else:
+                accept = np.ones(len(i), bool) if model == "latest" else predict(model, x) >= .5
             replace, new = i[accept], v[accept]
             confirmed[observed[current[observed] == p.claim[t, observed]]] = t
         ended[replace, current[replace]] = t

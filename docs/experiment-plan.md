@@ -1,6 +1,6 @@
 # Does mutability improve replacement decisions?
 
-**Phases 1–3 completed.** See [development replay](../reports/history-dev.md), [Phase 3 model comparisons](../reports/phase3.md) and [dataset adequacy and sampling plan](../reports/phase3-data.md). Production integration and held-out evaluation remain separate.
+**Phases 1–3 completed.** See [development replay](../reports/history-dev.md), [Phase 3 model comparisons](../reports/phase3.md) and [dataset adequacy and sampling plan](../reports/phase3-data.md). The [training-free comparison](../reports/training-free.md) used the reserved v2 test split after freezing the rules. Treat that split as used in future research. Production integration remains separate.
 
 The primary question is whether initial mutability improves **accept/refuse accuracy on conflicting claims**, especially for rarely changing facts. Then ask which observations improve that decision and whether mutability still helps once those observations are available. Interpretability is a secondary design consideration.
 

@@ -46,6 +46,20 @@ class History:
                       for t, v, _ in self.reports)
         independent = len(set(prior) - {"", source}) if source else 0
         age = years_between(self.ended[value], now) if value in self.ended else None
+        if policy == "training_free":
+            from mabmf.training_free import assess
+
+            # Only a report after the confirmation can add new evidence.
+            extra = next((v for t, v, s in reversed(self.reports)
+                          if source and s and source != s and self.confirmed < t
+                          and years_between(t, now) <= 1), None)
+            result = assess(min(.999, f.estimate), len(f.changes),
+                            years_between(f.first_document, self.confirmed), gap,
+                            age is not None, extra is not None, extra == value)
+            return dict(score=float(result["score"]), prior=float(result["change"]),
+                        factor=float(result["evidence"]), support=float(result["support"]),
+                        opposition=float(result["opposition"]), gap=gap, age=age,
+                        changes=len(f.changes), elapsed=elapsed, pace=None)
         factor = 1.
         if policy == "lookback":
             shadow = copy(f)

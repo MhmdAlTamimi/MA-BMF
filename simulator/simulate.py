@@ -41,7 +41,7 @@ def run(points: list[dict], estimate: float, threshold: float, lookback_changes:
                                 accept=accept, confirm=confirm, inputs=info,
                                 current=history.fact.value if isinstance(history.fact.value, str)
                                 else f"#{history.fact.value[1]}"))
-            if accept or (confirm and policy in ("confirmed", "incumbent")):
+            if accept or (confirm and policy in ("confirmed", "incumbent", "training_free")):
                 stretch += 1
         probe = history.score(policy, ("probe",), now, lookback=lookback_changes)
         line.append(dict(time=t, belief=probe["score"], stretch=stretch))

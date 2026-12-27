@@ -6,7 +6,7 @@ import unittest
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT/"scripts"))
+sys.path[:0] = [str(ROOT/"scripts"), str(ROOT/"simulator")]
 import compare_training_free as run
 from mabmf.training_free import assess
 
@@ -67,6 +67,25 @@ class TrainingFree(unittest.TestCase):
         base = trace()
         p.truth.fill(1)
         self.assertEqual(base, trace())
+
+    def test_dated_replay_and_simulator(self):
+        import simulate
+        pts = [dict(id=1, time=.5, value="A", source="news", correct=True),
+               dict(id=2, time=.75, value="B", source="x", correct=False),
+               dict(id=3, time=1., value="B", source="y", correct=True)]
+        out = simulate.run(pts, .01, .5, 3, 2, policy="training_free")
+        json.dumps(out, allow_nan=False)
+        self.assertEqual([p["current"] for p in out["points"]], ["A","A","B"])
+        self.assertAlmostEqual(out["points"][-1]["belief"],
+                               assess(.01, 0, .5, .5, independent=True, agrees=True)["score"])
+        events = [dict(id=j, day=day, value=value, slot="s", subject="q",
+                       relation="P36", truth=value, true_at_publication=True)
+                  for j, (day, value) in enumerate([(1, "A"), (730, "A"), (740, "B")])]
+        for m in run.METHODS:
+            def replay(stream):
+                return [(r["score"], r["stored"]) for r in run.benchmark(stream, m)[1]]
+            self.assertEqual(replay(events), replay([dict(e, truth=None, true_at_publication=False)
+                                                     for e in events]))
 
 
 if __name__ == "__main__":

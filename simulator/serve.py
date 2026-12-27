@@ -56,7 +56,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             req = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
             policy = req.get("policy", "lookback")
-            if policy not in POLICIES[:-2] or len(req["points"]) > MAX_POINTS:
+            if policy not in (*POLICIES[:-2], "training_free") or len(req["points"]) > MAX_POINTS:
                 raise ValueError("Unknown policy or more than 500 observations")
             initial = str(req.get("initial", "")).strip() or "A"
             points = [{"id": str(p["id"]), "time": number(p["time"], 0, MAX_YEARS), "correct": bool(p["correct"]),

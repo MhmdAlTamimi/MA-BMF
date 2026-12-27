@@ -58,6 +58,7 @@
     <div class="row">
       <label>First value<input type="text" id="initial" value="A"></label>
       <label>Decision rule<select id="policy">
+        <option value="training_free">Training-free · change and evidence</option>
         <option value="lookback">Original look-back</option><option value="initial">Initial rate</option>
         <option value="confirmed">Since confirmation</option><option value="return">Previous value penalty</option>
         <option value="candidate">Repeated candidate</option><option value="incumbent">Incumbent support</option>
@@ -151,6 +152,13 @@ function showTip(ev, html) { const tip = $("tip"); tip.innerHTML = html; tip.sty
 function hideTip() { $("tip").style.display = "none"; }
 function pointHtml(r) {
   const i = r.inputs;
+  if ("support" in i) {
+    return "Chance of change " + pct(i.prior) + " · " + i.gap.toFixed(2) + " years since confirmation" +
+      "<br>" + i.changes + " past replacements · " + (i.age === null ? "new candidate" : "previous value") +
+      "<br>Support " + i.support.toFixed(4) + " × " + i.factor.toFixed(2) +
+      "<br>Error weight " + i.opposition.toFixed(4) +
+      "<br>Score " + pct(r.belief) + " · " + (r.accept ? "accepted" : "refused");
+  }
   return "Change prior " + pct(i.prior) + " · odds × " + i.factor.toFixed(2) +
     "<br>Score " + pct(r.belief) + " · " + (r.accept ? "accepted" : "refused") +
     "<br>Earlier candidate reports " + i.candidate + " · independent " + i.independent +
@@ -266,6 +274,7 @@ function explain() {
   const m = $("policy").value;
   $("lb").disabled = $("lbR").disabled = m !== "lookback";
   $("rule").textContent = ({
+    training_free: "Uses turnover and time since confirmation, assumes 10% report error and discounts previous values. The latest report from a different known origin after confirmation within one year can add evidence. The comparison used a 50% cutoff.",
     lookback: "Use accepted changes within the look-back window and the initial rate for unobserved time.",
     initial: "Use the annual rate and time since the last replacement.",
     confirmed: "Reset elapsed time on a matching observation.",
@@ -275,7 +284,11 @@ function explain() {
     sources: "Double odds per other known source supporting the claim in the last year since replacement, up to three. Unknown provenance adds no weight."
   })[m] || "Average accepted turnover with the initial rate using the selected number of prior years.";
 }
-$("policy").onchange = () => { explain(); request(); };
+$("policy").value = "lookback";
+$("policy").onchange = () => {
+  if ($("policy").value === "training_free") $("thr").value = $("thrR").value = .5;
+  explain(); request();
+};
 $("initial").onchange = request;
 $("repeat").onclick = () => {
   $("initial").value = "A"; $("policy").value = "sources";

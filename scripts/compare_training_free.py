@@ -50,9 +50,10 @@ def benchmark_inputs():
     return events, previous
 
 
-def benchmark(events, method=None):
+def benchmark(events, method=None, *, vote=False):
     """Fixed mode advances only on verified reports. Online ignores labels."""
     histories, trace, conflicts = {}, [], []
+    recent = {}
     for e in events:
         key, now, value = e["slot"], e["day"], e["value"]
         if key not in histories:
@@ -69,17 +70,22 @@ def benchmark(events, method=None):
                           h["n"]/(years+4), old,
                           1/(1+(now-h["ended"][value])/365.25) if old else 0,
                           0, 0, 0, 0, 0, 0])
+            if vote:
+                x = np.append(x, float(value in recent[key]))
             if method is None:
                 conflicts.append((e, x, years))
                 replace = e["true_at_publication"]
             else:
-                p = float(score(method, x[None,:], years)[0])
+                p = float((method(x[None,:], years) if callable(method)
+                           else score(method, x[None,:], years))[0])
                 replace = p >= .5
             if replace:
                 h["ended"][h["value"]] = now
                 h.update(value=value, last=now, confirmed=now, n=h["n"]+1)
         elif method is not None or e["true_at_publication"]:
             h["confirmed"] = now
+        if vote:
+            recent[key] = (recent.get(key, []) + [value])[-2:]
         trace.append(dict(id=e["id"], method=method, subject=e["subject"], score=p,
                           stored=h["value"], correct=None if e["truth"] is None
                           else h["value"] == e["truth"]))

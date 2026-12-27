@@ -35,12 +35,15 @@ def save(name, rows):
         writer.writerows(rows)
 
 
-def replay(p, model=None):
+def replay(p, model=None, *, vote=False):
     """Fixed mode audits each sampled year after prediction. Online receives
     only observed values, never an audit. Earlier reports are context only.
     """
     n = len(p.rate)
     current = np.ones(n, dtype=int)
+    if vote:
+        older = np.zeros(n, dtype=int)
+        latest = current.copy()
     last, confirmed, count = np.zeros((3, n), dtype=int)
     ended = np.zeros((n, 3*YEARS + 4), dtype=np.int8)
     records = []
@@ -59,6 +62,14 @@ def replay(p, model=None):
             count[i] / (t + 4), prev, prev / (1 + t - end),
             prior == v, (prior == v) & (src == 1), prior == current[i],
             (src > 0) & (prior != current[i]) & (prior != v), src == 2, src == 3])
+        if vote:
+            # Does the final report have another vote among the last three
+            # observed reports? Include same-window context and copies.
+            previous = np.where(src > 0, prior, older[i])
+            x = np.column_stack([x, (v == latest[i]) | (v == previous)])
+            older[observed] = np.where(p.provenance[t, observed] > 0,
+                                       p.earlier[t, observed], latest[observed])
+            latest[observed] = p.claim[t, observed]
         if model is None:
             y = v == p.truth[t, i]
             records.append((i, x, y, t * np.ones_like(i)))

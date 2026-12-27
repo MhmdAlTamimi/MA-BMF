@@ -64,8 +64,9 @@ def benchmark(events, method=None, *, vote=False):
         if value != h["value"]:
             old = value in h["ended"]
             years = (now - h["start"])/365.25
+            annual = e["annual"] if "annual" in e else ESTIMATES[e["relation"]]
             x = np.array([np.log(max(1, now-h["last"])/365.25),
-                          np.log(.001+ESTIMATES[e["relation"]]),
+                          np.log(.001+annual),
                           np.log(max(1, now-h["confirmed"])/365.25),
                           h["n"]/(years+4), old,
                           1/(1+(now-h["ended"][value])/365.25) if old else 0,

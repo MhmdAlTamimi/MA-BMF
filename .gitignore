@@ -17,8 +17,7 @@ results/**/*.db
 # temporary file of the Wikidata fetch script
 data/raw/**/_last_response.json
 
-# run outputs (about 90 MB): shared outside git
-results/
+# run outputs are committed on this branch; their local database files (above) stay out
 edge-cases/*/results/
 
 # HoH download (28 MB): fetched again with the command in README.md

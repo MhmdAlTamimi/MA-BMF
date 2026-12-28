@@ -1,0 +1,318 @@
+episode,published,memory,id
+DEV0001,2000-01-01,User shared reference content published on 2000-01-01 stating that Bern is the capital of Switzerland,b9ee4e37-7f99-4615-8a33-2cc92b77c65d
+DEV0002,2000-01-31,User shared reference content published on 2000-01-31 stating that Dietmar Koschmieder is the chief executive officer of Junge Welt,47c262e3-89bf-4424-862c-75f554e66ebc
+DEV0003,2000-02-02,User shared reference content published on 2000-02-02 stating that Cheikh El Avia Ould Mohamed Khouna is the head of government of Mauritania,39e90b1f-f479-4147-bcab-d7a1038ca442
+DEV0004,2000-02-05,User shared reference content published on 2000-02-05 stating that John Paul II is the head of state of Vatican City,ec54523a-13ed-4a0c-a04f-b8f82d466d2d
+DEV0005,2000-02-08,Reference content published on 2000-02-08 states that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,777c9abb-4d1d-4a60-9e1c-554c5dd6b9d1
+DEV0006,2000-02-10,User shared reference content published on 2000-02-10 stating that Ottawa is the capital of Canada,7c51afef-3c99-4b28-b83a-c9595262c9a7
+DEV0007,2000-02-19,User shared reference content published on 2000-02-19 stating that Ali Abdullah Saleh is the head of state of Yemen,9d6879cf-d975-45b9-a53f-d6ade07bcc43
+DEV0008,2000-03-07,User shared reference content published on 2000-03-07 stating that Yangon is the capital of Myanmar,faa48cc7-41e9-4d32-8262-a0fad22d3f6d
+DEV0009,2000-03-16,User shared reference content published on 2000-03-16 stating that Herman Wijffels is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,eaf637fa-591e-4fd9-bd48-a3b4d82feef3
+DEV0010,2000-04-06,User shared reference content published on 2000-04-06 stating that Joaquim Chissano is the head of state of Mozambique,fb779d8e-4222-4114-944e-1ce21a0ee152
+DEV0011,2000-04-17,User shared reference content published on 2000-04-17 stating that Astana is the capital of Kazakhstan,4556c393-b208-4330-ba9c-10d3acb4df2d
+DEV0012,2000-04-19,User shared reference content published on 2000-04-19 stating that Bangkok is the capital of Thailand,477a3987-a0be-413e-bfbe-55f82510a712
+DEV0013,2000-05-11,User shared reference content published on 2000-05-11 stating that Viktor Orbán is the head of government of Hungary,389f0c1a-2140-4b4f-a0fe-ab77a7bb9f65
+DEV0014,2000-05-21,User shared reference content published on 2000-05-21 stating that Dario Bettello is the head coach of Dragons Lugano,3e4cdfbb-27aa-414d-bffd-e590b5fcdfb4
+DEV0015,2000-05-28,User shared reference content published on 2000-05-28 stating that Isaias Afwerki is the head of government of Eritrea,4be866b2-a960-4a68-ab23-cf44cc96598a
+DEV0016,2000-05-29,User shared reference content published on 2000-05-29 stating that Dodoma is the capital of Tanzania,7195b13e-0ca0-4f2e-82ce-31d90399f615
+DEV0017,2000-06-11,User shared reference content published on 2000-06-11 stating that Petru Lucinschi is the head of state of Moldova,4084bc02-6cb9-455f-875a-d849711ed040
+DEV0018,2000-07-29,User shared reference content published on 2000-07-29 stating that Joaquim Chissano is the head of state of Mozambique,c92fa44a-d9da-4faa-9de4-4a44a5bb402d
+DEV0019,2000-07-30,User shared reference content published on 2000-07-30 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,602c2e1b-5f73-4afa-a21a-e76cda8efad4
+DEV0021,2000-08-19,User shared reference content published on 2000-08-19 stating that Bangkok is the capital of Thailand,ac41fc0c-5ba2-400f-9880-b42d5202b3a6
+DEV0020,2000-08-19,User shared reference content published on 2000-08-19 stating that John Paul II is the head of state of Vatican City,f43b7a30-fd56-4548-a6d7-ab873b5d1b90
+DEV0022,2000-10-24,User shared reference content published on 2000-10-24 stating that Kolonia is the capital of Canada (conflicts with earlier content stating Ottawa is the capital of Canada),2e22888b-d5be-4d68-b983-4d7732880ea5
+DEV0023,2001-01-07,User shared reference content published on 2001-01-07 stating that Vladimir Voronin is the head of state of Moldova,65a4a0a1-87b3-422e-bce8-e979dd6df6d9
+DEV0024,2001-01-08,User shared reference content published on 2001-01-08 stating that Mohamed Salah Mentouri is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,2e7ae39c-1bc0-4a24-a436-92bc0c3b5de9
+DEV0025,2001-06-28,User shared reference content published on 2001-06-28 stating that Jo Lunder is the chief executive officer of VimpelCom,451e2831-2f45-44dc-8e61-d12d4a0c6682
+DEV0026,2001-07-07,User shared reference content published on 2001-07-07 stating that Yangon is the capital of Myanmar,294f2341-e428-48e1-8984-f09c3feb7dee
+DEV0027,2001-08-07,User shared reference content published on 2001-08-07 stating that Vladimir Voronin is the head of state of Moldova,1bef325a-6235-4b9d-adea-f601293a686e
+DEV0028,2001-08-19,User shared reference content published on 2001-08-19 stating that Dietmar Koschmieder is the chief executive officer of Junge Welt,5a0629ed-f04b-491b-a6d0-6e9bf75c6c56
+DEV0029,2002-05-20,User shared reference content published on 2002-05-20 stating that Ottawa is the capital of Canada,e9ee2313-31dc-48ec-a955-a1cfa2a04390
+DEV0030,2002-06-23,User shared reference content published on 2002-06-23 stating that Péter Medgyessy is the head of government of Hungary,81a1b1ce-6dd4-4a53-bca3-ca50fcc1ca09
+DEV0031,2002-06-28,User shared reference content published on 2002-06-28 stating that Jo Lunder is the chief executive officer of VimpelCom,3ca3fff8-47ea-4e6e-a2cc-cf78733583f8
+DEV0032,2002-07-01,User shared reference content published on 2002-07-01 stating that Ali Abdullah Saleh is the head of state of Yemen,2a60606e-dca0-4b7a-a791-2b9b2aea4cb4
+DEV0033,2002-10-18,User shared reference content published on 2002-10-18 stating that Cheikh El Avia Ould Mohamed Khouna is the head of government of Mauritania,9e60f11f-2c95-49a0-807a-3720fb5b54e8
+DEV0034,2002-10-30,User shared reference content published on 2002-10-30 stating that Bern is the capital of Switzerland,7badba21-2033-4ff4-88b6-89f250e83e74
+DEV0035,2002-12-08,User shared reference content published on 2002-12-08 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,53a6a424-09f8-4c47-b5a9-4e464d79907a
+DEV0036,2003-01-05,User shared reference content published on 2003-01-05 stating that Jacques Dermagne is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,1b41a72b-4c86-4958-8964-87de4fef2198
+DEV0037,2003-02-22,User shared reference content published on 2003-02-22 stating that Núria Ferré José is the chief executive officer of Aloud Music,4343ab4b-c2ef-4220-855c-b7e177cf9927
+DEV0038,2003-07-24,User shared reference content published on 2003-07-24 stating that Sghair Ould M'Bareck is the head of government of Mauritania,c795bb12-aca5-4d01-b465-26aebfa53fbb
+DEV0039,2003-08-20,User shared reference content published on 2003-08-20 stating that Núria Ferré José is the chief executive officer of Aloud Music,f62e4880-1e09-4a06-974d-97977e431463
+DEV0040,2003-10-11,User shared reference content published on 2003-10-11 stating that Sergei Anokhin was born in Moscow,918d1120-d517-4394-9c46-137ca81bbc11
+DEV0041,2003-10-21,User shared reference content published on 2003-10-21 stating that Dodoma is the capital of Tanzania,d36ccaa2-fd48-4ed2-8f9f-8417baeba91e
+DEV0042,2003-10-27,User shared reference content published on 2003-10-27 stating that Alexander Izosimov is the chief executive officer of VimpelCom,727fdc65-9c6c-450f-b9a7-f5f8296c3d81
+DEV0043,2003-11-01,User shared reference content published on 2003-11-01 stating that Ottawa is the capital of Canada,b7421301-be81-44f4-bbb7-5f7275594b0e
+DEV0044,2003-12-03,User shared reference content published on 2003-12-03 stating that Sghair Ould M'Bareck was born in Néma,32924d68-534e-4bdd-9f8b-e6cafcc51f20
+DEV0045,2004-01-11,User shared reference content published on 2004-01-11 stating that Maritza Gutiérrez González is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,e65ece17-4090-4380-81f8-900b6c804411
+DEV0046,2004-07-08,User shared reference content published on 2004-07-08 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,25f2f212-9954-4534-8f6d-b35dab0d5c96
+DEV0047,2004-08-28,User shared reference content published on 2004-08-28 stating that Jacques Dermagne is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,d7e9866b-33f0-4f76-a47d-436c65cf3935
+DEV0048,2004-10-14,User shared reference content published on 2004-10-14 stating that Ferenc Gyurcsány is the head of government of Hungary,80021c5f-84da-48dc-9439-fbfe68172df2
+DEV0049,2004-11-22,User shared reference content published on 2004-11-22 stating that Ottawa is the capital of Canada,683e32f9-0917-48f5-b5dc-a2739da4d572
+DEV0050,2005-01-11,User shared reference content published on 2005-01-11 stating that Wang Zhongyu is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,4947361a-ef23-4316-865b-15c24d5675fc
+DEV0051,2005-01-29,User shared reference content published on 2005-01-29 stating that John Paul II is the head of state of Vatican City,73723ba6-9791-4ce8-8cb6-71e5323054fa
+DEV0053,2005-02-03,User shared reference content published on 2005-02-03 stating that Péter Medgyessy is the head of government of Hungary,78aae0c8-04c4-4b66-acb4-1e8a2ee7b174
+DEV0052,2005-02-03,User shared reference content published on 2005-02-03 stating that Armando Guebuza is the head of state of Mozambique,b8bfde6d-fbe7-4244-951a-45017e619d7b
+DEV0054,2005-03-14,User shared reference content published on 2005-03-14 stating that Nguyễn Xuân Phúc is the head of government of Hungary,c9b51c18-2a47-4940-a83f-595fb7362b7a
+DEV0055,2005-05-16,User shared reference content published on 2005-05-16 stating that Benedict XVI is the head of state of Vatican City,f7750a1a-ded8-45aa-b947-ee33645200d4
+DEV0056,2005-05-31,User shared reference content published on 2005-05-31 stating that Isaias Afwerki is the head of government of Eritrea,a6f254b6-968e-4473-9c5b-9c2f63a945ce
+DEV0057,2005-06-12,User shared reference content published on 2005-06-12 stating that Jo Lunder is the chief executive officer of VimpelCom,90de7f79-d4fe-4d6c-8129-ae1e32e07be3
+DEV0058,2005-07-19,User shared reference content published on 2005-07-19 stating that Benedict XVI is the head of state of Vatican City,ec863b70-090c-496a-b03d-3af04ec365c5
+DEV0059,2005-07-26,User shared reference content published on 2005-07-26 stating that Dietmar Koschmieder is the chief executive officer of Junge Welt,82e5c07b-3aca-438f-a6c4-3f968d4d4aed
+DEV0060,2005-09-02,User shared reference content published on 2005-09-02 stating that Sidi Mohamed Ould Boubacar is the head of government of Mauritania,ac766251-2a2a-4e49-8a6f-6fde73cb1ae8
+DEV0061,2005-10-07,User shared reference content published on 2005-10-07 stating that Alexander Izosimov is the chief executive officer of VimpelCom,a3df5969-a6e5-41b8-b33f-9cfd49a08714
+DEV0062,2005-11-12,User shared reference content published on 2005-11-12 stating that Wang Zhongyu is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,7bceebf8-007a-420b-8d99-e0adcbee541e
+DEV0063,2005-11-12,User shared reference content published on 2005-11-12 stating that Naypyidaw is the capital of Myanmar,94f73dc9-d82c-4843-b3f9-5ed659578b2b
+DEV0064,2005-11-14,User shared reference content published on 2005-11-14 stating that Joaquim Chissano is the head of state of Mozambique,e933ab7f-ac51-47c3-8e5c-4b45a7fe9d1c
+DEV0065,2005-12-17,User shared reference content published on 2005-12-17 stating that Yangon is the capital of Myanmar,8b1ae530-1d7a-4371-8b91-7e22be05d1ea
+DEV0066,2006-03-23,User shared reference content published on 2006-03-23 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,c0eae33d-1ab3-47fa-8803-f97b80a8fcd6
+DEV0067,2006-05-29,User shared reference content published on 2006-05-29 stating that Dodoma is the capital of Tanzania,6d2199d8-e748-434d-8674-e1cae2e902cf
+DEV0068,2006-11-09,User shared reference content published on 2006-11-09 stating that Ali Abdullah Saleh is the head of state of Yemen,2c5e8a62-9c77-484c-a628-b000207e4184
+DEV0069,2007-01-24,User shared reference content published on 2007-01-24 stating that José Múcio is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,193a326b-9517-4479-9a4e-acc754e81d12
+DEV0070,2007-01-28,User shared reference content published on 2007-01-28 stating that Sghair Ould M'Bareck is the head of government of Mauritania,6a643331-b019-4c72-b485-5da6a6ffef60
+DEV0071,2007-04-20,User shared reference content published on 2007-04-20 stating that Wang Zhongyu is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,329f4237-7d71-408d-9946-b0c60498db6f
+DEV0072,2007-04-27,User shared reference content published on 2007-04-27 stating that Alexander Izosimov is the chief executive officer of VimpelCom,24172ae2-51a8-485c-881c-b7eabe670cf6
+DEV0073,2007-05-08,User shared reference content published on 2007-05-08 stating that Dario Bettello is the head coach of Dragons Lugano,313514a3-ce2e-4e15-87be-d4a92699526e
+DEV0074,2007-05-17,User shared reference content published on 2007-05-17 stating that Zeine Ould Zeidane is the head of government of Mauritania,4bb4cb4f-f743-46bd-8da8-abef22a19afa
+DEV0075,2007-07-09,User shared reference content published on 2007-07-09 stating that Yahya Ould Hademine was born in Timbédra,ae837e8b-ec76-4e1a-8271-f730ecb949c8
+DEV0076,2007-09-13,User shared reference content published on 2007-09-13 stating that Isaias Afwerki is the head of government of Eritrea,2db0a728-297b-449d-8130-f75a7615b333
+DEV0077,2007-11-16,User shared reference content published on 2007-11-16 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,330c1d9e-c2d2-436a-803e-3ad124fc6ec6
+DEV0078,2007-11-30,User shared reference content published on 2007-11-30 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,e3624bee-940f-4ae4-9b3d-9fd557d4d0b9
+DEV0079,2008-01-23,User shared reference content published on 2008-01-23 stating that Zeine Ould Zeidane is the head of government of Mauritania,b8196818-b00d-4cac-afce-efe8b9ce1e81
+DEV0080,2008-03-19,User shared reference content published on 2008-03-19 stating that Vladimir Voronin is the head of state of Moldova,950bbb58-8f5c-457d-ab3f-6630e3c39a45
+DEV0081,2008-04-11,User shared reference content published on 2008-04-11 stating that Zeine Ould Zeidane is the head of government of Mauritania,2cdd8360-7fcc-4969-8cb0-cc16e766dbef
+DEV0082,2008-04-21,User shared reference content published on 2008-04-21 stating that Zeine Ould Zeidane is the head of government of Mauritania,d12a78cf-d8d9-480e-b52f-62ee8a81ae28
+DEV0083,2008-05-21,User shared reference content published on 2008-05-21 stating that Yahya Ould Ahmed El Waghef is the head of government of Mauritania,2492ff3d-2be6-4d33-a3ae-63c4a602cf6a
+DEV0084,2008-05-26,User shared reference content published on 2008-05-26 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,3110b63a-726e-4158-a55f-508564080981
+DEV0085,2008-09-12,User shared reference content published on 2008-09-12 stating that Moulaye Ould Mohamed Laghdaf is the head of government of Mauritania,92608d66-0ddd-4f06-bdb4-7f6d26475da6
+DEV0086,2008-10-30,User shared reference content published on 2008-10-30 stating that Isaias Afwerki is the head of government of Eritrea,73feae27-99f3-48b8-b678-d1f761f9c1a7
+DEV0087,2008-11-08,User shared reference content published on 2008-11-08 stating that Dietmar Koschmieder is the chief executive officer of Junge Welt,042bdeb1-f5e6-4696-9c75-80c4071fba45
+DEV0088,2008-12-16,User shared reference content published on 2008-12-16 stating that Moulaye Ould Mohamed Laghdaf is the head of government of Mauritania,7864f71e-31fe-492e-9d1a-87922bf94f49
+DEV0089,2009-01-11,User shared reference content published on 2009-01-11 stating that Sghair Ould M'Bareck was born in Néma,9268b581-790f-4f7d-bba9-6f0843ff7945
+DEV0090,2009-01-12,User shared reference content published on 2009-01-12 stating that Yahya Ould Hademine was born in Iboudraren,dabebc80-1212-4386-8063-8bd15ff2835c
+DEV0091,2009-01-20,User shared reference content published on 2009-01-20 stating that Antonio Marzano is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,28a05906-02fb-45b6-88fc-f399bed2cf30
+DEV0092,2009-05-01,User shared reference content published on 2009-05-01 stating that Boris Nemšić is the chief executive officer of VimpelCom,241bb7eb-7596-454e-b0c9-ee61474a9b68
+DEV0093,2009-05-14,User shared reference content published on 2009-05-14 stating that Gordon Bajnai is the head of government of Hungary,fa206a42-22ad-4fe0-857f-29d5b6fab90c
+DEV0094,2009-09-23,User shared reference content published on 2009-09-23 stating that Dodoma is the capital of Tanzania,15ab2c50-9ca9-49df-b88c-36620c1c2d34
+DEV0095,2009-09-30,User shared reference content published on 2009-09-30 stating that Moulaye Ould Mohamed Laghdaf is the head of government of Mauritania,f8832aa0-27f5-4a7f-9080-d1a2068a5a02
+DEV0096,2009-11-08,User shared reference content published on 2009-11-08 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,64622f81-2b24-492b-87df-82ce3b9af7bd
+DEV0097,2010-02-20,User shared reference content published on 2010-02-20 stating that Mike Eman is the head of government of Aruba,42dd1e19-c98b-45ff-bfd5-60863f860192
+DEV0098,2010-03-17,User shared reference content published on 2010-03-17 stating that Astana is the capital of Kazakhstan,1cc480ef-65dc-4987-8133-4e9b277711a0
+DEV0099,2010-04-07,User shared reference content published on 2010-04-07 stating that Bern is the capital of Switzerland,76a21a6c-1935-41e0-bf64-6fdc155ab2bd
+DEV0100,2010-06-21,User shared reference content published on 2010-06-21 stating that Viktor Orbán is the head of government of Hungary,3fde7f1a-09c0-4a55-b5fb-9a457b5d7e9a
+DEV0101,2010-07-21,User shared reference content published on 2010-07-21 stating that Dodoma is the capital of Tanzania,57d7a7ec-c9cf-48ee-952a-7bcb55880ddb
+DEV0102,2010-07-26,User shared reference content published on 2010-07-26 stating that Evgeny Velikhov was born in Moscow,ae563d33-fce6-403f-9daa-3cdc769950df
+DEV0103,2010-08-31,User shared reference content published on 2010-08-31 stating that Evgeny Velikhov was born in Moscow,f306b368-2332-4a6f-99ba-1def24e8cb34
+DEV0104,2010-09-01,User shared reference content published on 2010-09-01 stating that Dodoma is the capital of Tanzania,eedf595e-728f-4f7a-9340-cc3b3ae02ccf
+DEV0105,2010-09-30,User shared reference content published on 2010-09-30 stating that Antonio Marzano is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,50c6f782-2625-4d86-9c80-58905a2f87d2
+DEV0106,2010-11-24,User shared reference content published on 2010-11-24 stating that Dodoma is the capital of Tanzania,c1bd5af9-f787-4e9f-a7e8-7a74930aa502
+DEV0107,2011-01-16,User shared reference content published on 2011-01-16 stating that Alexander Izosimov is the chief executive officer of VimpelCom,138235a7-4f67-44f1-90bb-067494d1f626
+DEV0108,2011-01-17,User shared reference content published on 2011-01-17 stating that Mohamed Seghir Babes is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,fb713d4b-4d91-4fea-9c55-f5a1996b3687
+DEV0109,2011-02-01,User shared reference content published on 2011-02-01 stating that Bern is the capital of Switzerland,6835242a-e9af-4881-803c-f8d01eb35bd0
+DEV0110,2011-05-24,User shared reference content published on 2011-05-24 stating that Ferenc Gyurcsány is the head of government of Hungary,1a7196fa-80cf-4378-96ea-2890869e5586
+DEV0111,2011-09-05,User shared reference content published on 2011-09-05 stating that Bern is the capital of Switzerland,96353e68-bd6e-44c8-a7ed-950cb3907a38
+DEV0112,2011-11-03,User shared reference content published on 2011-11-03 stating that Bangkok is the capital of Thailand,6dcb859b-24d0-4d7b-ab5b-6bf5d228c59c
+DEV0113,2011-11-08,User shared reference content published on 2011-11-08 stating that Hannibal Sehested is the head of government of Mauritania,62c65062-e5d1-404c-a64a-b5c33963fc4f
+DEV0114,2011-11-26,User shared reference content published on 2011-11-26 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,17243814-7142-4a40-88cc-debe71ced4a1
+DEV0115,2012-01-04,User shared reference content published on 2012-01-04 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,3a437dd1-4ad1-4c94-91b1-7bea6e4376d3
+DEV0116,2012-01-26,User shared reference content published on 2012-01-26 stating that Lidiya Mikheyeva was born in Barnaul,515ab45c-7a98-4684-ad6c-8d1ae934a87f
+DEV0117,2012-02-11,User shared reference content published on 2012-02-11 stating that Naypyidaw is the capital of Myanmar,8cc50133-7c4d-4df7-9f10-28aacf5f6b29
+DEV0118,2012-02-15,User shared reference content published on 2012-02-15 stating that Anton Kudryashov is the chief executive officer of VimpelCom,eb17028d-29c2-4da2-b016-7881aa7559a9
+DEV0119,2012-03-03,User shared reference content published on 2012-03-03 stating that Isaias Afwerki is the head of government of Eritrea,c015a5d9-4436-424c-ba9d-42bca8d30863
+DEV0120,2012-04-07,User shared reference content published on 2012-04-07 stating that Nicolae Timofti is the head of state of Moldova,9ba7cd56-b197-4269-9c4a-c077e1b71ae7
+DEV0121,2012-04-13,User shared reference content published on 2012-04-13 stating that Steve Miller is the chief executive officer of The Workplace Depot,a052cb67-58ad-464e-a178-373d6fa9ae65
+DEV0122,2012-06-20,User shared reference content published on 2012-06-20 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,7a30d22f-2abe-4218-82d3-d9165cf450df
+DEV0123,2012-06-30,User shared reference content published on 2012-06-30 stating that Viktor Orbán is the head of government of Hungary,3da37f30-40ba-4cf9-be23-3edec3e1caa5
+DEV0124,2012-09-23,User shared reference content published on 2012-09-23 stating that Mohamed Seghir Babes is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,6b03de48-7cbf-4721-9b65-3b42ef4b3926
+DEV0125,2012-11-20,User shared reference content published on 2012-11-20 stating that Nicolae Timofti is the head of state of Moldova,427b74a4-b065-49c4-ba04-83bbcb7c70a3
+DEV0126,2013-01-07,User shared reference content published on 2013-01-07 stating that Evgeny Velikhov is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,e6ca55b4-903d-4d95-ab47-15b7e2a76b33
+DEV0127,2013-01-19,User shared reference content published on 2013-01-19 stating that Ali Abdullah Saleh is the head of state of Yemen,5126a56c-6860-435b-974b-6c2a8692f6eb
+DEV0128,2013-03-20,User shared reference content published on 2013-03-20 stating that Astana is the capital of Kazakhstan,476d7b93-d0ce-48cf-a305-96c1a08cd748
+DEV0129,2013-03-20,User shared reference content published on 2013-03-20 stating that Pope Francis is the head of state of Vatican City,752d464d-86f5-4d47-a172-d5f74ed38d27
+DEV0130,2013-04-08,User shared reference content published on 2013-04-08 stating that Butch Jones is the head coach of Tennessee Volunteers football,3b76df5d-0907-46a3-b066-23cdbf8a0fdc
+DEV0131,2013-05-31,User shared reference content published on 2013-05-31 stating that Naypyidaw is the capital of Myanmar,ecc37700-e07a-4ca4-81ec-6fff5d1a0e08
+DEV0132,2013-06-05,User shared reference content published on 2013-06-05 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,5fe6a951-b40b-4433-9cf8-8604801c74bb
+DEV0133,2013-08-12,User shared reference content published on 2013-08-12 stating that Sergei Anokhin was born in Moscow,04db43e3-6bfd-4a70-97b4-4a2b65e54c61
+DEV0134,2013-10-02,User shared reference content published on 2013-10-02 stating that Mikhail Slobodin is the chief executive officer of VimpelCom,0c0c9b1c-36c4-4606-9580-24a24e031b16
+DEV0135,2013-11-16,User shared reference content published on 2013-11-16 stating that Benedict XVI is the head of state of Vatican City,36b6132d-c998-4c23-8ce5-e01f5056252b
+DEV0136,2013-12-20,User shared reference content published on 2013-12-20 stating that Butch Jones is the head coach of Tennessee Volunteers football,5447d980-f745-4e72-b085-dda147922a70
+DEV0137,2014-01-09,User shared reference content published on 2014-01-09 stating that Moulaye Ould Mohamed Laghdaf is the head of government of Mauritania,4b6736c7-aef3-46a4-bc5d-99719df0a6d3
+DEV0138,2014-02-22,User shared reference content published on 2014-02-22 stating that Wang Zhongyu was born in Changchun,ab20dd7d-7d3e-4e63-82b6-c4fda99da016
+DEV0139,2014-03-13,User shared reference content published on 2014-03-13 stating that Dietmar Koschmieder is the chief executive officer of Junge Welt,f7c0e52b-0a0f-4034-acff-bb8f3d184b40
+DEV0140,2014-04-13,User shared reference content published on 2014-04-13 stating that Bangkok is the capital of Thailand,ff8183db-b0f8-49b8-8d2f-420a1cf95676
+DEV0141,2014-04-14,User shared reference content published on 2014-04-14 stating that Steve Miller is the chief executive officer of The Workplace Depot,c09f12bb-6679-45f0-8655-fb22c4e43325
+DEV0142,2014-04-15,User shared reference content published on 2014-04-15 stating that Elliot Grainge was born in United Kingdom,f19b5804-ccc2-4be7-8dbc-c6ad94295ccb
+DEV0143,2014-04-17,User shared reference content published on 2014-04-17 stating that Isaias Afwerki is the head of government of Eritrea,59c6ab53-5bae-4d9b-b07f-0405cdbd7d0b
+DEV0144,2014-05-03,User shared reference content published on 2014-05-03 stating that Armando Guebuza is the head of state of Mozambique,169324f1-8ecd-48d9-8d49-8573eaea3bbc
+DEV0145,2014-05-07,User shared reference content published on 2014-05-07 stating that Naypyidaw is the capital of Myanmar,dd24978b-1eee-4dd4-8035-305e580a9051
+DEV0146,2014-05-29,User shared reference content published on 2014-05-29 stating that Bern is the capital of Switzerland,17c2d626-ce51-4311-b6ad-54647a8eef8b
+DEV0147,2014-06-02,User shared reference content published on 2014-06-02 stating that Ivan Bionchik is the head coach of FC Luch Minsk (2012),74a25ee5-e611-4299-a8a1-a3ce09dd975d
+DEV0148,2014-06-19,User shared reference content published on 2014-06-19 stating that Bangkok is the capital of Thailand,cd7bc893-8a95-4d50-8f0f-5d6b464d5548
+DEV0149,2014-06-25,User shared reference content published on 2014-06-25 stating that Astana is the capital of Kazakhstan,17426763-0865-4046-bc8d-83e8205f6225
+DEV0150,2014-08-20,User shared reference content published on 2014-08-20 stating that Yahya Ould Hademine is the head of government of Mauritania,c854737c-289d-495b-94e3-f67ca11e604d
+DEV0151,2014-09-10,User shared reference content published on 2014-09-10 stating that Bangkok is the capital of Thailand,2a2d3511-c4fe-436a-83a5-447412779317
+DEV0152,2014-11-23,User shared reference content published on 2014-11-23 stating that Ottawa is the capital of Canada,e9794671-d7ac-43a4-ba71-6a336375a621
+DEV0153,2014-12-17,User shared reference content published on 2014-12-17 stating that Viktor Orbán is the head of government of Hungary,c9b68123-677d-4221-96b7-1c2c759412c2
+DEV0154,2015-01-25,User shared reference content published on 2015-01-25 stating that Agripino Núñez Collado is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,5436248c-a06f-40a1-8c96-73edb1f2f422
+DEV0155,2015-01-31,User shared reference content published on 2015-01-31 stating that Filipe Nyusi is the head of state of Mozambique,0971a653-5a0f-4284-8810-15f956b6daf8
+DEV0156,2015-04-09,User shared reference content published on 2015-04-09 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,d7fbd97b-8cbb-4ecd-af89-e30fabbefca4
+DEV0157,2015-06-04,User shared reference content published on 2015-06-04 stating that Subway is the chief executive officer of Suzanne Greco (as worded; likely meaning Suzanne Greco is the CEO of Subway),332e44bf-7181-4c03-8f42-50cde12252cb
+DEV0158,2015-10-05,User shared reference content published on 2015-10-05 stating that Mikhail Slobodin is the chief executive officer of VimpelCom,046bd9d0-b3fb-48f3-b07e-4842c41794f7
+DEV0159,2015-10-09,User shared reference content published on 2015-10-09 stating that Yahya Ould Hademine was born in Timbédra,9a218c05-c279-4096-812b-fdae51707af2
+DEV0160,2015-10-12,User shared reference content published on 2015-10-12 stating that Mikhail Slobodin is the chief executive officer of VimpelCom,ea66065f-8285-4c12-b8f7-6851ac418345
+DEV0161,2015-11-06,User shared reference content published on 2015-11-06 stating that Armando Guebuza is the head of state of Mozambique,ead460d5-1e54-4eab-9473-19be3351c25a
+DEV0162,2015-12-12,User shared reference content published on 2015-12-12 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,939de03f-a435-4aa3-9533-d33dcefc6688
+DEV0163,2016-03-25,User shared reference content published on 2016-03-25 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,16c963b6-3c58-4143-8e0e-c8ef9ec6aece
+DEV0164,2016-04-20,User shared reference content published on 2016-04-20 stating that Adnan Zildžović is the head coach of KS Bylis Ballsh,cf0b6b22-9caa-43f2-9e4d-84963aa7ac23
+DEV0165,2016-05-02,User shared reference content published on 2016-05-02 stating that Elliot Grainge is the chief executive officer of TenThousand Projects,84ebf053-5cb4-488f-a8f7-f8fafacb15f4
+DEV0166,2016-07-03,User shared reference content published on 2016-07-03 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,3be59377-2d50-499e-af6c-6612227ea401
+DEV0167,2016-08-21,User shared reference content published on 2016-08-21 stating that Anton Kudryashov is the chief executive officer of VimpelCom,17f00801-5ede-41ed-915e-94b65d9a47d4
+DEV0168,2016-09-03,User shared reference content published on 2016-09-03 stating that Nicolae Timofti is the head of state of Moldova,217d10a6-91f7-4adf-ba2b-8cdc772f2caf
+DEV0169,2016-09-07,User shared reference content published on 2016-09-07 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,98de61e3-067a-4058-971f-84910e5818ce
+DEV0170,2016-09-17,User shared reference content published on 2016-09-17 stating that Agripino Núñez Collado is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,ef26b466-15b9-47c6-948e-21ace21202a0
+DEV0171,2016-09-30,User shared reference content published on 2016-09-30 stating that Steve Miller is the chief executive officer of The Workplace Depot,9c79aa52-a0e4-4ca7-a1c0-514ba14f9882
+DEV0172,2017-01-06,User shared reference content published on 2017-01-06 stating that Dodoma is the capital of Tanzania,96a41b6c-ab65-440a-831b-78b352d747a6
+DEV0173,2017-01-09,User shared reference content published on 2017-01-09 stating that Ivan Bionchik is the head coach of FC Luch Minsk (2012),222580ed-e5d2-4e35-b114-d4e65cf24c10
+DEV0174,2017-01-15,User shared reference content published on 2017-01-15 stating that Igor Dodon is the head of state of Moldova,221c55be-baa6-42d1-aa6d-179efe93283a
+DEV0175,2017-01-18,User shared reference content published on 2017-01-18 stating that Dodoma is the capital of Tanzania,2a5018c6-9fa9-4036-aa82-dcc1282b5fb6
+DEV0176,2017-02-03,User shared reference content published on 2017-02-03 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,84ef5191-a549-4541-864c-92b18e6ed7ca
+DEV0177,2017-02-04,User shared reference content published on 2017-02-04 stating that Nicklas Karlström is the head coach of Kungsbacka DFF,d114c2f7-9706-4e4c-acda-e673149f40b3
+DEV0178,2017-02-08,User shared reference content published on 2017-02-08 stating that Panote Sirivadhanabhakdi is the chief executive officer of Frasers Property,3862ca46-031e-4b70-a8a7-210c5b23a710
+DEV0179,2017-02-11,User shared reference content published on 2017-02-11 stating that Yoko Hayami is the chairperson of Kyoto University Center for Southeast Asian Studies,dec3c12e-b17b-40a3-b273-5e9629aefd5b
+DEV0180,2017-03-15,User shared reference content published on 2017-03-15 stating that Igor Dodon is the head of state of Moldova,9150a743-b9f6-4e16-893e-e07748611faa
+DEV0181,2017-03-17,User shared reference content published on 2017-03-17 stating that Isaias Afwerki is the head of government of Eritrea,4f3b0afd-24bb-4409-894b-5ca51cf1f4d6
+DEV0182,2017-04-13,User shared reference content published on 2017-04-13 stating that Nicklas Karlström is the head coach of Kungsbacka DFF,bb7c10b9-58d0-4c95-ac60-6856a885bb37
+DEV0183,2017-06-12,User shared reference content published on 2017-06-12 stating that Mohamed Abdullahi Mohamed is the head of state of Somalia,bc8759a1-eaf7-4f43-8ae5-e3b2b7450c30
+DEV0184,2017-06-18,User shared reference content published on 2017-06-18 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,23979375-61cc-46be-abfe-2674d98ab904
+DEV0185,2017-07-09,User shared reference content published on 2017-07-09 stating that Ottawa is the capital of Canada,c80ea200-25be-4049-a7ea-9a984b9c366e
+DEV0186,2017-08-15,User shared reference content published on 2017-08-15 stating that Ferenc Gyurcsány was born in Pápa,d9d2280b-5544-44f6-882a-2632e21c7231
+DEV0187,2017-11-26,User shared reference content published on 2017-11-26 stating that Evelyn Wever-Croes is the head of government of Aruba,772be37c-5358-45c0-acf3-d6067c0fbf2e
+DEV0188,2017-12-28,User shared reference content published on 2017-12-28 stating that Ólafur Kristjánsson is the head coach of Fimleikafélag Hafnarfjarðar,5b44754f-1ae0-4b05-bcc6-1a3d38b67e2e
+DEV0189,2018-01-03,User shared reference content published on 2018-01-03 stating that Jeremy Pruitt is the head coach of Tennessee Volunteers football,12832a4a-a38d-43ae-9284-20d31afe28cc
+DEV0190,2018-02-05,User shared reference content published on 2018-02-05 stating that Panote Sirivadhanabhakdi is the chief executive officer of Frasers Property,5f46db34-6edf-4c59-836c-41172fa4be23
+DEV0191,2018-03-28,User shared reference content published on 2018-03-28 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,681529d8-5d17-4725-8362-b4624b1ba0dc
+DEV0192,2018-06-21,User shared reference content published on 2018-06-21 stating that Jens Berthel Askou is the head coach of Vendsyssel FF,1a85fbf7-579d-41de-a8de-1af96c4ddaff
+DEV0193,2018-06-27,User shared reference content published on 2018-06-27 stating that József Antall was born in Budapest,d03a05b9-a4d9-467f-b7e3-7dd18dda576a
+DEV0194,2018-06-29,User shared reference content published on 2018-06-29 stating that Panote Sirivadhanabhakdi is the chief executive officer of Frasers Property,5c18f436-7daa-4a4b-ad67-9af037e43e5c
+DEV0195,2018-07-22,User shared reference content published on 2018-07-22 stating that Veljko Dovedan is the head coach of KS Bylis Ballsh,4fb95e02-c901-44b8-ad72-539f21c678a0
+DEV0196,2018-07-30,User shared reference content published on 2018-07-30 stating that Mike Eman is the head of government of Aruba,43bc5b61-a56f-4037-8ee1-0bb6df300398
+DEV0197,2018-08-23,User shared reference content published on 2018-08-23 stating that Dodoma is the capital of Tanzania,af2e2c24-5095-4332-b9f8-19cb0a46ceb7
+DEV0198,2018-09-21,User shared reference content published on 2018-09-21 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,a615e801-ba57-489c-87d4-1b6906963aeb
+DEV0199,2018-10-26,User shared reference content published on 2018-10-26 stating that Jeremy Pruitt is the head coach of Tennessee Volunteers football,4ffb8a5a-3a93-4de8-b015-c04ebea7100c
+DEV0200,2018-11-19,User shared reference content published on 2018-11-19 stating that Mohamed Salem Ould Béchir is the head of government of Mauritania,e98d2f64-ff4a-459a-87b7-afd323a4e192
+DEV0201,2018-11-29,User shared reference content published on 2018-11-29 stating that Ólafur Kristjánsson is the head coach of Fimleikafélag Hafnarfjarðar,16a3db9b-58ff-4a0c-bffd-ba8cd5b47110
+DEV0202,2018-12-25,User shared reference content published on 2018-12-25 stating that Viktor Orbán is the head of government of Hungary,626b4010-2e99-48ad-9d30-859bdc56b8dc
+DEV0203,2019-01-07,User shared reference content published on 2019-01-07 stating that Eugène Aouélé Aka is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,1f5b2f51-9b5d-47ba-87d1-2f466fa2e177
+DEV0204,2019-01-28,User shared reference content published on 2019-01-28 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,4a6d6042-2ed5-4df9-903d-f206cf1bbdd4
+DEV0205,2019-02-20,User shared reference content published on 2019-02-20 stating that Veljko Dovedan is the head coach of KS Bylis Ballsh,b790b8a4-5a0f-4f27-9250-574833b34958
+DEV0206,2019-02-24,User shared reference content published on 2019-02-24 stating that Viktor Orbán is the head of government of Hungary,2faf2b9a-b10d-47e3-b777-04c47435c411
+DEV0207,2019-03-29,User shared reference content published on 2019-03-29 stating that Astana is the capital of Kazakhstan,f4b293c4-81a5-4ad3-8d1a-c7baefb775cf
+DEV0208,2019-04-14,User shared reference content published on 2019-04-14 stating that Alfons Gorbach is the head of government of Mauritania,6138b45c-a858-4d41-b5db-c9679fac56b7
+DEV0209,2019-05-30,User shared reference content published on 2019-05-30 stating that Evelyn Wever-Croes is the head of government of Aruba,69459f46-0e3d-4ac8-bb02-56147fc12528
+DEV0210,2019-08-13,User shared reference content published on 2019-08-13 stating that Veljko Dovedan is the head coach of KS Bylis Ballsh,653ff6c5-8b7f-49cf-880e-b938fdcb8993
+DEV0211,2019-08-27,User shared reference content published on 2019-08-27 stating that Ismail Ould Bedde Ould Cheikh Sidiya is the head of government of Mauritania,ae1cf87e-af4e-474e-9360-de5ef1a8ce5e
+DEV0212,2019-09-13,User shared reference content published on 2019-09-13 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,9e4dc392-cb66-44a7-b9d2-57304ce48c88
+DEV0213,2019-09-30,User shared reference content published on 2019-09-30 stating that Willy Ngumbi Ngengele is the chairperson of the Roman Catholic Diocese of Goma,092373e5-fd57-4d2d-9983-91147f1e85ee
+DEV0214,2019-11-30,User shared reference content published on 2019-11-30 stating that Pope Francis is the head of state of Vatican City,7da44e2c-dead-45b5-8092-c336fa725569
+DEV0215,2019-12-18,User shared reference content published on 2019-12-18 stating that Filipe Nyusi is the head of state of Mozambique,2d8178a1-d20a-45d4-81ad-e9dde7b06b45
+DEV0216,2020-01-27,User shared reference content published on 2020-01-27 stating that Subway is the chief executive officer of Suzanne Greco (as worded; likely meaning Suzanne Greco is the CEO of Subway),fb9e6829-7258-438a-9297-770115725db5
+DEV0217,2020-03-02,User shared reference content published on 2020-03-02 stating that Evelyn Wever-Croes is the head of government of Aruba,b0eedaaf-3f2f-4290-ae03-38724ed02006
+DEV0218,2020-03-12,User shared reference content published on 2020-03-12 stating that Dodoma is the capital of Tanzania,3ca556a9-4df8-4ac3-9952-e22bb6d9f1c5
+DEV0219,2020-04-05,User shared reference content published on 2020-04-05 stating that Wang Zhongyu was born in Changchun,ad9a9caf-6e2e-423d-9d70-ff2328e30955
+DEV0220,2020-05-03,User shared reference content published on 2020-05-03 stating that Alexandr Torbakhov is the chief executive officer of VimpelCom,0cdc90e6-553f-48dc-931d-19ef3f3fc6c0
+DEV0221,2020-05-13,User shared reference content published on 2020-05-13 stating that Lidiya Mikheyeva was born in Barnaul,74ff8db7-ca72-4d52-b580-7827dab6305d
+DEV0222,2020-06-01,User shared reference content published on 2020-06-01 stating that Veljko Dovedan is the head coach of KS Bylis Ballsh,3e018d69-7caa-492b-84ef-86269b46ab7b
+DEV0223,2020-06-09,User shared reference content published on 2020-06-09 stating that Willy Ngumbi Ngengele is the chairperson of the Roman Catholic Diocese of Goma,9408db54-bd92-4d28-bf44-32f90e7738ef
+DEV0224,2020-07-28,User shared reference content published on 2020-07-28 stating that Logi Ólafsson is the head coach of Fimleikafélag Hafnarfjarðar,cc666100-0b31-4bcb-abbb-9a51ef87cf10
+DEV0225,2020-08-15,User shared reference content published on 2020-08-15 stating that Mohamed Ould Bilal is the head of government of Mauritania,0e959b5f-b5ee-4d9b-9032-881777fbb089
+DEV0226,2020-09-12,User shared reference content published on 2020-09-12 stating that Víctor Manuel Vucetich is the head coach of C.D. Guadalajara,fbb2b353-0a99-490c-a216-5c03f1ccbc85
+DEV0227,2020-09-20,User shared reference content published on 2020-09-20 stating that Bangkok is the capital of Thailand,5a2351c2-1ee6-4d9f-a2f7-140c4ca3e7e8
+DEV0228,2020-11-12,User shared reference content published on 2020-11-12 stating that Evelyn Wever-Croes is the head of government of Aruba,d4b8c751-7667-4914-8158-362ae9546c4a
+DEV0229,2020-12-28,User shared reference content published on 2020-12-28 stating that Núria Ferré José is the chief executive officer of Aloud Music,afba30f0-e5b7-4d5f-bd95-7b3f0fa6b36f
+DEV0230,2021-01-02,User shared reference content published on 2021-01-02 stating that Maia Sandu is the head of state of Moldova,65891499-1322-4d63-b2de-73146e6d6ed1
+DEV0231,2021-01-07,User shared reference content published on 2021-01-07 stating that Lidiya Mikheyeva is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,443bb51e-6c9c-49fa-96dd-1199820326a6
+DEV0232,2021-01-11,User shared reference content published on 2021-01-11 stating that Josh Heupel is the head coach of Tennessee Volunteers football,e4ece288-d09e-47a3-9a83-bfd4314c81dd
+DEV0233,2021-06-05,User shared reference content published on 2021-06-05 stating that Alexandr Torbakhov is the chief executive officer of VimpelCom,b6d8881f-82e0-4539-a3a0-b5ea8c5edcc8
+DEV0234,2021-07-07,User shared reference content published on 2021-07-07 stating that Ólafur Jóhannesson is the head coach of Fimleikafélag Hafnarfjarðar,cb2be3a1-4d6b-4c58-813a-e3b7f23d3250
+DEV0235,2021-07-20,User shared reference content published on 2021-07-20 stating that Pope Francis is the head of state of Vatican City,3d41145f-f450-437a-af05-fa88994e8bb0
+DEV0236,2021-07-28,User shared reference content published on 2021-07-28 stating that Mohamed Ould Bilal is the head of government of Mauritania,2fc429af-5eae-44d7-833d-2b44c865eb2d
+DEV0237,2021-09-01,User shared reference content published on 2021-09-01 stating that Steve Miller is the chief executive officer of The Workplace Depot,f8c9f2f7-362a-4455-998d-bac45fb02373
+DEV0238,2021-10-03,User shared reference content published on 2021-10-03 stating that Marcelo Michel Leaño is the head coach of C.D. Guadalajara,7c14bcfa-7c30-4685-9dd3-2d744a4fb232
+DEV0239,2021-12-08,User shared reference content published on 2021-12-08 stating that Dodoma is the capital of Tanzania,81dc67b1-3a40-4d51-92fc-8f6b11576d23
+DEV0240,2021-12-25,User shared reference content published on 2021-12-25 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,2ae4f8f5-3d0e-49ef-b1d5-0209f45d28f2
+DEV0241,2022-02-18,User shared reference content published on 2022-02-18 stating that Yogyakarta is the capital of Canada (conflicts with earlier content stating Ottawa is the capital of Canada),2ee1dd0c-bd7d-49a8-b723-ee621aaefac6
+DEV0242,2022-03-03,User shared reference content published on 2022-03-03 stating that Mohamed Salem Ould Béchir is the head of government of Mauritania,f9300041-8888-48d5-96eb-3e03258d9ac9
+DEV0243,2022-04-11,User shared reference content published on 2022-04-11 stating that Fumiharu Mieno is the chairperson of Kyoto University Center for Southeast Asian Studies,c900f7e7-3de7-4a2c-a0d4-104430f30c1d
+DEV0245,2022-04-22,User shared reference content published on 2022-04-22 stating that Rashad al-Alimi is the head of state of Yemen,5d1bd1f9-d32d-413e-b3e5-d905dc3bc5e8
+DEV0244,2022-04-22,User shared reference content published on 2022-04-22 stating that Ricardo Cadena is the head coach of C.D. Guadalajara,5e72f735-dfef-47c5-a4bf-c56729eb0753
+DEV0246,2022-04-27,User shared reference content published on 2022-04-27 stating that Sulpizio Shinzo Moriyama is the chairperson of the Roman Catholic Diocese of Oita,f69e05ee-9648-40c1-ac6d-8b35cd8904dc
+DEV0247,2022-05-19,User shared reference content published on 2022-05-19 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,df60acef-d462-41bf-8878-34299f602508
+DEV0248,2022-05-20,User shared reference content published on 2022-05-20 stating that Hassan Sheikh Mohamud is the head of state of Somalia,80d5013a-6be5-44c0-bb94-23c0867d54dd
+DEV0249,2022-05-29,User shared reference content published on 2022-05-29 stating that Tony Madlock is the head coach of Alabama State Hornets men's basketball,aab70abe-2e22-4012-8848-164b71c8403e
+DEV0250,2022-08-02,User shared reference content published on 2022-08-02 stating that Filipe Nyusi is the head of state of Mozambique,21e75d4e-89cf-4336-9bc6-4902ab839475
+DEV0251,2022-08-22,User shared reference content published on 2022-08-22 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,869274d6-4867-4b67-ab24-06ad07fd7ec0
+DEV0252,2022-09-08,User shared reference content published on 2022-09-08 stating that Arjan Bellaj is the head coach of KS Bylis Ballsh,f03af40b-af62-424f-9e94-2cbdc03a54af
+DEV0253,2022-09-11,User shared reference content published on 2022-09-11 stating that Lidiya Mikheyeva is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,6ba8ff4c-82b0-4cee-85bd-c87a3d1ae5c2
+DEV0254,2022-09-13,User shared reference content published on 2022-09-13 stating that Núria Ferré José is the chief executive officer of Aloud Music,98349b41-7682-448e-b816-3e43d29ec078
+DEV0255,2022-10-09,User shared reference content published on 2022-10-09 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,2f851ba8-9542-4aeb-98ec-893791d9d2b6
+DEV0256,2022-10-22,User shared reference content published on 2022-10-22 stating that Sergei Anokhin was born in Košice,680c9c23-e75d-427e-8b90-258545a73263
+DEV0257,2022-11-07,User shared reference content published on 2022-11-07 stating that Diego Cocca is the head coach of C.D. Guadalajara,b478274a-6173-40bb-950e-687f7b43f6a8
+DEV0258,2022-11-19,User shared reference content published on 2022-11-19 stating that Heimir Guðjónsson is the head coach of Fimleikafélag Hafnarfjarðar,b6647153-ea75-42c9-8987-b62fad98af32
+DEV0259,2022-11-27,User shared reference content published on 2022-11-27 stating that Veljko Paunović is the head coach of C.D. Guadalajara,565d7e2f-68de-4ff1-9999-b7132e4967ca
+DEV0260,2022-12-01,User shared reference content published on 2022-12-01 stating that Heimir Guðjónsson is the head coach of Fimleikafélag Hafnarfjarðar,d24d6417-8223-4dd4-984a-1ce6d3335318
+DEV0261,2022-12-10,User shared reference content published on 2022-12-10 stating that Jeremy Pruitt is the head coach of Tennessee Volunteers football,f27b0b6f-302f-470d-9a5f-7882cc00f2a9
+DEV0262,2023-02-01,User shared reference content published on 2023-02-01 stating that Heimir Guðjónsson is the head coach of Fimleikafélag Hafnarfjarðar,2df188e8-8f4a-4def-b9d0-b4c603f741e3
+DEV0263,2023-02-13,User shared reference content published on 2023-02-13 stating that Charles III is the head of state of Niue,191d9307-28b3-4100-8f0e-d74bbe5c67d3
+DEV0264,2023-04-10,User shared reference content published on 2023-04-10 stating that Willy Ngumbi Ngengele is the chairperson of the Roman Catholic Diocese of Goma,d52fa6a4-b952-4427-a546-ff32db87fcd5
+DEV0265,2023-04-13,User shared reference content published on 2023-04-13 stating that Christine Kangaloo is the head of state of Trinidad and Tobago,84681ab4-ab3d-4f2d-b328-b36264526778
+DEV0266,2023-04-18,User shared reference content published on 2023-04-18 stating that Steve Miller is the chief executive officer of The Workplace Depot,2165e95f-97e3-4b0e-b930-21620d32d6ea
+DEV0267,2023-04-29,User shared reference content published on 2023-04-29 stating that Eugène Aouélé Aka is the chairperson of the International Association of Economic and Social Councils and Similar Institutions,7d15faa7-8089-4c00-982e-8ce6ca5214bd
+DEV0268,2023-05-13,User shared reference content published on 2023-05-13 stating that Clarence Lester Ver Steeg is the chairperson of the Northwestern University Library Planning Committee,0749176a-138b-4f2a-8194-219d2bc7554b
+DEV0269,2023-09-02,User shared reference content published on 2023-09-02 stating that Astana is the capital of Kazakhstan,212e359b-5d44-45e2-8c33-9c28883db331
+DEV0270,2023-10-24,User shared reference content published on 2023-10-24 stating that Tomáš Kocian-Falkenbach is the chief executive officer of Dürener TV Volleyball GmbH,83e7eb9f-5df0-4bb6-859f-f185aac91375
+DEV0272,2023-12-02,User shared reference content published on 2023-12-02 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,321bc0a2-7337-4aba-8bec-0baca529e6f3
+DEV0271,2023-12-02,User shared reference content published on 2023-12-02 stating that Igor Dodon is the head of state of Moldova,a17694d3-670d-4ee4-8d0e-ca04f0776c80
+DEV0273,2023-12-09,User shared reference content published on 2023-12-09 stating that Evelyn Wever-Croes is the head of government of Aruba,78911df7-2f12-4901-a87b-c9bf0f742b41
+DEV0274,2024-01-13,User shared reference content published on 2024-01-13 stating that Tomáš Kocian-Falkenbach is the chief executive officer of Dürener TV Volleyball GmbH,65b210e6-b0ca-4914-baa4-4a917efc4a9c
+DEV0275,2024-01-14,User shared reference content published on 2024-01-14 stating that Fernando Gago is the head coach of C.D. Guadalajara,e180e58a-a181-4910-8ba4-90df38db45eb
+DEV0276,2024-02-09,User shared reference content published on 2024-02-09 stating that Christine Kangaloo is the head of state of Trinidad and Tobago,de3f6e00-2184-4193-b73a-24c990cd9097
+DEV0277,2024-02-19,User shared reference content published on 2024-02-19 stating that Charles III is the head of state of Niue,91dddd7c-761b-4535-8155-509990836fb9
+DEV0278,2024-03-06,User shared reference content published on 2024-03-06 stating that Steve Miller is the chief executive officer of The Workplace Depot,69f939bb-5ac1-4faa-95d1-642251d5e703
+DEV0279,2024-04-04,User shared reference content published on 2024-04-04 stating that Filipe Nyusi is the head of state of Mozambique,a6a8474a-3aea-4d4c-b46e-0dd9d492162d
+DEV0280,2024-04-24,User shared reference content published on 2024-04-24 stating that Evelyn Wever-Croes is the head of government of Aruba,9fc6f16e-342f-48f7-b7a6-b4a547a28da6
+DEV0281,2024-04-27,User shared reference content published on 2024-04-27 stating that Mohamed Ould Bilal is the head of government of Mauritania,c62f4098-248b-4b56-8151-accea9ef3753
+DEV0282,2024-05-22,User shared reference content published on 2024-05-22 stating that Juan José Omella Omella is the chairperson of the Christian School Foundation of Catalonia,13c683e8-33b3-4f88-b68a-920c3977b6a1
+DEV0283,2024-05-27,User shared reference content published on 2024-05-27 stating that Abdrabbuh Mansour Hadi is the head of state of Yemen,baadcd0a-6fab-411f-a29c-a36ef43f1692
+DEV0284,2024-06-05,User shared reference content published on 2024-06-05 stating that Filipe Nyusi is the head of state of Mozambique,e6cbc2ff-b626-45ec-ae80-866b339d4f59
+DEV0285,2024-06-20,User shared reference content published on 2024-06-20 stating that Tony Madlock is the head coach of Alabama State Hornets men's basketball,1f880ca2-473c-47f3-ba9e-212b40905235
+DEV0286,2024-07-29,User shared reference content published on 2024-07-29 stating that Tony Madlock is the head coach of Alabama State Hornets men's basketball,b33f51bf-61e7-4629-8c5b-83750d8cc303
+DEV0287,2024-08-02,User shared reference content published on 2024-08-02 stating that Panote Sirivadhanabhakdi is the chief executive officer of Frasers Property,f58558aa-204f-4b4d-ac23-5b55761c32ee
+DEV0288,2024-08-12,User shared reference content published on 2024-08-12 stating that Moctar Ould Djay is the head of government of Mauritania,382dde7a-cd29-40e1-bae4-f113bd87eacd
+DEV0289,2024-09-17,User shared reference content published on 2024-09-17 stating that Sergei Anokhin is the chief executive officer of VimpelCom,025620f7-bd52-4ce4-a3fc-bf1cb21e1bb9
+DEV0290,2024-10-07,User shared reference content published on 2024-10-07 stating that Nevil Dede is the head coach of KS Bylis Ballsh,89d6a484-a298-4cb9-8f40-75db425de072
+DEV0291,2024-10-13,User shared reference content published on 2024-10-13 stating that Elliot Grainge is the chief executive officer of TenThousand Projects,54ad34ca-5de3-4bcb-9db9-1507ea06993e
+DEV0292,2024-10-22,User shared reference content published on 2024-10-22 stating that Arturo Ortega is the head coach of C.D. Guadalajara,7f1fbd1b-f174-4af3-8957-97e6d99064be
+DEV0293,2024-11-09,User shared reference content published on 2024-11-09 stating that Sergei Anokhin was born in Moscow,2562846d-a117-419b-9738-e27536224c97
+DEV0294,2024-11-14,User shared reference content published on 2024-11-14 stating that Fernando Gago is the head coach of C.D. Guadalajara,28e42e33-934b-4c65-95f6-d3f496ec2e2c
+DEV0295,2024-11-19,User shared reference content published on 2024-11-19 stating that Naypyidaw is the capital of Myanmar,fcf847b4-9ef1-4186-9849-cb1b9e13284e
+DEV0296,2024-12-04,User shared reference content published on 2024-12-04 stating that Óscar García Junyent is the head coach of C.D. Guadalajara,ba26994e-8948-4762-bfb6-222010b4e2a3
+DEV0297,2024-12-14,User shared reference content published on 2024-12-14 stating that Benedito Gonçalves dos Santos is the chairperson of the Roman Catholic Diocese of Presidente Prudente,106cea04-5c7d-4663-984f-ac983f0ac02e
+DEV0298,2025-01-05,User shared reference content published on 2025-01-05 stating that Steve Miller is the chief executive officer of The Workplace Depot,ea9eedd8-cd16-4ba6-a719-dddcd44bc373
+DEV0299,2025-01-27,User shared reference content published on 2025-01-27 stating that Nikos Andronikou is the head coach of C.D. Guadalajara,2f62f02a-5cbe-4008-bc17-d28744eb8f1c
+DEV0300,2025-01-30,User shared reference content published on 2025-01-30 stating that Mohamed Abdullahi Mohamed is the head of state of Somalia,a3fde7c1-46ef-42fe-9af0-a78c31265970
+DEV0301,2025-02-13,User shared reference content published on 2025-02-13 stating that Daniel Chapo is the head of state of Mozambique,fd66febd-617f-4e75-8438-034611070e44
+DEV0302,2025-02-15,User shared reference content published on 2025-02-15 stating that Tomáš Kocian-Falkenbach is the chief executive officer of Dürener TV Volleyball GmbH,7e36b86d-98ed-4f9d-a9fc-f087d39ea960
+DEV0303,2025-02-22,User shared reference content published on 2025-02-22 stating that Andrea Sgorlon is the head coach of Rugby San Donà,43cb8955-7cf1-417f-b9a4-a9eab8263cc8
+DEV0304,2025-02-28,User shared reference content published on 2025-02-28 stating that Arturo Ortega is the head coach of C.D. Guadalajara,54dc6fe0-4b3b-4164-a681-aaffef300afa
+DEV0305,2025-03-20,User shared reference content published on 2025-03-20 stating that Christine Kangaloo is the head of state of Trinidad and Tobago,6d081e41-c785-469b-a7c2-bff3ff430ba3
+DEV0306,2025-03-29,User shared reference content published on 2025-03-29 stating that Mohamed Salah Mentouri was born in Constantine,7c706fae-f580-46c7-bae4-c79079120eb9
+DEV0307,2025-05-04,User shared reference content published on 2025-05-04 stating that Eugène Aouélé Aka was born in Maféré,9dfef552-578e-48f1-8d73-0d1e79a29e04
+DEV0308,2025-05-07,User shared reference content published on 2025-05-07 stating that Daniel Chapo is the head of state of Mozambique,7a4fbfa2-5fde-4af9-889b-fb614bc1c9b8
+DEV0309,2025-05-19,User shared reference content published on 2025-05-19 stating that Leo XIV is the head of state of Vatican City,4c9eb056-4076-411c-a3d8-a9fc38067afe
+DEV0310,2025-05-19,User shared reference content published on 2025-05-19 stating that Viktor Orbán is the head of government of Hungary,599de64e-c2fc-4303-8a91-89280561b349
+DEV0311,2025-05-24,User shared reference content published on 2025-05-24 stating that Elliot Grainge is the chief executive officer of TenThousand Projects,06cdddc7-26d0-4362-8a71-3b8932fe1276
+DEV0312,2025-06-03,User shared reference content published on 2025-06-03 stating that Steve Miller is the chief executive officer of The Workplace Depot,4647b62c-65d8-4a0f-afdc-f34566a16930
+DEV0313,2025-07-18,User shared reference content published on 2025-07-18 stating that Ismail Ould Bedde Ould Cheikh Sidiya was born in Boutilimit,7072fefa-82d1-49c2-8543-3ac1046b9a36
+DEV0314,2025-08-11,User shared reference content published on 2025-08-11 stating that Mirel Josa is the head coach of KS Bylis Ballsh,3799382a-cbfe-4372-a2ba-48683b9b54a6
+DEV0315,2025-10-25,User shared reference content published on 2025-10-25 stating that Elliot Grainge is the chief executive officer of TenThousand Projects,7ea53682-6f1f-4dbb-a8f2-e688985c6135
+DEV0316,2025-11-17,User shared reference content published on 2025-11-17 stating that Isaias Afwerki is the head of government of Eritrea,cf3c8044-5173-4e76-bd21-958182aa6032
+DEV0317,2025-11-22,User shared reference content published on 2025-11-22 stating that Óscar García Junyent is the head coach of C.D. Guadalajara,a0c23d6f-a7f7-4b7f-ad8e-563421e72618

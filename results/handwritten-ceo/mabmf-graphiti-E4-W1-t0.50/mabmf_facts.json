@@ -1,0 +1,957 @@
+{
+  "facts": [
+    {
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "subject_uuid": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2",
+      "subject_name": "Microsoft",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2012-05-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "subject_uuid": "80430ff8-17b6-4854-a51f-ec571f601db6",
+      "subject_name": "Google",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2013-06-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "subject_uuid": "bb0037b3-2045-4de9-887f-6351eeba9a22",
+      "subject_name": "OpenAI",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2023-03-14T00:00:00+00:00"
+    },
+    {
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "subject_uuid": "b3aaa681-b3ea-4eec-8923-c82dac05c185",
+      "subject_name": "Apple",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2011-08-24T00:00:00+00:00"
+    },
+    {
+      "fact_id": "0fd363e0-d8e7-4c77-99a7-05d58fd6350f|CEO_OF",
+      "subject_uuid": "0fd363e0-d8e7-4c77-99a7-05d58fd6350f",
+      "subject_name": "Tesla",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2019-05-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "d0bb186f-2c7b-4458-9ef2-b0cbafadc73f|CEO_OF",
+      "subject_uuid": "d0bb186f-2c7b-4458-9ef2-b0cbafadc73f",
+      "subject_name": "SpaceX",
+      "predicate": "CEO_OF",
+      "initial_mutability": 0.55,
+      "mutability_explanation": "CEOs typically stay about 5–7 years, so a typical organization has a little better than even odds of getting a new CEO within any 5-year span.",
+      "first_seen": "2019-05-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "13d380b2-91a0-4d51-bc95-f20f66bfc579|BORN_IN",
+      "subject_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "subject_name": "Satya Nadella",
+      "predicate": "BORN_IN",
+      "initial_mutability": 0.02,
+      "mutability_explanation": "A person's place of birth is a fixed historical fact, so it almost never changes; the small chance left over covers corrections to records or a place being renamed.",
+      "first_seen": "2014-02-05T00:00:00+00:00"
+    }
+  ],
+  "accepted": [
+    {
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "0e57841b-0f0f-46cf-a2b7-e348e9f61595",
+      "value_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "value_name": "Satya Nadella",
+      "since": "2014-02-04T00:00:00+00:00"
+    },
+    {
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "9d46a452-633b-438b-a71c-ca1f0eca8315",
+      "value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "value_name": "Sundar Pichai",
+      "since": "2015-08-10T00:00:00+00:00"
+    },
+    {
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "f8f2c941-fb90-4a2d-8858-94bb9cef4ab5",
+      "value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "value_name": "Sam Altman",
+      "since": "2023-11-22T00:00:00+00:00"
+    },
+    {
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "c39a9820-68f2-4826-b90e-fdb1d1881a2b",
+      "value_uuid": "37764066-ee24-492e-be0e-d22b907f5e02",
+      "value_name": "John Ternus",
+      "since": "2026-09-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "0fd363e0-d8e7-4c77-99a7-05d58fd6350f|CEO_OF",
+      "edge_uuid": "ab5ad632-f541-4c73-b9ec-7f3bb757082b",
+      "value_uuid": "833a5ed4-fcea-4caf-82ba-21e2721b309f",
+      "value_name": "Elon Musk",
+      "since": "2019-05-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "d0bb186f-2c7b-4458-9ef2-b0cbafadc73f|CEO_OF",
+      "edge_uuid": "ae1f33af-fbeb-4503-a331-38cbd86c6251",
+      "value_uuid": "833a5ed4-fcea-4caf-82ba-21e2721b309f",
+      "value_name": "Elon Musk",
+      "since": "2019-05-01T00:00:00+00:00"
+    },
+    {
+      "fact_id": "13d380b2-91a0-4d51-bc95-f20f66bfc579|BORN_IN",
+      "edge_uuid": "4f6630a6-4a20-4efb-88d0-9a7dc5b1827a",
+      "value_uuid": "400fc352-36d0-4f96-b8e8-2b70f3f37f0e",
+      "value_name": "Hyderabad",
+      "since": "2014-02-05T00:00:00+00:00"
+    }
+  ],
+  "changes": [
+    {
+      "id": 1,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "from_value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "to_value_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "from_value": "Steve Ballmer",
+      "to_value": "Satya Nadella",
+      "time": "2014-02-04T00:00:00+00:00",
+      "conflict_id": 1,
+      "active": 1
+    },
+    {
+      "id": 2,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "from_value_uuid": "85f029be-d57a-4f95-bc6d-0df34435e187",
+      "to_value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "from_value": "Larry Page",
+      "to_value": "Sundar Pichai",
+      "time": "2015-08-10T00:00:00+00:00",
+      "conflict_id": 2,
+      "active": 1
+    },
+    {
+      "id": 3,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "from_value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "to_value_uuid": "30e8fbf8-73ed-4e13-b2e0-1da7fc76ae41",
+      "from_value": "Sam Altman",
+      "to_value": "Emmett Shear",
+      "time": "2023-11-20T00:00:00+00:00",
+      "conflict_id": 4,
+      "active": 1
+    },
+    {
+      "id": 4,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "from_value_uuid": "30e8fbf8-73ed-4e13-b2e0-1da7fc76ae41",
+      "to_value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "from_value": "Emmett Shear",
+      "to_value": "Sam Altman",
+      "time": "2023-11-22T00:00:00+00:00",
+      "conflict_id": 5,
+      "active": 1
+    },
+    {
+      "id": 5,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "from_value_uuid": "11b6aa82-39dd-48cb-ad6d-f6ac15db255a",
+      "to_value_uuid": "37764066-ee24-492e-be0e-d22b907f5e02",
+      "from_value": "Tim Cook",
+      "to_value": "John Ternus",
+      "time": "2026-09-01T00:00:00+00:00",
+      "conflict_id": 6,
+      "active": 1
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "episode": "E02",
+      "time": "2014-02-04T00:00:00+00:00",
+      "old_edge": "07abf98f-987b-41cc-9b5c-43c785975047",
+      "new_edge": "0e57841b-0f0f-46cf-a2b7-e348e9f61595",
+      "old_value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "new_value_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "old_value": "Steve Ballmer",
+      "new_value": "Satya Nadella",
+      "belief": 0.8885144917264524,
+      "threshold": 0.5,
+      "decision": "accept_new",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.40661370306649125,
+        "observed": 0.0,
+        "observed_years": 1.7631759069130732,
+        "blend_weight": 0.260702358060925,
+        "past_changes": 0.0,
+        "years_since_change": 1.7631759069130732,
+        "years_since_old_seen": 1.7631759069130732,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 0.0,
+          "years_fact": 1.7631759069130732,
+          "changes_pred": 0,
+          "years_pred": 0,
+          "years_since_change": 1.7631759069130732,
+          "years_since_old_seen": 1.7631759069130732
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 2.0330685153324564,
+          "past_changes": 0.0,
+          "time_since_change": 0.2540951772755603,
+          "time_since_old_seen": 0.7622855318266809
+        },
+        "z": 0.04944922443469757
+      },
+      "live": 1,
+      "recomputations": [
+        {
+          "episode": "E04",
+          "time": "2018-10-01T00:00:00+00:00",
+          "belief": 0.8885144917264524,
+          "decision": "accept_new",
+          "previous": "accept_new",
+          "inputs": {
+            "config": "E4",
+            "counting": "belief_stated",
+            "start_count": 0.0,
+            "weights": {
+              "w0": -3.0,
+              "w1": 5.0,
+              "w2": 0.5,
+              "w3": 0.25,
+              "w4": 0.75
+            },
+            "initial_mutability": 0.55,
+            "refined_mutability": 0.5450475367050047,
+            "observed": 0.5411889888839787,
+            "observed_years": 6.417522245037645,
+            "blend_weight": 0.5620766141118638,
+            "past_changes": 1.0,
+            "years_since_change": 6.417522245037645,
+            "years_since_old_seen": 6.417522245037645,
+            "history": {
+              "initial_mutability": 0.55,
+              "changes_fact": 1.0,
+              "years_fact": 6.417522245037645,
+              "changes_pred": 0,
+              "years_pred": 0,
+              "years_since_change": 6.417522245037645,
+              "years_since_old_seen": 6.417522245037645
+            },
+            "terms": {
+              "intercept": -3.0,
+              "mutability": 2.7252376835250236,
+              "past_changes": 0.34657359027997264,
+              "time_since_change": 0.500961268043074,
+              "time_since_old_seen": 1.5028838041292218
+            },
+            "z": 2.075656345977292
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "episode": "E07",
+      "time": "2015-08-10T00:00:00+00:00",
+      "old_edge": "11cb567b-5b49-4105-91e4-51c746b6d2c3",
+      "new_edge": "9d46a452-633b-438b-a71c-ca1f0eca8315",
+      "old_value_uuid": "85f029be-d57a-4f95-bc6d-0df34435e187",
+      "new_value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "old_value": "Larry Page",
+      "new_value": "Sundar Pichai",
+      "belief": 0.7848479002577882,
+      "threshold": 0.5,
+      "decision": "accept_new",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.5758310594580924,
+        "observed": 0.5994653141351172,
+        "observed_years": 5.464750171115674,
+        "blend_weight": 0.5222055072274183,
+        "past_changes": 0.0,
+        "years_since_change": 2.190280629705681,
+        "years_since_old_seen": 2.190280629705681,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 0.0,
+          "years_fact": 2.190280629705681,
+          "changes_pred": 1.0,
+          "years_pred": 3.274469541409993,
+          "years_since_change": 2.190280629705681,
+          "years_since_old_seen": 2.190280629705681
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 2.8791552972904624,
+          "past_changes": 0.0,
+          "time_since_change": 0.2900272211555104,
+          "time_since_old_seen": 0.8700816634665312
+        },
+        "z": 1.039264181912504
+      },
+      "live": 1,
+      "recomputations": [
+        {
+          "episode": "E20",
+          "time": "2022-06-01T00:00:00+00:00",
+          "belief": 0.7848479002577882,
+          "decision": "accept_new",
+          "previous": "accept_new",
+          "inputs": {
+            "config": "E4",
+            "counting": "belief_stated",
+            "start_count": 0.0,
+            "weights": {
+              "w0": -3.0,
+              "w1": 5.0,
+              "w2": 0.5,
+              "w3": 0.25,
+              "w4": 0.75
+            },
+            "initial_mutability": 0.55,
+            "refined_mutability": 0.36609618653899584,
+            "observed": 0.3405714609474805,
+            "observed_years": 36.024640657084184,
+            "blend_weight": 0.878122028129536,
+            "past_changes": 1.0,
+            "years_since_change": 8.999315537303216,
+            "years_since_old_seen": 6.809034907597536,
+            "history": {
+              "initial_mutability": 0.55,
+              "changes_fact": 1.0,
+              "years_fact": 8.999315537303216,
+              "changes_pred": 2.0,
+              "years_pred": 27.02532511978097,
+              "years_since_change": 8.999315537303216,
+              "years_since_old_seen": 6.809034907597536
+            },
+            "terms": {
+              "intercept": -3.0,
+              "mutability": 1.8304809326949791,
+              "past_changes": 0.34657359027997264,
+              "time_since_change": 0.5756291610954536,
+              "time_since_old_seen": 1.5414610386342524
+            },
+            "z": 1.2941447227046579
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "episode": "E10",
+      "time": "2023-11-17T00:00:00+00:00",
+      "old_edge": "35c36137-c216-4cf3-9964-b1f9b5c02bbb",
+      "new_edge": "78035183-97ec-4f36-8ea5-d042571a74c6",
+      "old_value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "new_value_uuid": "935f605e-1441-4d5e-aa36-58ef37fc3a15",
+      "old_value": "Sam Altman",
+      "new_value": "Mira Murati",
+      "belief": 0.37176350989757007,
+      "threshold": 0.5,
+      "decision": "keep_old",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.39143012426935864,
+        "observed": 0.35648102511981916,
+        "observed_years": 22.68583162217659,
+        "blend_weight": 0.8194022101906104,
+        "past_changes": 0.0,
+        "years_since_change": 0.6789869952087612,
+        "years_since_old_seen": 0.6789869952087612,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 0.0,
+          "years_fact": 0.6789869952087612,
+          "changes_pred": 2.0,
+          "years_pred": 22.00684462696783,
+          "years_since_change": 0.6789869952087612,
+          "years_since_old_seen": 0.6789869952087612
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 1.957150621346793,
+          "past_changes": 0.0,
+          "time_since_change": 0.12954765812694746,
+          "time_since_old_seen": 0.3886429743808424
+        },
+        "z": -0.5246587461454171
+      },
+      "live": 0,
+      "recomputations": []
+    },
+    {
+      "id": 4,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "episode": "E11",
+      "time": "2023-11-20T00:00:00+00:00",
+      "old_edge": "35c36137-c216-4cf3-9964-b1f9b5c02bbb",
+      "new_edge": "615ee6c2-6a69-4e9d-909c-6cfc686e4e50",
+      "old_value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "new_value_uuid": "30e8fbf8-73ed-4e13-b2e0-1da7fc76ae41",
+      "old_value": "Sam Altman",
+      "new_value": "Emmett Shear",
+      "belief": 0.6399714734696524,
+      "threshold": 0.5,
+      "decision": "accept_new",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.49541789970303235,
+        "observed": 0.4834009544749025,
+        "observed_years": 22.710472279260777,
+        "blend_weight": 0.8195628010374213,
+        "past_changes": 1.0,
+        "years_since_change": 0.6872005475701575,
+        "years_since_old_seen": 0.6872005475701575,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 1.0,
+          "years_fact": 0.6872005475701575,
+          "changes_pred": 2.0,
+          "years_pred": 22.02327173169062,
+          "years_since_change": 0.6872005475701575,
+          "years_since_old_seen": 0.6872005475701575
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 2.477089498515162,
+          "past_changes": 0.34657359027997264,
+          "time_since_change": 0.13076766868152276,
+          "time_since_old_seen": 0.39230300604456825
+        },
+        "z": 0.34673376352122554
+      },
+      "live": 0,
+      "recomputations": [
+        {
+          "episode": "E12",
+          "time": "2023-11-22T00:00:00+00:00",
+          "belief": 0.6399714734696524,
+          "decision": "accept_new",
+          "previous": "accept_new",
+          "inputs": {
+            "config": "E4",
+            "counting": "belief_stated",
+            "start_count": 0.0,
+            "weights": {
+              "w0": -3.0,
+              "w1": 5.0,
+              "w2": 0.5,
+              "w3": 0.25,
+              "w4": 0.75
+            },
+            "initial_mutability": 0.55,
+            "refined_mutability": 0.5788712951414084,
+            "observed": 0.5852230844140258,
+            "observed_years": 22.726899383983575,
+            "blend_weight": 0.8196697030289566,
+            "past_changes": 2.0,
+            "years_since_change": 0.6926762491444216,
+            "years_since_old_seen": 0.0,
+            "history": {
+              "initial_mutability": 0.55,
+              "changes_fact": 2.0,
+              "years_fact": 0.6926762491444216,
+              "changes_pred": 2.0,
+              "years_pred": 22.034223134839152,
+              "years_since_change": 0.6926762491444216,
+              "years_since_old_seen": 0.0
+            },
+            "terms": {
+              "intercept": -3.0,
+              "mutability": 2.8943564757070424,
+              "past_changes": 0.5493061443340549,
+              "time_since_change": 0.13157771394267917,
+              "time_since_old_seen": 0.0
+            },
+            "z": 0.5752403339837764
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "episode": "E12",
+      "time": "2023-11-22T00:00:00+00:00",
+      "old_edge": "615ee6c2-6a69-4e9d-909c-6cfc686e4e50",
+      "new_edge": "f8f2c941-fb90-4a2d-8858-94bb9cef4ab5",
+      "old_value_uuid": "30e8fbf8-73ed-4e13-b2e0-1da7fc76ae41",
+      "new_value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "old_value": "Emmett Shear",
+      "new_value": "Sam Altman",
+      "belief": 0.610430790548031,
+      "threshold": 0.5,
+      "decision": "accept_new",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.5788712951414084,
+        "observed": 0.5852230844140258,
+        "observed_years": 22.726899383983575,
+        "blend_weight": 0.8196697030289566,
+        "past_changes": 2.0,
+        "years_since_change": 0.0054757015742642025,
+        "years_since_old_seen": 0.0054757015742642025,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 2.0,
+          "years_fact": 0.6926762491444216,
+          "changes_pred": 2.0,
+          "years_pred": 22.034223134839152,
+          "years_since_change": 0.0054757015742642025,
+          "years_since_old_seen": 0.0054757015742642025
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 2.8943564757070424,
+          "past_changes": 0.5493061443340549,
+          "time_since_change": 0.0013651911057944556,
+          "time_since_old_seen": 0.004095573317383367
+        },
+        "z": 0.4491233844642751
+      },
+      "live": 1,
+      "recomputations": []
+    },
+    {
+      "id": 6,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "episode": "E15",
+      "time": "2026-09-01T00:00:00+00:00",
+      "old_edge": "c34d4d5e-fe89-40cf-a9bb-d16cccaddfdf",
+      "new_edge": "c39a9820-68f2-4826-b90e-fdb1d1881a2b",
+      "old_value_uuid": "11b6aa82-39dd-48cb-ad6d-f6ac15db255a",
+      "new_value_uuid": "37764066-ee24-492e-be0e-d22b907f5e02",
+      "old_value": "Tim Cook",
+      "new_value": "John Ternus",
+      "belief": 0.8607131435019855,
+      "threshold": 0.5,
+      "decision": "accept_new",
+      "inputs": {
+        "config": "E4",
+        "counting": "belief_stated",
+        "start_count": 0.0,
+        "weights": {
+          "w0": -3.0,
+          "w1": 5.0,
+          "w2": 0.5,
+          "w3": 0.25,
+          "w4": 0.75
+        },
+        "initial_mutability": 0.55,
+        "refined_mutability": 0.4651970507549413,
+        "observed": 0.4559949481964868,
+        "observed_years": 46.078028747433265,
+        "blend_weight": 0.9021105527638191,
+        "past_changes": 1.0,
+        "years_since_change": 15.02258726899384,
+        "years_since_old_seen": 5.960301163586585,
+        "history": {
+          "initial_mutability": 0.55,
+          "changes_fact": 1.0,
+          "years_fact": 15.02258726899384,
+          "changes_pred": 4.6104307905480315,
+          "years_pred": 31.055441478439427,
+          "years_since_change": 15.02258726899384,
+          "years_since_old_seen": 5.960301163586585
+        },
+        "terms": {
+          "intercept": -3.0,
+          "mutability": 2.3259852537747063,
+          "past_changes": 0.34657359027997264,
+          "time_since_change": 0.6934998577585428,
+          "time_since_old_seen": 1.4551670580303284
+        },
+        "z": 1.8212257598435502
+      },
+      "live": 1,
+      "recomputations": []
+    }
+  ],
+  "observations": [
+    {
+      "id": 1,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "07abf98f-987b-41cc-9b5c-43c785975047",
+      "value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "value_name": "Steve Ballmer",
+      "time": "2012-05-01T00:00:00+00:00",
+      "episode": "E01",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 2,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "0e57841b-0f0f-46cf-a2b7-e348e9f61595",
+      "value_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "value_name": "Satya Nadella",
+      "time": "2014-02-04T00:00:00+00:00",
+      "episode": "E02",
+      "kind": "conflict, accepted",
+      "stated_end": null
+    },
+    {
+      "id": 3,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "0cea4f49-9a37-4f4d-b3a0-09f033445681",
+      "value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "value_name": "Steve Ballmer",
+      "time": "2014-02-04T00:00:00+00:00",
+      "episode": "E02",
+      "kind": "past period",
+      "stated_end": "2014-02-04T00:00:00+00:00"
+    },
+    {
+      "id": 4,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "07abf98f-987b-41cc-9b5c-43c785975047",
+      "value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "value_name": "Steve Ballmer",
+      "time": "2014-02-04T00:00:00+00:00",
+      "episode": "E02",
+      "kind": "past period",
+      "stated_end": "2014-02-04T00:00:00+00:00"
+    },
+    {
+      "id": 5,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "0cea4f49-9a37-4f4d-b3a0-09f033445681",
+      "value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "value_name": "Steve Ballmer",
+      "time": "2016-06-01T00:00:00+00:00",
+      "episode": "E03",
+      "kind": "past period",
+      "stated_end": "2014-02-04T00:00:00+00:00"
+    },
+    {
+      "id": 6,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "d727d229-1494-4bc4-a7e0-1e5c1ff3ce54",
+      "value_uuid": "13d380b2-91a0-4d51-bc95-f20f66bfc579",
+      "value_name": "Satya Nadella",
+      "time": "2018-10-01T00:00:00+00:00",
+      "episode": "E04",
+      "kind": "support",
+      "stated_end": null
+    },
+    {
+      "id": 7,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "0cea4f49-9a37-4f4d-b3a0-09f033445681",
+      "value_uuid": "05e30db0-f329-4d32-9ccf-8e00470b36ba",
+      "value_name": "Steve Ballmer",
+      "time": "2015-03-01T00:00:00+00:00",
+      "episode": "E05",
+      "kind": "past period",
+      "stated_end": "2014-02-04T00:00:00+00:00"
+    },
+    {
+      "id": 8,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "11cb567b-5b49-4105-91e4-51c746b6d2c3",
+      "value_uuid": "85f029be-d57a-4f95-bc6d-0df34435e187",
+      "value_name": "Larry Page",
+      "time": "2013-06-01T00:00:00+00:00",
+      "episode": "E06",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 9,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "9d46a452-633b-438b-a71c-ca1f0eca8315",
+      "value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "value_name": "Sundar Pichai",
+      "time": "2015-08-10T00:00:00+00:00",
+      "episode": "E07",
+      "kind": "conflict, accepted",
+      "stated_end": null
+    },
+    {
+      "id": 10,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "241a34a8-2294-4cac-9106-33caf0b615f2",
+      "value_uuid": "85f029be-d57a-4f95-bc6d-0df34435e187",
+      "value_name": "Larry Page",
+      "time": "2015-08-10T00:00:00+00:00",
+      "episode": "E07",
+      "kind": "past period",
+      "stated_end": "2015-08-10T00:00:00+00:00"
+    },
+    {
+      "id": 11,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "11cb567b-5b49-4105-91e4-51c746b6d2c3",
+      "value_uuid": "85f029be-d57a-4f95-bc6d-0df34435e187",
+      "value_name": "Larry Page",
+      "time": "2015-08-10T00:00:00+00:00",
+      "episode": "E07",
+      "kind": "different value, no conflict flagged",
+      "stated_end": null
+    },
+    {
+      "id": 12,
+      "fact_id": "88da646f-7fb7-4acf-87b8-d2ffd80fe9a2|CEO_OF",
+      "edge_uuid": "95ce1590-5bbc-4a77-89ac-d205ccfe6bfa",
+      "value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "value_name": "Sundar Pichai",
+      "time": "2017-01-15T00:00:00+00:00",
+      "episode": "E08",
+      "kind": "different value, no conflict flagged",
+      "stated_end": null
+    },
+    {
+      "id": 13,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "35c36137-c216-4cf3-9964-b1f9b5c02bbb",
+      "value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "value_name": "Sam Altman",
+      "time": "2023-03-14T00:00:00+00:00",
+      "episode": "E09",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 14,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "9d50b79c-77b2-42ca-a137-f065982f967c",
+      "value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "value_name": "Sam Altman",
+      "time": "2023-11-17T00:00:00+00:00",
+      "episode": "E10",
+      "kind": "past period",
+      "stated_end": "2023-11-17T00:00:00+00:00"
+    },
+    {
+      "id": 15,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "78035183-97ec-4f36-8ea5-d042571a74c6",
+      "value_uuid": "935f605e-1441-4d5e-aa36-58ef37fc3a15",
+      "value_name": "Mira Murati",
+      "time": "2023-11-17T00:00:00+00:00",
+      "episode": "E10",
+      "kind": "conflict, not accepted",
+      "stated_end": null
+    },
+    {
+      "id": 16,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "615ee6c2-6a69-4e9d-909c-6cfc686e4e50",
+      "value_uuid": "30e8fbf8-73ed-4e13-b2e0-1da7fc76ae41",
+      "value_name": "Emmett Shear",
+      "time": "2023-11-20T00:00:00+00:00",
+      "episode": "E11",
+      "kind": "conflict, accepted",
+      "stated_end": null
+    },
+    {
+      "id": 17,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "cf73382c-853b-48f9-935a-b5da9ab39338",
+      "value_uuid": "935f605e-1441-4d5e-aa36-58ef37fc3a15",
+      "value_name": "Mira Murati",
+      "time": "2023-11-20T00:00:00+00:00",
+      "episode": "E11",
+      "kind": "past period",
+      "stated_end": "2023-11-20T00:00:00+00:00"
+    },
+    {
+      "id": 18,
+      "fact_id": "bb0037b3-2045-4de9-887f-6351eeba9a22|CEO_OF",
+      "edge_uuid": "f8f2c941-fb90-4a2d-8858-94bb9cef4ab5",
+      "value_uuid": "6b23c660-82f2-4e52-81e9-6ae93780541c",
+      "value_name": "Sam Altman",
+      "time": "2023-11-22T00:00:00+00:00",
+      "episode": "E12",
+      "kind": "different value, no conflict flagged",
+      "stated_end": null
+    },
+    {
+      "id": 19,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "c34d4d5e-fe89-40cf-a9bb-d16cccaddfdf",
+      "value_uuid": "11b6aa82-39dd-48cb-ad6d-f6ac15db255a",
+      "value_name": "Tim Cook",
+      "time": "2011-08-24T00:00:00+00:00",
+      "episode": "E13",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 20,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "356818fd-97a1-4d99-af43-5540f8f14e3d",
+      "value_uuid": "0dcfb5ce-2033-4bb1-b806-93d219f79f66",
+      "value_name": "Steve Jobs",
+      "time": "2011-08-24T00:00:00+00:00",
+      "episode": "E13",
+      "kind": "past period",
+      "stated_end": "2011-08-24T00:00:00+00:00"
+    },
+    {
+      "id": 21,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "1cafb1cc-8756-4cb8-8f0d-c2748b90d4f9",
+      "value_uuid": "11b6aa82-39dd-48cb-ad6d-f6ac15db255a",
+      "value_name": "Tim Cook",
+      "time": "2020-09-15T00:00:00+00:00",
+      "episode": "E14",
+      "kind": "support",
+      "stated_end": null
+    },
+    {
+      "id": 22,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "c39a9820-68f2-4826-b90e-fdb1d1881a2b",
+      "value_uuid": "37764066-ee24-492e-be0e-d22b907f5e02",
+      "value_name": "John Ternus",
+      "time": "2026-09-01T00:00:00+00:00",
+      "episode": "E15",
+      "kind": "conflict, accepted",
+      "stated_end": null
+    },
+    {
+      "id": 23,
+      "fact_id": "b3aaa681-b3ea-4eec-8923-c82dac05c185|CEO_OF",
+      "edge_uuid": "a457fa78-b503-43c7-9f3b-e360caecaa6c",
+      "value_uuid": "11b6aa82-39dd-48cb-ad6d-f6ac15db255a",
+      "value_name": "Tim Cook",
+      "time": "2026-09-01T00:00:00+00:00",
+      "episode": "E15",
+      "kind": "past period",
+      "stated_end": "2026-09-01T00:00:00+00:00"
+    },
+    {
+      "id": 24,
+      "fact_id": "0fd363e0-d8e7-4c77-99a7-05d58fd6350f|CEO_OF",
+      "edge_uuid": "ab5ad632-f541-4c73-b9ec-7f3bb757082b",
+      "value_uuid": "833a5ed4-fcea-4caf-82ba-21e2721b309f",
+      "value_name": "Elon Musk",
+      "time": "2019-05-01T00:00:00+00:00",
+      "episode": "E16",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 25,
+      "fact_id": "d0bb186f-2c7b-4458-9ef2-b0cbafadc73f|CEO_OF",
+      "edge_uuid": "ae1f33af-fbeb-4503-a331-38cbd86c6251",
+      "value_uuid": "833a5ed4-fcea-4caf-82ba-21e2721b309f",
+      "value_name": "Elon Musk",
+      "time": "2019-05-01T00:00:00+00:00",
+      "episode": "E16",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 26,
+      "fact_id": "d0bb186f-2c7b-4458-9ef2-b0cbafadc73f|CEO_OF",
+      "edge_uuid": "ae1f33af-fbeb-4503-a331-38cbd86c6251",
+      "value_uuid": "833a5ed4-fcea-4caf-82ba-21e2721b309f",
+      "value_name": "Elon Musk",
+      "time": "2021-01-10T00:00:00+00:00",
+      "episode": "E17",
+      "kind": "support",
+      "stated_end": null
+    },
+    {
+      "id": 27,
+      "fact_id": "13d380b2-91a0-4d51-bc95-f20f66bfc579|BORN_IN",
+      "edge_uuid": "4f6630a6-4a20-4efb-88d0-9a7dc5b1827a",
+      "value_uuid": "400fc352-36d0-4f96-b8e8-2b70f3f37f0e",
+      "value_name": "Hyderabad",
+      "time": "2014-02-05T00:00:00+00:00",
+      "episode": "E18",
+      "kind": "first value",
+      "stated_end": null
+    },
+    {
+      "id": 28,
+      "fact_id": "13d380b2-91a0-4d51-bc95-f20f66bfc579|BORN_IN",
+      "edge_uuid": "4f6630a6-4a20-4efb-88d0-9a7dc5b1827a",
+      "value_uuid": "400fc352-36d0-4f96-b8e8-2b70f3f37f0e",
+      "value_name": "Hyderabad",
+      "time": "2020-01-01T00:00:00+00:00",
+      "episode": "E19",
+      "kind": "support",
+      "stated_end": null
+    },
+    {
+      "id": 29,
+      "fact_id": "80430ff8-17b6-4854-a51f-ec571f601db6|CEO_OF",
+      "edge_uuid": "9d46a452-633b-438b-a71c-ca1f0eca8315",
+      "value_uuid": "62a982d1-df5a-4181-addd-9563b8b08c95",
+      "value_name": "Sundar Pichai",
+      "time": "2022-06-01T00:00:00+00:00",
+      "episode": "E20",
+      "kind": "support",
+      "stated_end": null
+    }
+  ]
+}

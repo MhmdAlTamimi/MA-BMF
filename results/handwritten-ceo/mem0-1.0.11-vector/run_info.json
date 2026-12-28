@@ -1,0 +1,31 @@
+{
+  "variant": {
+    "name": "mem0-1.0.11-vector",
+    "framework": "mem0",
+    "version": "1.0.11",
+    "kind": "baseline",
+    "python_env": ".venvs/mem0-1.0.11",
+    "options": {
+      "graph": false
+    },
+    "changes": [],
+    "deviations": [
+      "Same providers and date handling as mem0-2.2.1-default.",
+      "Default fact-extraction prompt is for personal facts about the user; on news-style text it is expected to extract little or nothing."
+    ]
+  },
+  "packages": {
+    "mem0ai": "1.0.11",
+    "neo4j": "6.4.1",
+    "qdrant-client": "1.20.1",
+    "sentence-transformers": "6.3.0"
+  },
+  "python": "3.11.9",
+  "started": "2026-12-13T21:50:19.338767+00:00",
+  "documents": 20,
+  "llm": {
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5",
+    "effort": "low"
+  }
+}

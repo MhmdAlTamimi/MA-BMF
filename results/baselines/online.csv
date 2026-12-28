@@ -1,0 +1,319 @@
+id,subject,case,latest,retain,wait,initial,novel,vote,rule,full
+TEST0001,Q213,first value,True,True,True,True,True,True,True,True
+TEST0002,Q211004,first value,True,True,True,True,True,True,True,True
+TEST0003,Q136724115,first value,True,True,True,True,True,True,True,True
+TEST0004,Q36,first value,True,True,True,True,True,True,True,True
+TEST0005,Q45,first value,True,True,True,True,True,True,True,True
+TEST0006,Q43,first value,True,True,True,True,True,True,True,True
+TEST0007,Q171367,first value,True,True,True,True,True,True,True,True
+TEST0008,Q224,first value,True,True,True,True,True,True,True,True
+TEST0009,Q672,first value,True,True,True,True,True,True,True,True
+TEST0010,Q1886920,first value,True,True,True,True,True,True,True,True
+TEST0011,Q811,first value,True,True,True,True,True,True,True,True
+TEST0012,Q408,first value,True,True,True,True,True,True,True,True
+TEST0013,Q1050,first value,True,True,True,True,True,True,True,True
+TEST0014,Q213,confirmation,True,True,True,True,True,True,True,True
+TEST0015,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0016,Q213,confirmation,True,True,True,True,True,True,True,True
+TEST0017,Q811,confirmation,True,True,True,True,True,True,True,True
+TEST0018,Q811,confirmation,True,True,True,True,True,True,True,True
+TEST0019,Q213,confirmation,True,True,True,True,True,True,True,True
+TEST0020,Q45,confirmation,True,True,True,True,True,True,True,True
+TEST0021,Q45,confirmation,True,True,True,True,True,True,True,True
+TEST0022,Q811,confirmation,True,True,True,True,True,True,True,True
+TEST0023,Q811,genuine change,True,False,False,True,True,False,False,False
+TEST0024,Q911132,first value,True,True,True,True,True,True,True,True
+TEST0025,Q1020844,first value,True,True,True,True,True,True,True,True
+TEST0026,Q811,outdated restatement,False,False,False,True,True,False,False,False
+TEST0027,Q1386924,first value,True,True,True,True,True,True,True,True
+TEST0028,Q213,genuine change,True,False,True,True,True,False,True,True
+TEST0029,Q1886920,confirmation,True,True,True,True,True,True,True,True
+TEST0030,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0031,Q811,confirmation,True,False,True,True,True,True,False,True
+TEST0032,Q1886920,genuine change,True,False,True,True,True,False,True,True
+TEST0033,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0034,Q713909,first value,True,True,True,True,True,True,True,True
+TEST0035,Q811,confirmation,True,False,True,True,True,True,True,True
+TEST0036,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0037,Q155880,first value,True,True,True,True,True,True,True,True
+TEST0038,Q811,confirmation,True,False,True,True,True,True,True,True
+TEST0039,Q1886920,outdated restatement,False,False,True,True,True,False,True,True
+TEST0040,Q213,genuine change,True,False,True,True,True,False,True,True
+TEST0041,Q408,confirmation,True,True,True,True,True,True,True,True
+TEST0042,Q911132,confirmation,True,True,True,True,True,True,True,True
+TEST0043,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0044,Q213,confirmation,True,False,True,True,True,True,True,True
+TEST0045,Q213,genuine change,True,False,False,False,True,False,False,False
+TEST0046,Q19664798,first value,True,True,True,True,True,True,True,True
+TEST0047,Q43,confirmation,True,True,True,True,True,True,True,True
+TEST0048,Q713909,confirmation,True,True,True,True,True,True,True,True
+TEST0049,Q43,confirmation,True,True,True,True,True,True,True,True
+TEST0050,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0051,Q224,confirmation,True,True,True,True,True,True,True,True
+TEST0052,Q356647,first value,True,True,True,True,True,True,True,True
+TEST0053,Q1886920,confirmation,True,False,True,True,True,True,True,True
+TEST0054,Q43,confirmation,True,True,True,True,True,True,True,True
+TEST0055,Q213,genuine change,True,False,True,True,True,False,True,True
+TEST0056,Q45,confirmation,True,True,True,True,True,True,True,True
+TEST0057,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0058,Q548786,first value,True,True,True,True,True,True,True,True
+TEST0059,Q695,first value,True,True,True,True,True,True,True,True
+TEST0060,Q408,wrong value,False,True,False,True,False,True,True,True
+TEST0061,Q136724115,confirmation,True,True,True,True,True,True,True,True
+TEST0062,Q811,genuine change,True,False,True,True,True,False,True,True
+TEST0063,Q1050,confirmation,True,True,True,True,True,True,True,True
+TEST0064,Q45,confirmation,True,True,True,True,True,True,True,True
+TEST0065,Q811,confirmation,True,False,True,True,True,True,True,True
+TEST0066,Q811,outdated restatement,False,False,True,True,True,True,True,True
+TEST0067,Q1020844,confirmation,True,True,True,True,True,True,True,True
+TEST0068,Q1044,first value,True,True,True,True,True,True,True,True
+TEST0069,Q811,wrong value,False,False,True,False,False,True,False,False
+TEST0070,Q1246,first value,True,True,True,True,True,True,True,True
+TEST0071,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0072,Q1020844,genuine change,True,False,True,True,True,False,False,True
+TEST0073,Q136724115,confirmation,True,True,True,True,True,True,True,True
+TEST0074,Q1886920,genuine change,True,False,True,True,True,False,True,True
+TEST0075,Q213,genuine change,True,False,True,True,True,False,True,True
+TEST0076,Q213,confirmation,True,False,True,True,True,True,True,True
+TEST0077,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0078,Q1020844,wrong value,False,False,True,False,False,False,False,False
+TEST0079,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0080,Q861042,first value,True,True,True,True,True,True,True,True
+TEST0081,Q224,genuine change,True,False,True,True,True,False,True,True
+TEST0082,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0083,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0084,Q1886920,genuine change,True,False,False,True,True,False,True,True
+TEST0085,Q213,confirmation,True,False,True,True,True,True,True,True
+TEST0086,Q213,genuine change,True,False,False,True,True,False,True,True
+TEST0087,Q695,wrong value,False,True,False,True,False,True,True,True
+TEST0088,Q849823,first value,True,True,True,True,True,True,True,True
+TEST0089,Q1020844,outdated restatement,False,False,False,False,False,False,False,False
+TEST0090,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0091,Q1246,genuine change,True,False,True,True,True,False,True,True
+TEST0092,Q1044,confirmation,True,True,True,True,True,True,True,True
+TEST0093,Q1246,genuine change,True,False,False,False,True,False,False,False
+TEST0094,Q1020844,confirmation,True,False,False,True,False,False,True,True
+TEST0095,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0096,Q43,confirmation,True,True,True,True,True,True,True,True
+TEST0097,Q695,confirmation,True,True,False,True,False,True,True,True
+TEST0098,Q1886920,outdated restatement,False,False,False,False,True,False,True,False
+TEST0099,Q224,outdated restatement,False,False,False,True,True,False,True,True
+TEST0100,Q114856386,first value,True,True,True,True,True,True,True,True
+TEST0101,Q136724115,confirmation,True,True,True,True,True,True,True,True
+TEST0102,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0103,Q1020844,confirmation,True,False,True,True,False,True,True,True
+TEST0104,Q213,outdated restatement,False,False,False,False,True,False,False,False
+TEST0105,Q861042,confirmation,True,True,True,True,True,True,True,True
+TEST0106,Q811,confirmation,True,False,True,True,False,True,True,True
+TEST0107,Q695,confirmation,True,True,True,True,False,True,True,True
+TEST0108,Q139323566,first value,True,True,True,True,True,True,True,True
+TEST0109,Q213,confirmation,True,False,True,False,True,True,False,True
+TEST0110,Q45,confirmation,True,True,True,True,True,True,True,True
+TEST0111,Q155880,wrong value,False,True,False,True,False,True,True,True
+TEST0112,Q213,genuine change,True,False,False,False,True,False,True,True
+TEST0113,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0114,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0115,Q136724115,confirmation,True,True,True,True,True,True,True,True
+TEST0116,Q1020844,confirmation,True,False,True,True,False,True,True,True
+TEST0117,Q213,wrong value,False,False,False,False,False,False,False,False
+TEST0118,Q1044,confirmation,True,True,True,True,True,True,True,True
+TEST0119,Q1886920,genuine change,True,False,True,True,True,False,True,True
+TEST0120,Q1050,confirmation,True,True,True,True,True,True,True,True
+TEST0121,Q213,genuine change,True,False,False,False,True,False,True,True
+TEST0122,Q811,confirmation,True,False,True,True,False,True,True,True
+TEST0123,Q54622143,first value,True,True,True,True,True,True,True,True
+TEST0124,Q672,confirmation,True,True,True,True,True,True,True,True
+TEST0125,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0126,Q19664798,confirmation,True,True,True,True,True,True,True,True
+TEST0127,Q1411292,first value,True,True,True,True,True,True,True,True
+TEST0128,Q213,wrong value,False,False,False,False,False,False,False,False
+TEST0129,Q224,confirmation,True,False,True,True,True,True,True,True
+TEST0130,Q1246,confirmation,True,False,True,True,True,True,True,True
+TEST0131,Q1044,confirmation,True,True,True,True,True,True,True,True
+TEST0132,Q43,confirmation,True,True,True,True,True,True,True,True
+TEST0133,Q32777,first value,True,True,True,True,True,True,True,True
+TEST0134,Q224,genuine change,True,False,False,True,True,False,False,False
+TEST0135,Q54622143,confirmation,True,True,True,True,True,True,True,True
+TEST0136,Q213,outdated restatement,False,False,False,False,False,False,False,False
+TEST0137,Q1020844,genuine change,True,False,True,True,True,False,True,True
+TEST0138,Q213,confirmation,True,False,False,False,False,False,False,False
+TEST0139,Q158205,first value,True,True,True,True,True,True,True,True
+TEST0140,Q1386924,confirmation,True,True,True,True,True,True,True,True
+TEST0141,Q861042,confirmation,True,True,True,True,True,True,True,True
+TEST0142,Q139323566,confirmation,True,True,True,True,True,True,True,True
+TEST0143,Q158205,confirmation,True,True,True,True,True,True,True,True
+TEST0144,Q224,confirmation,True,False,False,True,True,True,True,True
+TEST0145,Q1246,confirmation,True,False,True,True,True,True,True,True
+TEST0146,Q158205,confirmation,True,True,True,True,True,True,True,True
+TEST0147,Q1886920,confirmation,True,False,True,True,True,True,True,True
+TEST0148,Q1246,genuine change,True,False,False,False,True,False,False,False
+TEST0149,Q6118035,first value,True,True,True,True,True,True,True,True
+TEST0150,Q1246,outdated restatement,False,False,False,False,True,False,False,False
+TEST0151,Q155880,confirmation,True,True,True,True,False,True,True,True
+TEST0152,Q1411292,confirmation,True,True,True,True,True,True,True,True
+TEST0153,Q10819807,first value,True,True,True,True,True,True,True,True
+TEST0154,Q32777,confirmation,True,True,True,True,True,True,True,True
+TEST0155,Q695,confirmation,True,True,True,True,False,True,True,True
+TEST0156,Q43,wrong value,False,True,False,True,False,True,True,True
+TEST0157,Q861042,confirmation,True,True,True,True,True,True,True,True
+TEST0158,Q54622143,wrong value,False,True,False,False,False,True,False,False
+TEST0159,Q1044,confirmation,True,True,True,True,True,True,True,True
+TEST0160,Q139323566,confirmation,True,True,True,True,True,True,True,True
+TEST0161,Q43,confirmation,True,True,False,True,False,True,True,True
+TEST0162,Q695,confirmation,True,True,True,True,False,True,True,True
+TEST0163,Q158205,confirmation,True,True,True,True,True,True,True,True
+TEST0164,Q213,wrong value,False,False,False,False,False,False,False,False
+TEST0165,Q262,first value,True,True,True,True,True,True,True,True
+TEST0166,Q262,genuine change,True,False,False,False,True,False,False,False
+TEST0167,Q158205,confirmation,True,True,True,True,True,True,True,True
+TEST0168,Q849823,confirmation,True,True,True,True,True,True,True,True
+TEST0169,Q223416,first value,True,True,True,True,True,True,True,True
+TEST0170,Q213,genuine change,True,False,False,False,True,False,True,True
+TEST0171,Q223416,genuine change,True,False,False,False,True,False,False,False
+TEST0172,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0173,Q61052268,first value,True,True,True,True,True,True,True,True
+TEST0174,Q30254324,first value,True,True,True,True,True,True,True,True
+TEST0175,Q811,confirmation,True,False,True,True,False,True,True,True
+TEST0176,Q1044,genuine change,True,False,True,True,True,False,False,True
+TEST0177,Q861042,confirmation,True,True,True,True,True,True,True,True
+TEST0178,Q672,wrong value,False,True,False,False,False,True,False,False
+TEST0179,Q136724115,confirmation,True,True,True,True,True,True,True,True
+TEST0180,Q193675,first value,True,True,True,True,True,True,True,True
+TEST0181,Q1886920,genuine change,True,False,True,True,True,False,True,True
+TEST0182,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0183,Q1246,confirmation,True,False,True,True,True,True,True,True
+TEST0184,Q1044,outdated restatement,False,False,True,True,True,False,False,True
+TEST0185,Q187528,first value,True,True,True,True,True,True,True,True
+TEST0186,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0187,Q114856386,confirmation,True,True,True,True,True,True,True,True
+TEST0188,Q811,confirmation,True,False,True,True,False,True,True,True
+TEST0189,Q1050,confirmation,True,True,True,True,True,True,True,True
+TEST0190,Q262,genuine change,True,False,False,True,True,False,True,True
+TEST0191,Q6118035,confirmation,True,True,True,True,True,True,True,True
+TEST0192,Q1130282,first value,True,True,True,True,True,True,True,True
+TEST0193,Q1246,confirmation,True,False,True,True,True,True,True,True
+TEST0194,Q262,outdated restatement,False,False,False,True,True,False,False,False
+TEST0195,Q271753,first value,True,True,True,True,True,True,True,True
+TEST0196,Q158205,genuine change,True,False,True,True,True,False,True,True
+TEST0197,Q672,confirmation,True,True,False,False,False,True,False,False
+TEST0198,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0199,Q271753,genuine change,True,False,False,False,True,False,True,True
+TEST0200,Q187528,genuine change,True,False,False,True,True,False,True,True
+TEST0201,Q695,confirmation,True,True,True,True,False,True,True,True
+TEST0202,Q135551098,first value,True,True,True,True,True,True,True,True
+TEST0203,Q262,genuine change,True,False,False,False,True,False,True,True
+TEST0204,Q271753,confirmation,True,False,False,False,True,True,True,True
+TEST0205,Q224,genuine change,True,False,True,True,True,False,True,True
+TEST0206,Q1130282,confirmation,True,True,True,True,True,True,True,True
+TEST0207,Q123577368,first value,True,True,True,True,True,True,True,True
+TEST0208,Q223416,outdated restatement,False,False,False,False,True,False,False,False
+TEST0209,Q6118035,confirmation,True,True,True,True,True,True,True,True
+TEST0210,Q1020844,confirmation,True,False,True,True,True,True,True,True
+TEST0211,Q861042,confirmation,True,True,True,True,True,True,True,True
+TEST0212,Q713909,wrong value,False,True,False,True,False,True,False,False
+TEST0213,Q187528,genuine change,True,False,False,True,True,False,True,True
+TEST0214,Q135551098,confirmation,True,True,True,True,True,True,True,True
+TEST0215,Q1050,confirmation,True,True,True,True,True,True,True,True
+TEST0216,Q1050,confirmation,True,True,True,True,True,True,True,True
+TEST0217,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0218,Q849823,wrong value,False,True,False,False,False,True,False,False
+TEST0219,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0220,Q811,confirmation,True,False,True,True,False,True,True,True
+TEST0221,Q1042,first value,True,True,True,True,True,True,True,True
+TEST0222,Q359273,first value,True,True,True,True,True,True,True,True
+TEST0223,Q57434,first value,True,True,True,True,True,True,True,True
+TEST0224,Q61052268,confirmation,True,True,True,True,True,True,True,True
+TEST0225,Q1246,genuine change,True,False,True,False,True,False,True,True
+TEST0226,Q152871,first value,True,True,True,True,True,True,True,True
+TEST0227,Q30254324,confirmation,True,True,True,True,True,True,True,True
+TEST0228,Q1020844,confirmation,True,False,True,True,True,True,True,True
+TEST0229,Q271753,wrong value,False,False,False,False,False,True,False,False
+TEST0230,Q1020844,genuine change,True,False,True,True,True,False,False,False
+TEST0231,Q262,genuine change,True,False,True,True,True,False,True,True
+TEST0232,Q849823,genuine change,True,False,False,True,True,False,True,True
+TEST0233,Q5060643,first value,True,True,True,True,True,True,True,True
+TEST0234,Q45,wrong value,False,True,False,True,False,True,True,True
+TEST0235,Q1411292,confirmation,True,True,True,True,True,True,True,True
+TEST0236,Q57434,wrong value,False,True,True,True,False,True,True,True
+TEST0237,Q1042,confirmation,True,True,True,True,True,True,True,True
+TEST0238,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0239,Q187528,confirmation,True,False,True,True,True,True,True,True
+TEST0240,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0241,Q223416,confirmation,True,False,True,True,True,True,True,True
+TEST0242,Q5060643,confirmation,True,True,True,True,True,True,True,True
+TEST0243,Q43,confirmation,True,True,True,True,False,True,True,True
+TEST0244,Q1044,confirmation,True,False,True,True,True,True,True,True
+TEST0245,Q213,genuine change,True,False,True,True,True,False,True,True
+TEST0246,Q158205,confirmation,True,False,True,True,True,True,True,True
+TEST0247,Q1246,outdated restatement,False,False,True,False,True,False,True,True
+TEST0248,Q187528,genuine change,True,False,False,True,True,False,True,True
+TEST0249,Q45,confirmation,True,True,False,True,False,True,True,True
+TEST0250,Q5060643,confirmation,True,True,True,True,True,True,True,True
+TEST0251,Q1386924,wrong value,False,True,False,False,False,True,False,False
+TEST0252,Q61052268,confirmation,True,True,True,True,True,True,True,True
+TEST0253,Q672,confirmation,True,True,True,True,False,True,False,False
+TEST0254,Q223416,confirmation,True,False,True,True,True,True,True,True
+TEST0255,Q359273,wrong value,False,True,True,False,False,True,False,False
+TEST0256,Q672,genuine change,True,False,False,False,True,False,True,True
+TEST0257,Q187528,genuine change,True,False,False,False,True,False,True,True
+TEST0258,Q187528,genuine change,True,False,False,False,True,False,False,True
+TEST0259,Q781,first value,True,True,True,True,True,True,True,True
+TEST0260,Q849823,outdated restatement,False,False,False,False,False,False,False,False
+TEST0261,Q849823,genuine change,True,False,False,False,True,False,True,False
+TEST0262,Q142350004,first value,True,True,True,True,True,True,True,True
+TEST0263,Q849823,genuine change,True,False,False,False,True,False,False,True
+TEST0264,Q271753,genuine change,True,False,True,True,True,False,True,True
+TEST0265,Q7056973,first value,True,True,True,True,True,True,True,True
+TEST0266,Q213,confirmation,True,False,True,True,True,True,True,True
+TEST0267,Q849823,genuine change,True,False,False,False,True,False,True,True
+TEST0268,Q140635796,first value,True,True,True,True,True,True,True,True
+TEST0269,Q7598725,first value,True,True,True,True,True,True,True,True
+TEST0270,Q781,confirmation,True,True,True,True,True,True,True,True
+TEST0271,Q43,confirmation,True,True,True,True,False,True,True,True
+TEST0272,Q459119,first value,True,True,True,True,True,True,True,True
+TEST0273,Q45,confirmation,True,True,True,True,False,True,True,True
+TEST0274,Q187528,outdated restatement,False,False,False,False,True,False,False,False
+TEST0275,Q45,confirmation,True,True,True,True,False,True,True,True
+TEST0276,Q1386924,confirmation,True,True,False,False,False,True,False,False
+TEST0277,Q28494249,first value,True,True,True,True,True,True,True,True
+TEST0278,Q262,genuine change,True,False,True,True,True,False,True,True
+TEST0279,Q1042,confirmation,True,True,True,True,True,True,True,True
+TEST0280,Q96397011,first value,True,True,True,True,True,True,True,True
+TEST0281,Q781,confirmation,True,True,True,True,True,True,True,True
+TEST0282,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0283,Q262,wrong value,False,False,True,True,False,False,False,False
+TEST0284,Q30254324,confirmation,True,True,True,True,True,True,True,True
+TEST0285,Q96397011,genuine change,True,False,False,False,True,False,True,True
+TEST0286,Q849823,genuine change,True,False,False,True,True,False,True,True
+TEST0287,Q695,confirmation,True,True,True,True,False,True,True,True
+TEST0288,Q408,confirmation,True,True,True,True,False,True,True,True
+TEST0289,Q1388907,first value,True,True,True,True,True,True,True,True
+TEST0290,Q61052268,confirmation,True,True,True,True,True,True,True,True
+TEST0291,Q271753,genuine change,True,False,False,True,True,False,True,True
+TEST0292,Q12760457,first value,True,True,True,True,True,True,True,True
+TEST0293,Q13031632,first value,True,True,True,True,True,True,True,True
+TEST0294,Q187528,genuine change,True,False,True,True,True,False,True,True
+TEST0295,Q5918089,first value,True,True,True,True,True,True,True,True
+TEST0296,Q672,outdated restatement,False,False,False,False,True,False,True,True
+TEST0297,Q1246,confirmation,True,False,True,True,True,True,True,True
+TEST0298,Q36,confirmation,True,True,True,True,True,True,True,True
+TEST0299,Q12760457,genuine change,True,False,False,False,True,False,True,True
+TEST0300,Q187528,outdated restatement,False,False,True,True,True,False,True,False
+TEST0301,Q187528,genuine change,True,False,False,False,True,False,True,True
+TEST0302,Q33026947,first value,True,True,True,True,True,True,True,True
+TEST0303,Q781,confirmation,True,True,True,True,True,True,True,True
+TEST0304,Q849823,confirmation,True,False,True,True,True,True,True,True
+TEST0305,Q28494249,confirmation,True,True,True,True,True,True,True,True
+TEST0306,Q96397011,genuine change,True,False,False,True,True,False,True,True
+TEST0307,Q213,confirmation,True,False,True,True,True,True,True,True
+TEST0308,Q262,genuine change,True,False,True,True,True,False,True,True
+TEST0309,Q262,confirmation,True,False,True,True,True,True,True,True
+TEST0310,Q262,outdated restatement,False,False,True,True,True,True,True,True
+TEST0311,Q849823,outdated restatement,False,False,True,False,True,True,True,True
+TEST0312,Q7598725,confirmation,True,True,True,True,True,True,True,True
+TEST0313,Q74408,first value,True,True,True,True,True,True,True,True
+TEST0314,Q359273,confirmation,True,True,True,True,False,True,True,True
+TEST0315,Q1042,genuine change,True,False,True,True,True,False,True,True
+TEST0316,Q211004,confirmation,True,True,True,True,True,True,True,True
+TEST0317,Q262,confirmation,True,False,True,True,True,True,True,True
+TEST0318,Q213,genuine change,True,False,True,True,False,False,False,False

@@ -1,0 +1,49 @@
+{
+  "variant": {
+    "name": "mabmf-graphiti-E4-W1-t0.50-start1",
+    "framework": "graphiti",
+    "version": "0.32.1",
+    "kind": "mabmf",
+    "python_env": ".venv",
+    "options": {
+      "edge_types": [
+        "CEO_OF",
+        "BORN_IN"
+      ],
+      "mabmf": {
+        "config": "E4",
+        "weights": "W1",
+        "threshold": 0.5,
+        "counting": "accepted",
+        "start_count": 1.0
+      },
+      "reuse_llm_cache_from": [
+        "graphiti-0.32.1-edgetypes",
+        "mabmf-graphiti-E4-W1-t0.50"
+      ]
+    },
+    "changes": [
+      "MA-BMF components 4-6 replace Graphiti's conflict rule for the declared facts (CEO_OF, BORN_IN); configuration E4 (full), weight set W1, threshold 0.5. Builds on graphiti-0.32.1-edgetypes.",
+      "Initial mutability is estimated from the kind of fact only (no entity name), so all facts of one kind share one estimate.",
+      "Past changes counted only when accepted, but the count starts at 1 for every kind of fact (smoothing). Comparison for the counting decision; expected side effect: unchanging facts (birthplace) look changeable."
+    ],
+    "deviations": [
+      "Same providers as graphiti-0.32.1-default. LLM replies recorded by earlier variants are reused for identical requests."
+    ]
+  },
+  "packages": {
+    "graphiti-core": "0.32.1",
+    "mem0ai": "2.2.1",
+    "neo4j": "6.4.1",
+    "qdrant-client": "1.20.1",
+    "sentence-transformers": "6.3.0"
+  },
+  "python": "3.11.9",
+  "started": "2026-12-14T00:45:10.939851+00:00",
+  "documents": 20,
+  "llm": {
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5",
+    "effort": "low"
+  }
+}

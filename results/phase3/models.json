@@ -1,0 +1,138 @@
+{
+  "time": {
+    "intercept": 1.0558469795377898,
+    "weights": {
+      "log_elapsed": -0.7244194588224167,
+      "log_mutability": 0.0,
+      "log_confirmation_gap": 0.0,
+      "turnover": 0.0,
+      "previous_value": 0.0,
+      "previous_recency": 0.0,
+      "repeat": 0.0,
+      "independent_repeat": 0.0,
+      "earlier_incumbent": 0.0,
+      "other_claim": 0.0,
+      "copied": 0.0,
+      "unknown_origin": 0.0
+    }
+  },
+  "time_M": {
+    "intercept": 2.830249548986075,
+    "weights": {
+      "log_elapsed": 0.064146104965938,
+      "log_mutability": 1.0278414906585838,
+      "log_confirmation_gap": 0.0,
+      "turnover": 0.0,
+      "previous_value": 0.0,
+      "previous_recency": 0.0,
+      "repeat": 0.0,
+      "independent_repeat": 0.0,
+      "earlier_incumbent": 0.0,
+      "other_claim": 0.0,
+      "copied": 0.0,
+      "unknown_origin": 0.0
+    }
+  },
+  "time_H": {
+    "intercept": -0.35707462505367454,
+    "weights": {
+      "log_elapsed": -0.4958308279698229,
+      "log_mutability": 0.0,
+      "log_confirmation_gap": 1.0671426715803978,
+      "turnover": 10.274047097038316,
+      "previous_value": -0.9603757928229452,
+      "previous_recency": -2.2650702211009195,
+      "repeat": 1.4905603965005514,
+      "independent_repeat": 3.9665906888598594,
+      "earlier_incumbent": -3.1158323214875345,
+      "other_claim": -1.5002195647907166,
+      "copied": -1.5119956843471152,
+      "unknown_origin": 0.0
+    }
+  },
+  "full": {
+    "intercept": 2.2653106060745865,
+    "weights": {
+      "log_elapsed": -0.07955772534142579,
+      "log_mutability": 0.911604905578499,
+      "log_confirmation_gap": 0.897017295631843,
+      "turnover": 2.9911932015807485,
+      "previous_value": -1.681432081437071,
+      "previous_recency": 0.18095941243908067,
+      "repeat": 1.4896212452856636,
+      "independent_repeat": 3.942026784053786,
+      "earlier_incumbent": -2.9345507195400677,
+      "other_claim": -1.8629753946730796,
+      "copied": -1.4902594338863004,
+      "unknown_origin": 0.0
+    }
+  },
+  "no_value": {
+    "intercept": 2.0728961370967447,
+    "weights": {
+      "log_elapsed": -0.07823309249012264,
+      "log_mutability": 0.8872580534565738,
+      "log_confirmation_gap": 0.9259856496863421,
+      "turnover": 2.1837290095973074,
+      "previous_value": 0.0,
+      "previous_recency": 0.0,
+      "repeat": 1.4774334797418007,
+      "independent_repeat": 3.9086617338307765,
+      "earlier_incumbent": -2.9847076325522326,
+      "other_claim": -1.6930312940571839,
+      "copied": -1.4770188015737644,
+      "unknown_origin": 0.0
+    }
+  },
+  "no_reports": {
+    "intercept": 2.3210544933603474,
+    "weights": {
+      "log_elapsed": -0.08973158454836123,
+      "log_mutability": 0.931318588930347,
+      "log_confirmation_gap": 0.9306299418527919,
+      "turnover": 3.118997053858552,
+      "previous_value": -1.5506708674820793,
+      "previous_recency": -0.04631794347727603,
+      "repeat": 0.0,
+      "independent_repeat": 0.0,
+      "earlier_incumbent": 0.0,
+      "other_claim": 0.0,
+      "copied": 0.0,
+      "unknown_origin": 0.0
+    }
+  },
+  "no_turnover": {
+    "intercept": 2.9086462795643877,
+    "weights": {
+      "log_elapsed": -0.16062094443371627,
+      "log_mutability": 1.010160959200533,
+      "log_confirmation_gap": 0.8775828324765179,
+      "turnover": 0.0,
+      "previous_value": -1.6928988734628392,
+      "previous_recency": 0.7073406889993117,
+      "repeat": 1.4949937614624011,
+      "independent_repeat": 3.95151733058415,
+      "earlier_incumbent": -2.9350835330805647,
+      "other_claim": -1.8255576853556412,
+      "copied": -1.4911818051638117,
+      "unknown_origin": 0.0
+    }
+  },
+  "no_past": {
+    "intercept": 2.742223582735732,
+    "weights": {
+      "log_elapsed": 0.06698694825686548,
+      "log_mutability": 1.0034954805538525,
+      "log_confirmation_gap": 0.0,
+      "turnover": 0.0,
+      "previous_value": 0.0,
+      "previous_recency": 0.0,
+      "repeat": 1.490186839232036,
+      "independent_repeat": 3.9276430396957642,
+      "earlier_incumbent": -3.0613325006428753,
+      "other_claim": -1.5121665177175723,
+      "copied": -1.4758668156197439,
+      "unknown_origin": 0.0
+    }
+  }
+}

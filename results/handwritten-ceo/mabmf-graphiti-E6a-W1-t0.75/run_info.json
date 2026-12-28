@@ -1,0 +1,46 @@
+{
+  "variant": {
+    "name": "mabmf-graphiti-E6a-W1-t0.75",
+    "framework": "graphiti",
+    "version": "0.32.1",
+    "kind": "mabmf",
+    "python_env": ".venv",
+    "options": {
+      "edge_types": [
+        "CEO_OF",
+        "BORN_IN"
+      ],
+      "mabmf": {
+        "config": "E6a",
+        "weights": "W1",
+        "threshold": 0.75,
+        "counting": "belief_stated"
+      },
+      "reuse_llm_cache_from": [
+        "graphiti-0.32.1-edgetypes",
+        "mabmf-graphiti-E4-W1-t0.50"
+      ]
+    },
+    "changes": [
+      "As mabmf-graphiti-E4-W1-t0.50, but configuration E6a (Full MABMF without time since the last change) and threshold 0.75."
+    ],
+    "deviations": [
+      "LLM replies recorded by earlier variants are reused for identical requests."
+    ]
+  },
+  "packages": {
+    "graphiti-core": "0.32.1",
+    "mem0ai": "2.2.1",
+    "neo4j": "6.4.1",
+    "qdrant-client": "1.20.1",
+    "sentence-transformers": "6.3.0"
+  },
+  "python": "3.11.9",
+  "started": "2026-12-14T00:59:02.588360+00:00",
+  "documents": 20,
+  "llm": {
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5",
+    "effort": "low"
+  }
+}

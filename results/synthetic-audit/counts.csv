@@ -1,0 +1,16 @@
+entities,90000
+opportunities,2700000
+transitions,108172
+hidden_transitions,48789
+observed,1485247
+earlier,966867
+copies,289849
+correct_final,1366627
+stale_final,13344
+invented_final,105276
+matches,1293577
+conflicts,191670
+true_conflicts,75883
+stale_conflicts,10511
+invented_conflicts,105276
+false_matches,2833

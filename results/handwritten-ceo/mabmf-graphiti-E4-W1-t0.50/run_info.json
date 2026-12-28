@@ -1,0 +1,50 @@
+{
+  "variant": {
+    "name": "mabmf-graphiti-E4-W1-t0.50",
+    "framework": "graphiti",
+    "version": "0.32.1",
+    "kind": "mabmf",
+    "python_env": ".venv",
+    "options": {
+      "edge_types": [
+        "CEO_OF",
+        "BORN_IN"
+      ],
+      "mabmf": {
+        "config": "E4",
+        "weights": "W1",
+        "threshold": 0.5,
+        "counting": "belief_stated"
+      },
+      "reuse_llm_cache_from": [
+        "graphiti-0.32.1-edgetypes",
+        "_superseded/mabmf-E4-first-run-entity-prompt-accepted-count"
+      ]
+    },
+    "changes": [
+      "MA-BMF components 4-6 replace Graphiti's conflict rule for the declared facts (CEO_OF, BORN_IN); configuration E4 (full), weight set W1, threshold 0.5. Builds on graphiti-0.32.1-edgetypes.",
+      "Initial mutability is estimated from the kind of fact only (no entity name), so all facts of one kind share one estimate.",
+      "Past changes are counted as belief + stated: a change a document states (end date) counts 1, a conflict counts with its current belief whatever the decision; each value's period is counted once. For the fact being judged, conflicts away from its current value are left out."
+    ],
+    "deviations": [
+      "Same providers as graphiti-0.32.1-default. LLM replies recorded by graphiti-0.32.1-edgetypes are reused for identical requests, so differences come from conflict settling, not LLM variance."
+    ]
+  },
+  "packages": {
+    "graphiti-core": "0.32.1",
+    "mem0ai": "2.2.1",
+    "neo4j": "6.4.1",
+    "qdrant-client": "1.20.1",
+    "sentence-transformers": "6.3.0"
+  },
+  "python": "3.11.9",
+  "started": "2026-12-14T02:55:46.145817+00:00",
+  "documents": 20,
+  "stream": "E:\\MA-BMF\\experiments\\step1_base_framework\\stream.json",
+  "group": "step1",
+  "llm": {
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5",
+    "effort": "low"
+  }
+}

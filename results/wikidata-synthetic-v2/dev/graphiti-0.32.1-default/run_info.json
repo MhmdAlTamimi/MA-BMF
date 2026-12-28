@@ -1,0 +1,31 @@
+{
+  "variant": {
+    "name": "graphiti-0.32.1-default",
+    "framework": "graphiti",
+    "version": "0.32.1",
+    "kind": "baseline",
+    "python_env": ".venv",
+    "options": {},
+    "changes": [],
+    "deviations": [
+      "LLM is Claude via `claude -p`, embedder is local all-MiniLM-L6-v2, reranker disabled (not used during ingestion)."
+    ]
+  },
+  "packages": {
+    "graphiti-core": "0.32.1",
+    "mem0ai": "2.2.1",
+    "neo4j": "6.4.1",
+    "qdrant-client": "1.20.1",
+    "sentence-transformers": "6.3.0"
+  },
+  "python": "3.11.9",
+  "started": "2026-12-14T17:41:45.666289+00:00",
+  "documents": 317,
+  "stream": "E:\\MA-BMF\\data\\step2\\dev\\stream.json",
+  "group": "step2-dev-default",
+  "llm": {
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5",
+    "effort": "low"
+  }
+}

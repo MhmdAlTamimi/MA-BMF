@@ -1,0 +1,28 @@
+{
+  "benchmark": {
+    "documents": 352,
+    "slots": 18
+  },
+  "disclosures": 0,
+  "fixtures": {
+    "fingerprint_overlap": 0,
+    "identifier_overlap": 0,
+    "unique_fingerprints": [
+      20,
+      224
+    ]
+  },
+  "observations": 3051,
+  "panel_documents": {
+    "A": 344,
+    "B": 2389,
+    "C": 318
+  },
+  "panels": {
+    "A": 144,
+    "B": 144,
+    "C": 36
+  },
+  "slots": 228,
+  "status": "passed"
+}

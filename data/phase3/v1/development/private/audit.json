@@ -1,0 +1,2235 @@
+{
+  "by_family": {
+    "copy": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 72,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 36,
+        "incorrect": 36,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 276,
+        "opportunities": 0,
+        "original_assertions": 204,
+        "origins": 204,
+        "outdated": 36,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 276,
+        "transitions": 24,
+        "unknown_origin": 0,
+        "visible_copies": 72,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        1,
+        1.0,
+        753
+      ],
+      "initial_origin_volume": [
+        1,
+        3.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        0.0,
+        76
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        8
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 8,
+          "later_any": 20,
+          "probes": 24,
+          "same_episode": 20
+        },
+        "incorrect": {
+          "independent": 0,
+          "later_any": 12,
+          "probes": 12,
+          "same_episode": 12
+        },
+        "outdated": {
+          "independent": 0,
+          "later_any": 12,
+          "probes": 12,
+          "same_episode": 12
+        }
+      },
+      "skills": {}
+    },
+    "dependence": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 2,
+        "correction": 0,
+        "false_link": 1,
+        "historical": 0,
+        "histories": 6,
+        "incorrect": 14,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 25,
+        "opportunities": 0,
+        "original_assertions": 23,
+        "origins": 19,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 5,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 21,
+        "transitions": 1,
+        "unknown_origin": 5,
+        "visible_copies": 2,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        1,
+        30,
+        55
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        0,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0,
+        2
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 1,
+          "later_any": 1,
+          "probes": 1,
+          "same_episode": 1
+        },
+        "incorrect": {
+          "independent": 2,
+          "later_any": 5,
+          "probes": 5,
+          "same_episode": 5
+        }
+      },
+      "skills": {
+        "0.0": 2,
+        "1.0": 2
+      }
+    },
+    "dependent": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 228,
+        "correction": 56,
+        "false_link": 0,
+        "historical": 175,
+        "histories": 72,
+        "incorrect": 150,
+        "initial_errors": 11,
+        "late_opportunities": 19,
+        "missing_publication": 0,
+        "missing_reference": 147,
+        "multiple_candidates": 46,
+        "observations": 1429,
+        "opportunities": 1216,
+        "original_assertions": 1201,
+        "origins": 273,
+        "outdated": 146,
+        "returns": 77,
+        "shared_cause": 462,
+        "silent_opportunities": 227,
+        "silent_transitions": 39,
+        "sources": 278,
+        "transitions": 162,
+        "unknown_origin": 95,
+        "visible_copies": 133,
+        "without_true_report": 58
+      },
+      "gap_days": [
+        0,
+        21,
+        907
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        10,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        9,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 66,
+          "later_any": 91,
+          "probes": 104,
+          "same_episode": 83
+        },
+        "incorrect": {
+          "independent": 22,
+          "later_any": 57,
+          "probes": 68,
+          "same_episode": 45
+        },
+        "outdated": {
+          "independent": 23,
+          "later_any": 58,
+          "probes": 67,
+          "same_episode": 42
+        }
+      },
+      "skills": {
+        "0.45": 111,
+        "0.55": 107,
+        "0.75": 130,
+        "0.9": 492,
+        "0.95": 130
+      }
+    },
+    "independent": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 119,
+        "false_link": 0,
+        "historical": 112,
+        "histories": 108,
+        "incorrect": 178,
+        "initial_errors": 18,
+        "late_opportunities": 11,
+        "missing_publication": 0,
+        "missing_reference": 143,
+        "multiple_candidates": 51,
+        "observations": 1236,
+        "opportunities": 1227,
+        "original_assertions": 1236,
+        "origins": 536,
+        "outdated": 100,
+        "returns": 74,
+        "shared_cause": 0,
+        "silent_opportunities": 256,
+        "silent_transitions": 38,
+        "sources": 536,
+        "transitions": 175,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 66
+      },
+      "gap_days": [
+        0,
+        54.0,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        14.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        4.0,
+        499
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 67,
+          "later_any": 89,
+          "probes": 109,
+          "same_episode": 74
+        },
+        "incorrect": {
+          "independent": 35,
+          "later_any": 72,
+          "probes": 99,
+          "same_episode": 44
+        },
+        "outdated": {
+          "independent": 20,
+          "later_any": 42,
+          "probes": 62,
+          "same_episode": 21
+        }
+      },
+      "skills": {
+        "0.45": 119,
+        "0.55": 112,
+        "0.75": 120,
+        "0.9": 484,
+        "0.95": 125
+      }
+    },
+    "initial_error": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 5,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 6,
+        "incorrect": 7,
+        "initial_errors": 6,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 13,
+        "opportunities": 0,
+        "original_assertions": 13,
+        "origins": 12,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 12,
+        "transitions": 0,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        12,
+        32,
+        800
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        0,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0,
+        0
+      ],
+      "repeats": {
+        "incorrect": {
+          "independent": 0,
+          "later_any": 1,
+          "probes": 7,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "missingness": {
+      "counts": {
+        "ambiguous": 2,
+        "bounded": 1,
+        "copies": 0,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 6,
+        "incorrect": 3,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 1,
+        "missing_reference": 2,
+        "multiple_candidates": 0,
+        "observations": 10,
+        "opportunities": 0,
+        "original_assertions": 10,
+        "origins": 10,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 10,
+        "transitions": 0,
+        "unknown_origin": 1,
+        "visible_copies": 0,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        32,
+        32.0,
+        32
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        1,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0,
+        0
+      ],
+      "repeats": {
+        "incorrect": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 3,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "recurrence": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 6,
+        "incorrect": 7,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 3,
+        "observations": 22,
+        "opportunities": 0,
+        "original_assertions": 22,
+        "origins": 22,
+        "outdated": 1,
+        "returns": 2,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 22,
+        "transitions": 8,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 1
+      },
+      "gap_days": [
+        0,
+        32.0,
+        58
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        0.0,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        0
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 1,
+          "later_any": 1,
+          "probes": 7,
+          "same_episode": 1
+        },
+        "incorrect": {
+          "independent": 3,
+          "later_any": 3,
+          "probes": 4,
+          "same_episode": 3
+        },
+        "outdated": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 1,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "shared": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 36,
+        "incorrect": 36,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 276,
+        "opportunities": 0,
+        "original_assertions": 276,
+        "origins": 276,
+        "outdated": 36,
+        "returns": 0,
+        "shared_cause": 108,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 276,
+        "transitions": 24,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        1,
+        1.0,
+        650
+      ],
+      "initial_origin_volume": [
+        1,
+        3.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        0.0,
+        10
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        0
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 8,
+          "later_any": 20,
+          "probes": 24,
+          "same_episode": 20
+        },
+        "incorrect": {
+          "independent": 0,
+          "later_any": 12,
+          "probes": 12,
+          "same_episode": 12
+        },
+        "outdated": {
+          "independent": 0,
+          "later_any": 12,
+          "probes": 12,
+          "same_episode": 12
+        }
+      },
+      "skills": {}
+    },
+    "single": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 36,
+        "incorrect": 12,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 204,
+        "opportunities": 0,
+        "original_assertions": 204,
+        "origins": 204,
+        "outdated": 12,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 204,
+        "transitions": 24,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        1,
+        1.0,
+        775
+      ],
+      "initial_origin_volume": [
+        1,
+        3.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        0.0,
+        79
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        0
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 8,
+          "later_any": 8,
+          "probes": 24,
+          "same_episode": 8
+        },
+        "incorrect": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 12,
+          "same_episode": 0
+        },
+        "outdated": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 12,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "time": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 4,
+        "copies": 0,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 3,
+        "histories": 6,
+        "incorrect": 2,
+        "initial_errors": 2,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 1,
+        "observations": 14,
+        "opportunities": 0,
+        "original_assertions": 14,
+        "origins": 12,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 1,
+        "sources": 12,
+        "transitions": 5,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 3
+      },
+      "gap_days": [
+        5,
+        35.0,
+        140
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        0.5,
+        108
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        80
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 2,
+          "same_episode": 0
+        },
+        "incorrect": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 2,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "volume": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 111,
+        "copies": 2,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 6,
+        "incorrect": 6,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 234,
+        "opportunities": 0,
+        "original_assertions": 232,
+        "origins": 232,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 234,
+        "transitions": 3,
+        "unknown_origin": 0,
+        "visible_copies": 2,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        0,
+        0.0,
+        799
+      ],
+      "initial_origin_volume": [
+        1,
+        10.0,
+        100
+      ],
+      "lag_days": [
+        0,
+        1.0,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        1
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 2,
+          "later_any": 3,
+          "probes": 3,
+          "same_episode": 3
+        },
+        "incorrect": {
+          "independent": 2,
+          "later_any": 3,
+          "probes": 3,
+          "same_episode": 3
+        }
+      },
+      "skills": {}
+    }
+  },
+  "by_panel": {
+    "A": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 72,
+        "correction": 0,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 144,
+        "incorrect": 120,
+        "initial_errors": 0,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 1032,
+        "opportunities": 0,
+        "original_assertions": 960,
+        "origins": 960,
+        "outdated": 120,
+        "returns": 0,
+        "shared_cause": 108,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 1032,
+        "transitions": 96,
+        "unknown_origin": 0,
+        "visible_copies": 72,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        1,
+        1.0,
+        775
+      ],
+      "initial_origin_volume": [
+        1,
+        3.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        0.0,
+        79
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        8
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 44,
+          "later_any": 68,
+          "probes": 96,
+          "same_episode": 68
+        },
+        "incorrect": {
+          "independent": 12,
+          "later_any": 36,
+          "probes": 48,
+          "same_episode": 36
+        },
+        "outdated": {
+          "independent": 12,
+          "later_any": 36,
+          "probes": 48,
+          "same_episode": 36
+        }
+      },
+      "skills": {}
+    },
+    "B": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 228,
+        "correction": 175,
+        "false_link": 0,
+        "historical": 287,
+        "histories": 144,
+        "incorrect": 292,
+        "initial_errors": 29,
+        "late_opportunities": 30,
+        "missing_publication": 0,
+        "missing_reference": 290,
+        "multiple_candidates": 97,
+        "observations": 2389,
+        "opportunities": 2443,
+        "original_assertions": 2161,
+        "origins": 533,
+        "outdated": 210,
+        "returns": 151,
+        "shared_cause": 462,
+        "silent_opportunities": 483,
+        "silent_transitions": 77,
+        "sources": 538,
+        "transitions": 313,
+        "unknown_origin": 95,
+        "visible_copies": 133,
+        "without_true_report": 124
+      },
+      "gap_days": [
+        0,
+        41,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        15,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 113,
+          "later_any": 160,
+          "probes": 189,
+          "same_episode": 137
+        },
+        "incorrect": {
+          "independent": 45,
+          "later_any": 117,
+          "probes": 155,
+          "same_episode": 77
+        },
+        "outdated": {
+          "independent": 31,
+          "later_any": 88,
+          "probes": 117,
+          "same_episode": 51
+        }
+      },
+      "skills": {
+        "0.45": 230,
+        "0.55": 219,
+        "0.75": 250,
+        "0.9": 976,
+        "0.95": 255
+      }
+    },
+    "C": {
+      "counts": {
+        "ambiguous": 2,
+        "bounded": 116,
+        "copies": 4,
+        "correction": 5,
+        "false_link": 1,
+        "historical": 3,
+        "histories": 36,
+        "incorrect": 39,
+        "initial_errors": 8,
+        "late_opportunities": 0,
+        "missing_publication": 1,
+        "missing_reference": 2,
+        "multiple_candidates": 4,
+        "observations": 318,
+        "opportunities": 0,
+        "original_assertions": 314,
+        "origins": 307,
+        "outdated": 1,
+        "returns": 2,
+        "shared_cause": 5,
+        "silent_opportunities": 0,
+        "silent_transitions": 1,
+        "sources": 311,
+        "transitions": 17,
+        "unknown_origin": 6,
+        "visible_copies": 4,
+        "without_true_report": 4
+      },
+      "gap_days": [
+        0,
+        0.0,
+        800
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        100
+      ],
+      "lag_days": [
+        0,
+        1,
+        108
+      ],
+      "reference_to_publication_days": [
+        0,
+        0,
+        80
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 4,
+          "later_any": 5,
+          "probes": 13,
+          "same_episode": 5
+        },
+        "incorrect": {
+          "independent": 7,
+          "later_any": 12,
+          "probes": 24,
+          "same_episode": 11
+        },
+        "outdated": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 1,
+          "same_episode": 0
+        }
+      },
+      "skills": {
+        "0.0": 2,
+        "1.0": 2
+      }
+    }
+  },
+  "by_predicate": {
+    "P169": {
+      "counts": {
+        "ambiguous": 2,
+        "bounded": 116,
+        "copies": 59,
+        "correction": 36,
+        "false_link": 1,
+        "historical": 59,
+        "histories": 82,
+        "incorrect": 119,
+        "initial_errors": 11,
+        "late_opportunities": 7,
+        "missing_publication": 1,
+        "missing_reference": 57,
+        "multiple_candidates": 21,
+        "observations": 918,
+        "opportunities": 433,
+        "original_assertions": 859,
+        "origins": 557,
+        "outdated": 55,
+        "returns": 21,
+        "shared_cause": 97,
+        "silent_opportunities": 79,
+        "silent_transitions": 10,
+        "sources": 574,
+        "transitions": 73,
+        "unknown_origin": 18,
+        "visible_copies": 47,
+        "without_true_report": 16
+      },
+      "gap_days": [
+        0,
+        4.0,
+        800
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        100
+      ],
+      "lag_days": [
+        0,
+        1,
+        108
+      ],
+      "reference_to_publication_days": [
+        0,
+        0,
+        501
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 26,
+          "later_any": 40,
+          "probes": 57,
+          "same_episode": 36
+        },
+        "incorrect": {
+          "independent": 21,
+          "later_any": 40,
+          "probes": 59,
+          "same_episode": 34
+        },
+        "outdated": {
+          "independent": 8,
+          "later_any": 19,
+          "probes": 28,
+          "same_episode": 15
+        }
+      },
+      "skills": {
+        "0.0": 2,
+        "0.45": 49,
+        "0.55": 31,
+        "0.75": 38,
+        "0.9": 176,
+        "0.95": 53,
+        "1.0": 2
+      }
+    },
+    "P19": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 0,
+        "correction": 2,
+        "false_link": 0,
+        "historical": 0,
+        "histories": 2,
+        "incorrect": 2,
+        "initial_errors": 2,
+        "late_opportunities": 0,
+        "missing_publication": 0,
+        "missing_reference": 0,
+        "multiple_candidates": 0,
+        "observations": 4,
+        "opportunities": 0,
+        "original_assertions": 4,
+        "origins": 4,
+        "outdated": 0,
+        "returns": 0,
+        "shared_cause": 0,
+        "silent_opportunities": 0,
+        "silent_transitions": 0,
+        "sources": 4,
+        "transitions": 0,
+        "unknown_origin": 0,
+        "visible_copies": 0,
+        "without_true_report": 0
+      },
+      "gap_days": [
+        32,
+        416.0,
+        800
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        1
+      ],
+      "lag_days": [
+        0,
+        0.5,
+        1
+      ],
+      "reference_to_publication_days": [
+        0,
+        0.0,
+        0
+      ],
+      "repeats": {
+        "incorrect": {
+          "independent": 0,
+          "later_any": 0,
+          "probes": 2,
+          "same_episode": 0
+        }
+      },
+      "skills": {}
+    },
+    "P286": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 45,
+        "correction": 11,
+        "false_link": 0,
+        "historical": 50,
+        "histories": 48,
+        "incorrect": 66,
+        "initial_errors": 3,
+        "late_opportunities": 4,
+        "missing_publication": 0,
+        "missing_reference": 48,
+        "multiple_candidates": 16,
+        "observations": 588,
+        "opportunities": 432,
+        "original_assertions": 543,
+        "origins": 254,
+        "outdated": 56,
+        "returns": 27,
+        "shared_cause": 100,
+        "silent_opportunities": 91,
+        "silent_transitions": 13,
+        "sources": 266,
+        "transitions": 69,
+        "unknown_origin": 14,
+        "visible_copies": 31,
+        "without_true_report": 21
+      },
+      "gap_days": [
+        0,
+        16.0,
+        805
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        8.0,
+        76
+      ],
+      "reference_to_publication_days": [
+        0,
+        4.0,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 32,
+          "later_any": 40,
+          "probes": 48,
+          "same_episode": 39
+        },
+        "incorrect": {
+          "independent": 10,
+          "later_any": 24,
+          "probes": 30,
+          "same_episode": 18
+        },
+        "outdated": {
+          "independent": 6,
+          "later_any": 24,
+          "probes": 28,
+          "same_episode": 17
+        }
+      },
+      "skills": {
+        "0.45": 38,
+        "0.55": 36,
+        "0.75": 47,
+        "0.9": 173,
+        "0.95": 43
+      }
+    },
+    "P35": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 41,
+        "correction": 36,
+        "false_link": 0,
+        "historical": 33,
+        "histories": 48,
+        "incorrect": 47,
+        "initial_errors": 5,
+        "late_opportunities": 5,
+        "missing_publication": 0,
+        "missing_reference": 47,
+        "multiple_candidates": 16,
+        "observations": 561,
+        "opportunities": 395,
+        "original_assertions": 520,
+        "origins": 261,
+        "outdated": 65,
+        "returns": 26,
+        "shared_cause": 100,
+        "silent_opportunities": 82,
+        "silent_transitions": 11,
+        "sources": 274,
+        "transitions": 75,
+        "unknown_origin": 11,
+        "visible_copies": 30,
+        "without_true_report": 21
+      },
+      "gap_days": [
+        0,
+        16,
+        901
+      ],
+      "initial_origin_volume": [
+        1,
+        3.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        6,
+        73
+      ],
+      "reference_to_publication_days": [
+        0,
+        4,
+        508
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 31,
+          "later_any": 42,
+          "probes": 54,
+          "same_episode": 37
+        },
+        "incorrect": {
+          "independent": 6,
+          "later_any": 18,
+          "probes": 27,
+          "same_episode": 12
+        },
+        "outdated": {
+          "independent": 9,
+          "later_any": 20,
+          "probes": 28,
+          "same_episode": 15
+        }
+      },
+      "skills": {
+        "0.45": 29,
+        "0.55": 35,
+        "0.75": 41,
+        "0.9": 158,
+        "0.95": 45
+      }
+    },
+    "P36": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 58,
+        "correction": 36,
+        "false_link": 0,
+        "historical": 37,
+        "histories": 48,
+        "incorrect": 70,
+        "initial_errors": 5,
+        "late_opportunities": 6,
+        "missing_publication": 0,
+        "missing_reference": 42,
+        "multiple_candidates": 15,
+        "observations": 540,
+        "opportunities": 384,
+        "original_assertions": 482,
+        "origins": 228,
+        "outdated": 50,
+        "returns": 26,
+        "shared_cause": 80,
+        "silent_opportunities": 71,
+        "silent_transitions": 15,
+        "sources": 242,
+        "transitions": 67,
+        "unknown_origin": 18,
+        "visible_copies": 40,
+        "without_true_report": 19
+      },
+      "gap_days": [
+        0,
+        18.5,
+        944
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        8.0,
+        66
+      ],
+      "reference_to_publication_days": [
+        0,
+        4.0,
+        454
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 21,
+          "later_any": 37,
+          "probes": 48,
+          "same_episode": 32
+        },
+        "incorrect": {
+          "independent": 9,
+          "later_any": 28,
+          "probes": 38,
+          "same_episode": 20
+        },
+        "outdated": {
+          "independent": 7,
+          "later_any": 19,
+          "probes": 25,
+          "same_episode": 14
+        }
+      },
+      "skills": {
+        "0.45": 39,
+        "0.55": 43,
+        "0.75": 46,
+        "0.9": 144,
+        "0.95": 35
+      }
+    },
+    "P488": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 45,
+        "correction": 41,
+        "false_link": 0,
+        "historical": 69,
+        "histories": 48,
+        "incorrect": 80,
+        "initial_errors": 5,
+        "late_opportunities": 4,
+        "missing_publication": 0,
+        "missing_reference": 46,
+        "multiple_candidates": 20,
+        "observations": 574,
+        "opportunities": 429,
+        "original_assertions": 529,
+        "origins": 237,
+        "outdated": 50,
+        "returns": 19,
+        "shared_cause": 104,
+        "silent_opportunities": 83,
+        "silent_transitions": 10,
+        "sources": 249,
+        "transitions": 64,
+        "unknown_origin": 16,
+        "visible_copies": 29,
+        "without_true_report": 20
+      },
+      "gap_days": [
+        0,
+        24.0,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        10
+      ],
+      "lag_days": [
+        0,
+        9.0,
+        76
+      ],
+      "reference_to_publication_days": [
+        0,
+        4.0,
+        514
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 26,
+          "later_any": 35,
+          "probes": 44,
+          "same_episode": 33
+        },
+        "incorrect": {
+          "independent": 10,
+          "later_any": 33,
+          "probes": 41,
+          "same_episode": 23
+        },
+        "outdated": {
+          "independent": 6,
+          "later_any": 18,
+          "probes": 26,
+          "same_episode": 13
+        }
+      },
+      "skills": {
+        "0.45": 39,
+        "0.55": 40,
+        "0.75": 48,
+        "0.9": 177,
+        "0.95": 38
+      }
+    },
+    "P6": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 56,
+        "correction": 18,
+        "false_link": 0,
+        "historical": 42,
+        "histories": 48,
+        "incorrect": 67,
+        "initial_errors": 6,
+        "late_opportunities": 4,
+        "missing_publication": 0,
+        "missing_reference": 52,
+        "multiple_candidates": 13,
+        "observations": 554,
+        "opportunities": 370,
+        "original_assertions": 498,
+        "origins": 259,
+        "outdated": 55,
+        "returns": 34,
+        "shared_cause": 94,
+        "silent_opportunities": 77,
+        "silent_transitions": 19,
+        "sources": 272,
+        "transitions": 78,
+        "unknown_origin": 24,
+        "visible_copies": 32,
+        "without_true_report": 31
+      },
+      "gap_days": [
+        1,
+        13.5,
+        907
+      ],
+      "initial_origin_volume": [
+        1,
+        2.5,
+        10
+      ],
+      "lag_days": [
+        0,
+        6.0,
+        79
+      ],
+      "reference_to_publication_days": [
+        0,
+        4.0,
+        498
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 25,
+          "later_any": 39,
+          "probes": 47,
+          "same_episode": 33
+        },
+        "incorrect": {
+          "independent": 8,
+          "later_any": 22,
+          "probes": 30,
+          "same_episode": 17
+        },
+        "outdated": {
+          "independent": 7,
+          "later_any": 24,
+          "probes": 31,
+          "same_episode": 13
+        }
+      },
+      "skills": {
+        "0.45": 36,
+        "0.55": 34,
+        "0.75": 30,
+        "0.9": 148,
+        "0.95": 41
+      }
+    }
+  },
+  "by_regime": {
+    "aligned": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 73,
+        "correction": 51,
+        "false_link": 0,
+        "historical": 92,
+        "histories": 48,
+        "incorrect": 94,
+        "initial_errors": 7,
+        "late_opportunities": 12,
+        "missing_publication": 0,
+        "missing_reference": 103,
+        "multiple_candidates": 34,
+        "observations": 808,
+        "opportunities": 828,
+        "original_assertions": 735,
+        "origins": 178,
+        "outdated": 74,
+        "returns": 63,
+        "shared_cause": 144,
+        "silent_opportunities": 153,
+        "silent_transitions": 33,
+        "sources": 180,
+        "transitions": 122,
+        "unknown_origin": 31,
+        "visible_copies": 42,
+        "without_true_report": 55
+      },
+      "gap_days": [
+        0,
+        46.0,
+        907
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        16.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7.0,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 44,
+          "later_any": 59,
+          "probes": 67,
+          "same_episode": 51
+        },
+        "incorrect": {
+          "independent": 12,
+          "later_any": 40,
+          "probes": 55,
+          "same_episode": 23
+        },
+        "outdated": {
+          "independent": 10,
+          "later_any": 35,
+          "probes": 42,
+          "same_episode": 20
+        }
+      },
+      "skills": {
+        "0.45": 83,
+        "0.55": 66,
+        "0.75": 83,
+        "0.9": 347,
+        "0.95": 84
+      }
+    },
+    "neutral": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 68,
+        "correction": 51,
+        "false_link": 0,
+        "historical": 68,
+        "histories": 48,
+        "incorrect": 87,
+        "initial_errors": 13,
+        "late_opportunities": 10,
+        "missing_publication": 0,
+        "missing_reference": 91,
+        "multiple_candidates": 29,
+        "observations": 725,
+        "opportunities": 763,
+        "original_assertions": 657,
+        "origins": 174,
+        "outdated": 76,
+        "returns": 40,
+        "shared_cause": 132,
+        "silent_opportunities": 162,
+        "silent_transitions": 21,
+        "sources": 175,
+        "transitions": 94,
+        "unknown_origin": 34,
+        "visible_copies": 34,
+        "without_true_report": 33
+      },
+      "gap_days": [
+        0,
+        43,
+        765
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        16,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7,
+        507
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 34,
+          "later_any": 50,
+          "probes": 61,
+          "same_episode": 43
+        },
+        "incorrect": {
+          "independent": 14,
+          "later_any": 37,
+          "probes": 45,
+          "same_episode": 26
+        },
+        "outdated": {
+          "independent": 12,
+          "later_any": 27,
+          "probes": 39,
+          "same_episode": 15
+        }
+      },
+      "skills": {
+        "0.45": 60,
+        "0.55": 70,
+        "0.75": 73,
+        "0.9": 295,
+        "0.95": 93
+      }
+    },
+    "reversed": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 87,
+        "correction": 73,
+        "false_link": 0,
+        "historical": 127,
+        "histories": 48,
+        "incorrect": 111,
+        "initial_errors": 9,
+        "late_opportunities": 8,
+        "missing_publication": 0,
+        "missing_reference": 96,
+        "multiple_candidates": 34,
+        "observations": 856,
+        "opportunities": 852,
+        "original_assertions": 769,
+        "origins": 181,
+        "outdated": 60,
+        "returns": 48,
+        "shared_cause": 186,
+        "silent_opportunities": 168,
+        "silent_transitions": 23,
+        "sources": 183,
+        "transitions": 97,
+        "unknown_origin": 30,
+        "visible_copies": 57,
+        "without_true_report": 36
+      },
+      "gap_days": [
+        0,
+        36.0,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        14.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        8.0,
+        508
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 35,
+          "later_any": 51,
+          "probes": 61,
+          "same_episode": 43
+        },
+        "incorrect": {
+          "independent": 19,
+          "later_any": 40,
+          "probes": 55,
+          "same_episode": 28
+        },
+        "outdated": {
+          "independent": 9,
+          "later_any": 26,
+          "probes": 36,
+          "same_episode": 16
+        }
+      },
+      "skills": {
+        "0.45": 87,
+        "0.55": 83,
+        "0.75": 94,
+        "0.9": 334,
+        "0.95": 78
+      }
+    }
+  },
+  "metadata_diagnostic": {
+    "0->0": 797,
+    "0->1": 803,
+    "1->0": 242,
+    "1->1": 260
+  },
+  "process_factors": {
+    "frequency=2": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 54,
+        "correction": 18,
+        "false_link": 0,
+        "historical": 69,
+        "histories": 72,
+        "incorrect": 73,
+        "initial_errors": 11,
+        "late_opportunities": 8,
+        "missing_publication": 0,
+        "missing_reference": 83,
+        "multiple_candidates": 33,
+        "observations": 623,
+        "opportunities": 632,
+        "original_assertions": 569,
+        "origins": 246,
+        "outdated": 45,
+        "returns": 83,
+        "shared_cause": 120,
+        "silent_opportunities": 115,
+        "silent_transitions": 61,
+        "sources": 251,
+        "transitions": 169,
+        "unknown_origin": 22,
+        "visible_copies": 32,
+        "without_true_report": 83
+      },
+      "gap_days": [
+        0,
+        101,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        15,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 34,
+          "later_any": 64,
+          "probes": 86,
+          "same_episode": 53
+        },
+        "incorrect": {
+          "independent": 11,
+          "later_any": 31,
+          "probes": 48,
+          "same_episode": 18
+        },
+        "outdated": {
+          "independent": 1,
+          "later_any": 19,
+          "probes": 32,
+          "same_episode": 13
+        }
+      },
+      "skills": {
+        "0.45": 52,
+        "0.55": 53,
+        "0.75": 67,
+        "0.9": 268,
+        "0.95": 69
+      }
+    },
+    "frequency=6": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 174,
+        "correction": 157,
+        "false_link": 0,
+        "historical": 218,
+        "histories": 72,
+        "incorrect": 219,
+        "initial_errors": 18,
+        "late_opportunities": 22,
+        "missing_publication": 0,
+        "missing_reference": 207,
+        "multiple_candidates": 64,
+        "observations": 1766,
+        "opportunities": 1811,
+        "original_assertions": 1592,
+        "origins": 287,
+        "outdated": 165,
+        "returns": 68,
+        "shared_cause": 342,
+        "silent_opportunities": 368,
+        "silent_transitions": 16,
+        "sources": 287,
+        "transitions": 144,
+        "unknown_origin": 73,
+        "visible_copies": 101,
+        "without_true_report": 41
+      },
+      "gap_days": [
+        0,
+        32.0,
+        558
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        16.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7.0,
+        508
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 79,
+          "later_any": 96,
+          "probes": 103,
+          "same_episode": 84
+        },
+        "incorrect": {
+          "independent": 34,
+          "later_any": 86,
+          "probes": 107,
+          "same_episode": 59
+        },
+        "outdated": {
+          "independent": 30,
+          "later_any": 69,
+          "probes": 85,
+          "same_episode": 38
+        }
+      },
+      "skills": {
+        "0.45": 178,
+        "0.55": 166,
+        "0.75": 183,
+        "0.9": 708,
+        "0.95": 186
+      }
+    },
+    "quality=0": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 117,
+        "correction": 52,
+        "false_link": 0,
+        "historical": 153,
+        "histories": 72,
+        "incorrect": 88,
+        "initial_errors": 9,
+        "late_opportunities": 17,
+        "missing_publication": 0,
+        "missing_reference": 151,
+        "multiple_candidates": 44,
+        "observations": 1211,
+        "opportunities": 1225,
+        "original_assertions": 1094,
+        "origins": 265,
+        "outdated": 68,
+        "returns": 78,
+        "shared_cause": 236,
+        "silent_opportunities": 232,
+        "silent_transitions": 39,
+        "sources": 270,
+        "transitions": 161,
+        "unknown_origin": 44,
+        "visible_copies": 73,
+        "without_true_report": 65
+      },
+      "gap_days": [
+        0,
+        40,
+        944
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        14,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 62,
+          "later_any": 84,
+          "probes": 96,
+          "same_episode": 75
+        },
+        "incorrect": {
+          "independent": 7,
+          "later_any": 39,
+          "probes": 62,
+          "same_episode": 18
+        },
+        "outdated": {
+          "independent": 10,
+          "later_any": 30,
+          "probes": 43,
+          "same_episode": 16
+        }
+      },
+      "skills": {
+        "0.9": 976
+      }
+    },
+    "quality=1": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 111,
+        "correction": 123,
+        "false_link": 0,
+        "historical": 134,
+        "histories": 72,
+        "incorrect": 204,
+        "initial_errors": 20,
+        "late_opportunities": 13,
+        "missing_publication": 0,
+        "missing_reference": 139,
+        "multiple_candidates": 53,
+        "observations": 1178,
+        "opportunities": 1218,
+        "original_assertions": 1067,
+        "origins": 268,
+        "outdated": 142,
+        "returns": 73,
+        "shared_cause": 226,
+        "silent_opportunities": 251,
+        "silent_transitions": 38,
+        "sources": 268,
+        "transitions": 152,
+        "unknown_origin": 51,
+        "visible_copies": 60,
+        "without_true_report": 59
+      },
+      "gap_days": [
+        0,
+        41.0,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        1.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        16.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7.0,
+        514
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 51,
+          "later_any": 76,
+          "probes": 93,
+          "same_episode": 62
+        },
+        "incorrect": {
+          "independent": 38,
+          "later_any": 78,
+          "probes": 93,
+          "same_episode": 59
+        },
+        "outdated": {
+          "independent": 21,
+          "later_any": 58,
+          "probes": 74,
+          "same_episode": 35
+        }
+      },
+      "skills": {
+        "0.45": 230,
+        "0.55": 219,
+        "0.75": 250,
+        "0.95": 255
+      }
+    },
+    "rate=0.18": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 106,
+        "correction": 108,
+        "false_link": 0,
+        "historical": 128,
+        "histories": 72,
+        "incorrect": 167,
+        "initial_errors": 13,
+        "late_opportunities": 15,
+        "missing_publication": 0,
+        "missing_reference": 137,
+        "multiple_candidates": 44,
+        "observations": 1142,
+        "opportunities": 1173,
+        "original_assertions": 1036,
+        "origins": 265,
+        "outdated": 33,
+        "returns": 7,
+        "shared_cause": 226,
+        "silent_opportunities": 235,
+        "silent_transitions": 5,
+        "sources": 268,
+        "transitions": 57,
+        "unknown_origin": 47,
+        "visible_copies": 59,
+        "without_true_report": 11
+      },
+      "gap_days": [
+        0,
+        43.0,
+        946
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        16.0,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        8.0,
+        507
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 34,
+          "later_any": 41,
+          "probes": 46,
+          "same_episode": 40
+        },
+        "incorrect": {
+          "independent": 27,
+          "later_any": 58,
+          "probes": 82,
+          "same_episode": 47
+        },
+        "outdated": {
+          "independent": 5,
+          "later_any": 12,
+          "probes": 17,
+          "same_episode": 9
+        }
+      },
+      "skills": {
+        "0.45": 113,
+        "0.55": 100,
+        "0.75": 106,
+        "0.9": 479,
+        "0.95": 125
+      }
+    },
+    "rate=0.9": {
+      "counts": {
+        "ambiguous": 0,
+        "bounded": 0,
+        "copies": 122,
+        "correction": 67,
+        "false_link": 0,
+        "historical": 159,
+        "histories": 72,
+        "incorrect": 125,
+        "initial_errors": 16,
+        "late_opportunities": 15,
+        "missing_publication": 0,
+        "missing_reference": 153,
+        "multiple_candidates": 53,
+        "observations": 1247,
+        "opportunities": 1270,
+        "original_assertions": 1125,
+        "origins": 268,
+        "outdated": 177,
+        "returns": 144,
+        "shared_cause": 236,
+        "silent_opportunities": 248,
+        "silent_transitions": 72,
+        "sources": 270,
+        "transitions": 256,
+        "unknown_origin": 48,
+        "visible_copies": 74,
+        "without_true_report": 113
+      },
+      "gap_days": [
+        0,
+        39,
+        944
+      ],
+      "initial_origin_volume": [
+        1,
+        2.0,
+        4
+      ],
+      "lag_days": [
+        0,
+        15,
+        45
+      ],
+      "reference_to_publication_days": [
+        0,
+        7,
+        530
+      ],
+      "repeats": {
+        "genuine": {
+          "independent": 79,
+          "later_any": 119,
+          "probes": 143,
+          "same_episode": 97
+        },
+        "incorrect": {
+          "independent": 18,
+          "later_any": 59,
+          "probes": 73,
+          "same_episode": 30
+        },
+        "outdated": {
+          "independent": 26,
+          "later_any": 76,
+          "probes": 100,
+          "same_episode": 42
+        }
+      },
+      "skills": {
+        "0.45": 117,
+        "0.55": 119,
+        "0.75": 144,
+        "0.9": 497,
+        "0.95": 130
+      }
+    }
+  }
+}

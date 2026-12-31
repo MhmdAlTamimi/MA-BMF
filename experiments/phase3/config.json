@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "development_seed": 3112026,
+  "horizon_days": 1460,
+  "annual_estimates": {"P36": 0.01, "P35": 0.12, "P169": 0.13, "P488": 0.22, "P6": 0.25, "P286": 0.33, "P19": 0.01},
+  "high": ["P488", "P6", "P286"],
+  "annual_rates": [0.18, 0.9],
+  "opportunities_per_year": [2, 6],
+  "accuracy": [[0.9, 0.9, 0.9, 0.9], [0.95, 0.75, 0.55, 0.45]],
+  "report_probability": 0.8,
+  "historical_probability": 0.12,
+  "copy_probability": 0.3,
+  "shared_error_probability": 0.25,
+  "visible_copy_probability": 0.7,
+  "missing_reference_probability": 0.15,
+  "matched_gaps": [[30, 180], [270, 730]],
+  "benchmark_seed": 972,
+  "query_days": 1
+}

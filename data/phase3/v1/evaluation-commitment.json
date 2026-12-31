@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "created": "2026-12-31",
+  "manifest_sha256": "dfe20c45a0f1e2615d15b8ad008e625b6f21df6b7dca39955f1ec5277d0bda1f",
+  "development_manifest_sha256": "94e648a0a13350ed4abf4771e46fbe962688f2dfc1366f34f738708ec2239b49",
+  "custody": "Local owner only, outside repository. No independent custodian.",
+  "histories": 324,
+  "slots": 228,
+  "documents": 3078,
+  "benchmark_slots": 18,
+  "benchmark_documents": 294,
+  "validation": "Passed with zero development and fixture identifier or fingerprint overlap."
+}

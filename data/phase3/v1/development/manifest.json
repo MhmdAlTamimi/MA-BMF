@@ -1,0 +1,124 @@
+{
+  "configuration": {
+    "accuracy": [
+      [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      [
+        0.95,
+        0.75,
+        0.55,
+        0.45
+      ]
+    ],
+    "annual_estimates": {
+      "P169": 0.13,
+      "P19": 0.01,
+      "P286": 0.33,
+      "P35": 0.12,
+      "P36": 0.01,
+      "P488": 0.22,
+      "P6": 0.25
+    },
+    "annual_rates": [
+      0.18,
+      0.9
+    ],
+    "benchmark_seed": 972,
+    "copy_probability": 0.3,
+    "development_seed": 3112026,
+    "high": [
+      "P488",
+      "P6",
+      "P286"
+    ],
+    "historical_probability": 0.12,
+    "horizon_days": 1460,
+    "matched_gaps": [
+      [
+        30,
+        180
+      ],
+      [
+        270,
+        730
+      ]
+    ],
+    "missing_reference_probability": 0.15,
+    "opportunities_per_year": [
+      2,
+      6
+    ],
+    "query_days": 1,
+    "report_probability": 0.8,
+    "shared_error_probability": 0.25,
+    "version": "1.0",
+    "visible_copy_probability": 0.7
+  },
+  "configuration_sha256": "7d5dd8268690b7d99b2e4f927130eb6429e6897e39b065aa1791ee7fb77f0608",
+  "created_at": "2026-12-31T13:01:58Z",
+  "dependencies": "Python standard library",
+  "files": {
+    "private/audit.json": "ab27043f0d2247522059f32b415a1be6e503e97f420d62cd8ad1d9b16136e119",
+    "private/histories.jsonl": "2337603c7af65a47307bc221cf670e145a5f275c0fb17c146ef0b87a116e3d3a",
+    "private/validation.json": "823d0d6702729225bf773239d542a055f75830542e016e04308c4d56b57bdeb1",
+    "visible/baselines.jsonl": "535672bc71f6b0c9ad00730653c16e647c8b6c016bb429608042f80d3ff6111f",
+    "visible/benchmark.json": "e8dc6d5e6ee6394a22f7535fed7ff33cb93071b81846dcf1f511cf03f6e13ff8",
+    "visible/disclosures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "visible/mutability.json": "517d86bf3286ca2931b9b11b55eca283e9d0b75e5066e460e493cf111df513f8",
+    "visible/observations.jsonl": "ab8bf5ab346f1e2ed47d031220dc17ac934382fdf0c294d8cbaeea6f3fa0d998",
+    "visible/schedule.json": "21c75bf787dac8b7d4532b35bf643aff98ab2842543a1ad8b49bfdbbfcef693a"
+  },
+  "generator_sha256": {
+    "__main__.py": "eab12943e8d8584fc9b45c0164aa74b3e6375e2286f2ed5bd1a03bea33e4971d",
+    "adapters.py": "2993c168ab16eaff6a8ea88416ec57c149d2fa74554302cd859f6b2f47e7030b",
+    "audit.py": "c55a1eaa48ebe2c88e496cb93d7c0459ff69193078b0450f0e21a811e87c4835",
+    "fixtures.py": "0583950e5c229da19ad8d2c06f4a7ed7c54785b724871d2a032e5d9daa0cd670",
+    "generator.py": "ef040ba3bfb8d3fd2e9d97b76d666847093ffeec89c2fac120f4e58af1d57804",
+    "historical.py": "7fe978e6cc1aa22ba525c1b3b50b3802f488c138f4e8632e33181d2d8b7b4378",
+    "schemas.py": "81d63139885d0e589fab12af56f8fdbdeaba6349fb6d95fec18ba8be01b1ade5",
+    "validation.py": "794a8abd913a72690c6b50c912f4778e9b58103251977fc08ee5d4ee76884107"
+  },
+  "limitations": [
+    "single-valued slots",
+    "simulated source behavior",
+    "shared predicate vocabulary"
+  ],
+  "python": "3.11.9",
+  "seed": 3112026,
+  "seed_commitment": "2d24dfc45f9a9991392cb46e3ba36d4622c9ada40cfa7699ca0d9a229b7f4b86",
+  "source": "Synthetic, authored for MA-BMF",
+  "split": "development",
+  "validation": {
+    "benchmark": {
+      "documents": 352,
+      "slots": 18
+    },
+    "disclosures": 0,
+    "fixtures": {
+      "fingerprint_overlap": 0,
+      "identifier_overlap": 0,
+      "unique_fingerprints": [
+        20,
+        224
+      ]
+    },
+    "observations": 3051,
+    "panel_documents": {
+      "A": 344,
+      "B": 2389,
+      "C": 318
+    },
+    "panels": {
+      "A": 144,
+      "B": 144,
+      "C": 36
+    },
+    "slots": 228,
+    "status": "passed"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "boundary_and_withdrawal.json": "5faad28a0ae48528502da0cdf1fbfd24a0295e78bc294d221b009a5d33d4b671",
+    "issues.csv": "7afce0811e09ece10ddcc6b9bc415cab4300f7b1fdefa3d9b9de7b323b02b1c0",
+    "provenance_checks.json": "6adc86ed56e6f9c19d72804804cad4ae20e16f45433b2de8b9ba485836b36ac2",
+    "service.csv": "9db9cac480666a8f08390a5b4b80532c416e1e8e9187184320432020c9a9bac4",
+    "service.png": "191acd34c529d3cc59035136fa9842cb1eb5ebc66bfa46337cecff900d9cdec2",
+    "shortlist_pairs.csv": "d525c7b4fc13fbf5cf54ff04a1be0070f86ace432895435eb8afba5a8e4ec0e4"
+  },
+  "figures": {
+    "results/phase3/refinement_development/20261231T220027.989625Z/aggregate.csv": "Filter B and factor=all for primary comparisons. Facet by grouping, temporal mode and regime using configurations.json. Plot 30, 60, 90 and 180-day recall separately.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/failure_cases.jsonl.gz": "Show each side of the paired contrast. Link event IDs to weights, exclusions, scores, thresholds and paths. Keep stress cases separate.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/folds.csv": "Compare training selections and held-out loss across four grouped folds.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/frontier.csv": "Plot wrong versus unresolved duration, color by recall. Overlay all 59 candidates from rankings.csv at cost 1 and mark nondominated rows.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/multiplicity.csv": "Sum positions and effective support by method. Show repeated hidden roots and origins as evaluator-only diagnostics.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/nearest.csv": "Show signed gaps from the closest attained operating point.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/paired.csv": "Plot paired differences and intervals in percentage points. Filter by regime for adaptive decay and hard expiry.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/paths.csv": "Stack decision counts by path and loss cause. Show entry, re-entry and switch separately.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/per_history.csv": "Inspect first-report adoption, wrong entries, detection and recovery by history.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/rankings.csv": "Plot rank against wrong-day cost, with coverage, recall and adoption filters.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/reference_check.csv": "Show matched histories and changed paths before and after corrections.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/regressions.json": "Plot public events and eligibility above the served state. Overlay evaluator truth separately. Highlight expiry, activation and withdrawal.",
+    "results/phase3/refinement_development/20261231T220027.989625Z/timing.csv": "Compare elapsed replay time with decisions and latency per decision.",
+    "results/phase3/refinement_development/v4/boundary_and_withdrawal.json": "Compare the original and corrected event traces at noon and after withdrawal.",
+    "results/phase3/refinement_development/v4/issues.csv": "Display each issue, original behavior, action and evidence.",
+    "results/phase3/refinement_development/v4/provenance_checks.json": "Inspect parallel copies, a missing publisher and anonymous fallback.",
+    "results/phase3/refinement_development/v4/shortlist_pairs.csv": "Compare shortlist deltas and paired intervals in percentage points."
+  },
+  "historical": "results/phase3/resolver_development/20261231T184526.660858Z",
+  "historical_cases": "results/phase3/resolver_development/20261231T184526.660858Z/failure_cases.jsonl.gz",
+  "proposal": "docs/MA-BMF_Phase_3_4_Proposed_Methodology_Freeze.json",
+  "report_code_sha256": "0fa06258e736858925dcab60ac4fe74a74205f5d9447928abd8ae9511510f0d6",
+  "scope": "development only",
+  "shortlist": {
+    "G2_D0_hybrid": "lower wrong duration",
+    "G3_W1": "high coverage",
+    "latest": "simple reference"
+  },
+  "source": "results/phase3/refinement_development/20261231T220027.989625Z",
+  "status": "researcher review required",
+  "units": "Service fractions and rates use [0,1]. Multiply these and signed differences by 100 for percent or percentage points."
+}

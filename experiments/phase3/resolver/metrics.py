@@ -1,6 +1,7 @@
 """Evaluation-only joins. A slot's decisions can be scored against several worlds."""
 from collections import Counter, defaultdict
 from datetime import date
+from ..schemas import parse
 from functools import lru_cache
 from bisect import bisect_left, bisect_right
 from statistics import mean
@@ -8,7 +9,12 @@ from statistics import mean
 
 @lru_cache(maxsize=8192)
 def day(t):
-    return date.fromisoformat(t[:10]).toordinal()
+    # I01. Fractional days preserve exact subdaily service changes.
+    value = date.fromisoformat(t[:10]).toordinal()
+    if t[11:19] == "00:00:00":
+        return value
+    dt = parse(t)
+    return value + (dt.hour * 3600 + dt.minute * 60 + dt.second) / 86400
 
 
 def fraction(n, d):
@@ -60,11 +66,46 @@ def score(history, trace, rows):
     episodes = {p["episode"]: p for p in periods}
     observations = [rows[l["observation_id"]] for l in labels]
     hit_times = [day(o.arrival_at) for o in observations]
+
+    def truth_at(t):
+        return (
+            next((p["value"] for p in periods if p["start"] <= t < p["end"]), None)
+            if t
+            else None
+        )
+
     for l, o in zip(labels, observations):
         rec = actions[o.observation_id]
         v = rec["value"]
         before = rec["previous"]
         truth = l["truth_arrival"]
+        # I06. Keep historical arrival labels and add a separate as-learned target.
+        for clock_name, t in (
+            ("reference", o.reference_at),
+            ("publication", o.published_at),
+            ("arrival", o.arrival_at),
+            ("learning", o.learned_at),
+        ):
+            target = truth_at(t)
+            if target is not None and o.assertion in (
+                "current",
+                "correction",
+                "historical",
+            ):
+                stats[clock_name + "_known"] += 1
+                stats[clock_name + "_true"] += o.value == target
+        current = truth_at(o.learned_at)
+        if current is not None:
+            stats["decision_known"] += 1
+            stats["decision_correct"] += v == current
+            stats["served_at_learning_correct"] += served(day(o.learned_at)) == current
+            if o.assertion in ("current", "correction") and o.value != current:
+                stale = any(
+                    p["value"] == o.value and p["end"] <= o.learned_at for p in periods
+                )
+                kind = "learning_outdated" if stale else "learning_incorrect"
+                stats[kind + "_reports"] += 1
+                stats[kind + "_adopted"] += v == o.value and before != v
         if truth is not None:
             stats["known_reports"] += 1
             stats["correct_reports"] += v == truth
@@ -88,6 +129,16 @@ def score(history, trace, rows):
         v, old = rec["value"], rec["previous"]
         stats["unsupported"] += bool(v and v not in rec["scores"])
         stats["lost_support"] += rec["lost_support"]
+        path = rec.get("path")
+        if path in ("first", "reentry", "switch"):
+            stats["path_" + path] += 1
+            stats["path_" + path + "_wrong"] += (
+                p["value"] is not None and v != p["value"]
+            )
+            if path == "reentry":
+                stats["reentry_" + str(rec["entry_cause"])] += 1
+        stats["threshold_attempts"] += rec["reason"] in ("threshold", "switch")
+        stats["entry_blocked"] += rec["reason"] in ("entry_margin", "entry_support")
         if old != v and v:
             stats["switches"] += bool(old)
             if p["value"] is not None:
@@ -104,6 +155,12 @@ def score(history, trace, rows):
         stats["silent"] += event["silent"]
         stats["no_true_report"] += not event["first_report"]
         stats["deadline_correct"] += served(until) == target
+        for n in (30, 60, 90, 180):
+            name = f"deadline_{n}"
+            success = served(min(a + n, b - 1)) == target
+            stats[name + "_hits"] += success
+            stats[name + "_complete"] += b > a + n
+            stats[name + "_complete_hits"] += success and b > a + n
         stats["short_followup"] += b <= a + 90
         stats["complete_followup"] += b > a + 90
         stats["complete_correct"] += b > a + 90 and served(until) == target
@@ -174,9 +231,24 @@ def score(history, trace, rows):
 
 def aggregate(data):
     total = Counter()
+    # Subdaily boundaries produce fractional durations. Other floats are
+    # experimental parameters or rates with their own aggregation rules.
+    durations = {
+        "correct",
+        "wrong",
+        "unresolved",
+        "unknown",
+        "known_days",
+        "detection_days",
+        "detected_days",
+        "restricted_days",
+        "recovery_days",
+    }
     for row in data:
         for key, val in row.items():
-            if type(val) is int and key not in (
+            if key in durations:
+                total[key] += val
+            elif type(val) is int and key not in (
                 "gap",
                 "lag",
                 "initial_origins",
@@ -185,6 +257,20 @@ def aggregate(data):
             ):
                 total[key] += val
     result = dict(total, histories=len(data))
+    for n in (30, 60, 90, 180):
+        name = f"deadline_{n}"
+        result[name + "_recall"] = fraction(total[name + "_hits"], total["transitions"])
+        result[name + "_complete_recall"] = fraction(
+            total[name + "_complete_hits"], total[name + "_complete"]
+        )
+    for k in ("learning_incorrect", "learning_outdated"):
+        result[k + "_rate"] = fraction(total[k + "_adopted"], total[k + "_reports"])
+    result["decision_accuracy"] = fraction(
+        total["decision_correct"], total["decision_known"]
+    )
+    result["served_at_learning_accuracy"] = fraction(
+        total["served_at_learning_correct"], total["decision_known"]
+    )
     for label in ("correct", "wrong", "unresolved"):
         result[label + "_fraction"] = mean(x[label + "_fraction"] for x in data)
     result["coverage"] = 1 - result["unresolved_fraction"]

@@ -49,6 +49,16 @@ class Ledger:
             "chronology",
         )
         if type(event) is Observation:
+            if event.copied_from:
+                require(event.copied_from in self.current, "unknown copy")
+                root = self.current[event.copied_from]
+                require(
+                    root.value == event.value
+                    and root.origin == event.origin
+                    and bool(event.origin)
+                    and root.reference_at == event.reference_at,
+                    "inconsistent copy",
+                )
             require(
                 event.slot == self.slot and event.document_id not in self.documents,
                 "slot or duplicate document",
@@ -70,6 +80,7 @@ class Ledger:
                 "future reference",
             )
             if event.copied_from:
+                require(event.copied_from in self.current, "unknown disclosure root")
                 root = self.current[event.copied_from]
                 require(
                     root.value == target.value
@@ -83,12 +94,26 @@ class Ledger:
                 copied_from=event.copied_from or target.copied_from,
                 reference_at=event.reference_at or target.reference_at,
             )
+            # I02. Validate the entire proposed chain before publishing the amendment.
+            self.lineage(amended)
             self.current[event.target] = replace(
                 amended, missing=missing_fields(amended)
             )
         self._events.append(event)
         self._ids[key] = event
         return True
+
+    def lineage(self, observation):
+        """Return the as-known assertion chain, rejecting cyclic links."""
+        chain = [observation.observation_id]
+        link = observation.copied_from
+        while link:
+            require(
+                link not in chain and link in self.current, "cyclic or missing lineage"
+            )
+            chain.append(link)
+            link = self.current[link].copied_from
+        return chain
 
     def as_known(self, at):
         view = Ledger(self.slot)
@@ -133,7 +158,8 @@ def deadlines(obs, config, params):
             yield date
     start = anchor(obs, config)
     if start and not bounded(obs, config) and config.temporal in ("window", "hybrid"):
-        yield timestamp(clock(start) + timedelta(days=ceil(params["window"])))
+        days = params["window"] if config.exact_expiry else ceil(params["window"])
+        yield timestamp(clock(start) + timedelta(days=days))
 
 
 def positions(ledger, now, config, params):
@@ -141,12 +167,21 @@ def positions(ledger, now, config, params):
     for key, o in ledger.current.items():
         ref = anchor(o, config)
         gid = group(o, config)
+        chain = ledger.lineage(o) if not config.masked else [key]
+        if (
+            config.grouping in ("root", "bounded_root")
+            and o.origin
+            and not config.masked
+        ):
+            gid = "root:" + chain[-1]
         if o.assertion in ("historical", "retraction"):
             excluded[key] = o.assertion
         elif o.ambiguous or o.precision == "month" or o.assertion == "ambiguous":
             excluded[key] = "uncertain_scope"
         elif key in ledger.retracted:
             excluded[key] = "superseded"
+        elif any(parent in ledger.retracted for parent in chain[1:]):
+            excluded[key] = "withdrawn_ancestor"
         elif o.valid_from and o.valid_from > now:
             excluded[key] = "pending"
         elif o.valid_to and o.valid_to <= now:
@@ -207,6 +242,17 @@ def positions(ledger, now, config, params):
         scores[chosen.value] += w
         counts[chosen.value] += 1
         latest[most_recent].add(chosen.value)
+    if config.grouping == "bounded_root":
+        # A recurring origin has at most the weight of its strongest active assertion.
+        per_origin = defaultdict(list)
+        for key, item in eligible.items():
+            per_origin[group(ledger.current[key], config)].append(item)
+        scores.clear()
+        for items in per_origin.values():
+            scale = max(x["weight"] for x in items) / sum(x["weight"] for x in items)
+            for item in items:
+                item["weight"] *= scale
+                scores[item["value"]] += item["weight"]
     return (
         dict(scores),
         dict(counts),

@@ -161,7 +161,7 @@ def analysis(results):
 
 
 def frontier(rows):
-    """Keep nondominated ordinary policies on four achieved outcomes."""
+    """I07. Keep nondominated policies including wrong service time."""
     data = [
         r
         for r in rows
@@ -178,6 +178,7 @@ def frontier(rows):
             -x["incorrect_rate"],
             -x["outdated_rate"],
             -x["unresolved_fraction"],
+            -x["wrong_fraction"],
         )
 
     return [

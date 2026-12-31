@@ -28,13 +28,17 @@ class Config:
     missing: str = "publication"
     honor_interval: bool = True
     atomic: bool = False
+    entry: str = "D0"
+    half_scale: float = 1.0
+    exact_expiry: bool = False
 
     def __post_init__(self):
         for value, choices in (
             (self.method, ("lead", "latest", "retain", "w1", "annual")),
             (self.margin, ("raw", "log", "pair", "total")),
             (self.temporal, ("window", "decay", "hybrid", "lifetime")),
-            (self.grouping, ("origin", "document")),
+            (self.grouping, ("origin", "document", "root", "bounded_root")),
+            (self.entry, ("D0", "D1", "D2", "D3")),
             (self.unknown, ("publisher", "exclude", "document")),
             (
                 self.ranking,
@@ -48,6 +52,8 @@ class Config:
             isfinite(x) and x > 0 for x in (self.days, self.half_life, self.minimum)
         ):
             raise ValueError("positive scales required")
+        if not 0 <= self.half_scale <= 1:
+            raise ValueError("invalid adaptation scale")
         if not isfinite(self.threshold) or self.threshold < 0:
             raise ValueError("invalid threshold")
 
@@ -77,7 +83,7 @@ class Config:
             index=q,
             annual=p,
             window=self.days * factor,
-            half_life=self.half_life * factor,
+            half_life=self.half_life * factor**self.half_scale,
             threshold=threshold,
         )
 
@@ -101,7 +107,9 @@ def lead(a, b, total, kind):
     return (a - b) / denominator if denominator else 0.0
 
 
-def decide(scores, counts, incumbent, config, threshold, latest=()):
+def decide(
+    scores, counts, incumbent, config, threshold, latest=(), previously_served=False
+):
     """Return a value, action reason, strongest rivals and signed margin."""
     others = {v: s for v, s in scores.items() if v != incumbent}
     best = max(others.values(), default=0)
@@ -129,6 +137,14 @@ def decide(scores, counts, incumbent, config, threshold, latest=()):
     if not current:
         if len(rivals) != 1:
             return response(None, "initial_tie")
+        if config.entry == "D1" or (config.entry == "D3" and previously_served):
+            if counts[rivals[0]] < 2:
+                return response(None, "entry_support")
+        if config.entry == "D2" and previously_served:
+            runner = max((s for v, s in scores.items() if v != rivals[0]), default=0)
+            margin = lead(best, runner, sum(scores.values()), config.margin)
+            if margin <= EPS or margin + EPS < threshold:
+                return response(None, "entry_margin")
         if counts[rivals[0]] < config.minimum:
             return response(None, "minimum")
         return response(rivals[0], "reinitialize" if incumbent else "initialize")

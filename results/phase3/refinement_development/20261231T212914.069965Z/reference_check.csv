@@ -1,0 +1,15 @@
+method,matched_histories,changed_histories,changed_fields,identical_decisions,old_decisions,new_decisions
+latest,324,0,{},True,3057,3057
+decay_0,324,0,{},True,12913,12913
+decay_0.5,324,0,{},True,12913,12913
+unit_documents,324,0,{},True,4963,4963
+unit,324,0,{},True,4963,4963
+hybrid_0,324,0,{},True,14819,14819
+M0,324,0,{},True,4963,4963
+M1,324,0,{},True,4810,4810
+M2,324,0,{},True,4963,4963
+M3,324,0,{},True,4810,4810
+abstain_tie,324,0,{},True,4963,4963
+two_origins,324,0,{},True,4963,4963
+w1,324,0,{},True,3057,3057
+annual,324,0,{},True,3057,3057

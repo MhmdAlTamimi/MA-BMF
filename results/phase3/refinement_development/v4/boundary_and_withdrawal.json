@@ -1,0 +1,685 @@
+{
+  "after_run": "results/phase3/refinement_development/20261231T220027.989625Z",
+  "before_commit": "1e7fb55cdcfd5942e03a00edf7b1e3fccf0bbc8e",
+  "cases": [
+    {
+      "after": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": true,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "entry_cause": null,
+          "excluded": {},
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": 1.0,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "first",
+          "previous": null,
+          "reason": "initialize",
+          "rivals": [
+            "A"
+          ],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": "A"
+        },
+        {
+          "at": "2000-01-01T12:00:00Z",
+          "config": "regression",
+          "counts": {},
+          "discarded": [],
+          "eligible": {},
+          "entry_cause": "valid_end",
+          "excluded": {
+            "R1": "ended"
+          },
+          "inputs": [],
+          "legacy": {},
+          "lost_support": true,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "unresolved",
+          "previous": "A",
+          "reason": "empty",
+          "rivals": [],
+          "scores": {},
+          "slot": "Example|P169",
+          "trigger": "boundary",
+          "value": null
+        }
+      ],
+      "before": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": true,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "excluded": {},
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": 1.0,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "previous": null,
+          "reason": "initialize",
+          "rivals": [
+            "A"
+          ],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": "A"
+        }
+      ],
+      "case": "I01_expiry",
+      "events": [
+        {
+          "ambiguous": false,
+          "arrival_at": "2000-01-01T00:00:00Z",
+          "assertion": "current",
+          "copied_from": null,
+          "corrects": null,
+          "document_id": "D1",
+          "entity": "Example",
+          "learned_at": "2000-01-01T00:00:00Z",
+          "missing": [],
+          "observation_id": "R1",
+          "origin": "O",
+          "precision": "day",
+          "predicate": "P169",
+          "published_at": "2000-01-01T00:00:00Z",
+          "raw_dates": [],
+          "reference_at": "2000-01-01T00:00:00Z",
+          "sequence": 1,
+          "slot": "Example|P169",
+          "source": "initial",
+          "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T00:00:00Z. Until, exclusive 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+          "valid_from": "2000-01-01T00:00:00Z",
+          "valid_to": "2000-01-01T12:00:00Z",
+          "value": "A",
+          "version": "1.0"
+        }
+      ],
+      "truth": [
+        {
+          "end": "2000-01-07T00:00:00Z",
+          "episode": "0",
+          "start": "2000-01-01T00:00:00Z",
+          "transition": null,
+          "value": "A"
+        }
+      ]
+    },
+    {
+      "after": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {},
+          "discarded": [],
+          "eligible": {},
+          "entry_cause": null,
+          "excluded": {
+            "R1": "pending"
+          },
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "unresolved",
+          "previous": null,
+          "reason": "empty",
+          "rivals": [],
+          "scores": {},
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": null
+        },
+        {
+          "at": "2000-01-01T12:00:00Z",
+          "config": "regression",
+          "counts": {
+            "B": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T12:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "B",
+              "weight": 1.0
+            }
+          },
+          "entry_cause": null,
+          "excluded": {},
+          "inputs": [],
+          "legacy": {},
+          "lost_support": false,
+          "margin": 1.0,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "first",
+          "previous": null,
+          "reason": "initialize",
+          "rivals": [
+            "B"
+          ],
+          "scores": {
+            "B": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "boundary",
+          "value": "B"
+        }
+      ],
+      "before": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {},
+          "discarded": [],
+          "eligible": {},
+          "excluded": {
+            "R1": "pending"
+          },
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "previous": null,
+          "reason": "empty",
+          "rivals": [],
+          "scores": {},
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": null
+        }
+      ],
+      "case": "I01_activation",
+      "events": [
+        {
+          "ambiguous": false,
+          "arrival_at": "2000-01-01T00:00:00Z",
+          "assertion": "future",
+          "copied_from": null,
+          "corrects": null,
+          "document_id": "D1",
+          "entity": "Example",
+          "learned_at": "2000-01-01T00:00:00Z",
+          "missing": [
+            "valid_to"
+          ],
+          "observation_id": "R1",
+          "origin": "O",
+          "precision": "day",
+          "predicate": "P169",
+          "published_at": "2000-01-01T00:00:00Z",
+          "raw_dates": [],
+          "reference_at": "2000-01-01T00:00:00Z",
+          "sequence": 1,
+          "slot": "Example|P169",
+          "source": "initial",
+          "text": "Scheduled appointment. The chief executive officer of Example is B. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+          "valid_from": "2000-01-01T12:00:00Z",
+          "valid_to": null,
+          "value": "B",
+          "version": "1.0"
+        }
+      ],
+      "truth": [
+        {
+          "end": "2000-01-01T12:00:00Z",
+          "episode": "0",
+          "start": "2000-01-01T00:00:00Z",
+          "transition": null,
+          "value": "A"
+        },
+        {
+          "end": "2000-01-07T00:00:00Z",
+          "episode": "1",
+          "start": "2000-01-01T12:00:00Z",
+          "transition": "1",
+          "value": "B"
+        }
+      ]
+    },
+    {
+      "after": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "entry_cause": null,
+          "excluded": {},
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": 1.0,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "first",
+          "previous": null,
+          "reason": "initialize",
+          "rivals": [
+            "A"
+          ],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": "A"
+        },
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "entry_cause": null,
+          "excluded": {
+            "R2": "same_position"
+          },
+          "inputs": [
+            "R2"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "unchanged",
+          "previous": "A",
+          "reason": "leader",
+          "rivals": [],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R2",
+          "value": "A"
+        },
+        {
+          "at": "2000-01-02T00:00:00Z",
+          "config": "regression",
+          "counts": {},
+          "discarded": [],
+          "eligible": {},
+          "entry_cause": "withdrawal",
+          "excluded": {
+            "R1": "superseded",
+            "R2": "withdrawn_ancestor",
+            "R3": "retraction"
+          },
+          "inputs": [
+            "R3"
+          ],
+          "legacy": {},
+          "lost_support": true,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365.0,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "path": "unresolved",
+          "previous": "A",
+          "reason": "empty",
+          "rivals": [],
+          "scores": {},
+          "slot": "Example|P169",
+          "trigger": "R3",
+          "value": null
+        }
+      ],
+      "before": [
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "excluded": {},
+          "inputs": [
+            "R1"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": 1.0,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "previous": null,
+          "reason": "initialize",
+          "rivals": [
+            "A"
+          ],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R1",
+          "value": "A"
+        },
+        {
+          "at": "2000-01-01T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R1": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "excluded": {
+            "R2": "same_position"
+          },
+          "inputs": [
+            "R2"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "previous": "A",
+          "reason": "leader",
+          "rivals": [],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R2",
+          "value": "A"
+        },
+        {
+          "at": "2000-01-02T00:00:00Z",
+          "config": "regression",
+          "counts": {
+            "A": 1
+          },
+          "discarded": [],
+          "eligible": {
+            "R2": {
+              "anchor": "2000-01-01T00:00:00Z",
+              "covered": false,
+              "fallback": false,
+              "group": "origin:O",
+              "value": "A",
+              "weight": 1.0
+            }
+          },
+          "excluded": {
+            "R1": "superseded",
+            "R3": "retraction"
+          },
+          "inputs": [
+            "R3"
+          ],
+          "legacy": {},
+          "lost_support": false,
+          "margin": null,
+          "parameters": {
+            "annual": 0.13,
+            "half_life": 365,
+            "index": 0.5,
+            "threshold": 2,
+            "window": 365
+          },
+          "previous": "A",
+          "reason": "leader",
+          "rivals": [],
+          "scores": {
+            "A": 1.0
+          },
+          "slot": "Example|P169",
+          "trigger": "R3",
+          "value": "A"
+        }
+      ],
+      "case": "I02_root",
+      "events": [
+        {
+          "ambiguous": false,
+          "arrival_at": "2000-01-01T00:00:00Z",
+          "assertion": "current",
+          "copied_from": null,
+          "corrects": null,
+          "document_id": "D1",
+          "entity": "Example",
+          "learned_at": "2000-01-01T00:00:00Z",
+          "missing": [
+            "valid_from",
+            "valid_to"
+          ],
+          "observation_id": "R1",
+          "origin": "O",
+          "precision": "day",
+          "predicate": "P169",
+          "published_at": "2000-01-01T00:00:00Z",
+          "raw_dates": [],
+          "reference_at": "2000-01-01T00:00:00Z",
+          "sequence": 1,
+          "slot": "Example|P169",
+          "source": "initial",
+          "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+          "valid_from": null,
+          "valid_to": null,
+          "value": "A",
+          "version": "1.0"
+        },
+        {
+          "ambiguous": false,
+          "arrival_at": "2000-01-01T00:00:00Z",
+          "assertion": "current",
+          "copied_from": "R1",
+          "corrects": null,
+          "document_id": "D2",
+          "entity": "Example",
+          "learned_at": "2000-01-01T00:00:00Z",
+          "missing": [
+            "valid_from",
+            "valid_to"
+          ],
+          "observation_id": "R2",
+          "origin": "O",
+          "precision": "day",
+          "predicate": "P169",
+          "published_at": "2000-01-01T00:00:00Z",
+          "raw_dates": [],
+          "reference_at": "2000-01-01T00:00:00Z",
+          "sequence": 2,
+          "slot": "Example|P169",
+          "source": "syndicate",
+          "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+          "valid_from": null,
+          "valid_to": null,
+          "value": "A",
+          "version": "1.0"
+        },
+        {
+          "ambiguous": false,
+          "arrival_at": "2000-01-02T00:00:00Z",
+          "assertion": "retraction",
+          "copied_from": null,
+          "corrects": "R1",
+          "document_id": "D3",
+          "entity": "Example",
+          "learned_at": "2000-01-02T00:00:00Z",
+          "missing": [
+            "valid_from",
+            "valid_to"
+          ],
+          "observation_id": "R3",
+          "origin": "O",
+          "precision": "day",
+          "predicate": "P169",
+          "published_at": "2000-01-02T00:00:00Z",
+          "raw_dates": [],
+          "reference_at": "2000-01-02T00:00:00Z",
+          "sequence": 3,
+          "slot": "Example|P169",
+          "source": "initial",
+          "text": "The report R1 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+          "valid_from": null,
+          "valid_to": null,
+          "value": "A",
+          "version": "1.0"
+        }
+      ],
+      "truth": [
+        {
+          "end": "2000-01-07T00:00:00Z",
+          "episode": "0",
+          "start": "2000-01-01T00:00:00Z",
+          "transition": null,
+          "value": "A"
+        }
+      ]
+    }
+  ]
+}

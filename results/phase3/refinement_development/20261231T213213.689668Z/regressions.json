@@ -1,0 +1,4061 @@
+[
+  {
+    "case": "I01_expiry",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 34542,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": true,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 20125,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T00:00:00Z. Until, exclusive 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": "2000-01-01T00:00:00Z",
+        "valid_to": "2000-01-01T12:00:00Z",
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 1,
+      "arrival_known": 1,
+      "arrival_true": 1,
+      "correct": 0.5,
+      "correct_fraction": 0.08333333333333333,
+      "correct_reports": 1,
+      "correct_to_wrong": 0,
+      "decision_correct": 1,
+      "decision_known": 1,
+      "decisions": 2,
+      "documents": 1,
+      "entry_blocked": 0,
+      "family": "I01_expiry",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I01_expiry",
+      "known_days": 6,
+      "known_reports": 1,
+      "learning_known": 1,
+      "learning_true": 1,
+      "lost_support": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 1,
+      "publication_true": 1,
+      "reference_known": 1,
+      "reference_true": 1,
+      "regime": null,
+      "served_at_learning_correct": 1,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved": 5.5,
+      "unresolved_fraction": 0.9166666666666666,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I01_activation",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 9209,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": null,
+        "excluded": {
+          "R1": "pending"
+        },
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": null,
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": null
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 14041,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T12:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": "B"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "future",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Scheduled appointment. The chief executive officer of Example is B. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": "2000-01-01T12:00:00Z",
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 0,
+      "censored_end": 0,
+      "competing_transition": 0,
+      "complete_correct": 0,
+      "complete_followup": 0,
+      "correct": 5.5,
+      "correct_fraction": 0.9166666666666666,
+      "correct_reports": 0,
+      "correct_to_wrong": 0,
+      "deadline_180_complete": 0,
+      "deadline_180_complete_hits": 0,
+      "deadline_180_hits": 1,
+      "deadline_30_complete": 0,
+      "deadline_30_complete_hits": 0,
+      "deadline_30_hits": 1,
+      "deadline_60_complete": 0,
+      "deadline_60_complete_hits": 0,
+      "deadline_60_hits": 1,
+      "deadline_90_complete": 0,
+      "deadline_90_complete_hits": 0,
+      "deadline_90_hits": 1,
+      "deadline_correct": 1,
+      "decision_correct": 0,
+      "decision_known": 1,
+      "decisions": 2,
+      "detected": 1,
+      "detected_by_deadline": 1,
+      "detected_days": 0.0,
+      "detection_days": 0.0,
+      "documents": 1,
+      "entry_blocked": 0,
+      "family": "I01_activation",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I01_activation",
+      "known_days": 6,
+      "known_reports": 1,
+      "lost_support": 0,
+      "no_true_report": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "regime": null,
+      "restricted_days": 0.0,
+      "served_at_learning_correct": 0,
+      "short_followup": 1,
+      "silent": 0,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "transitions": 1,
+      "unresolved": 0.5,
+      "unresolved_fraction": 0.08333333333333333,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-01T12:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      },
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "1",
+        "start": "2000-01-01T12:00:00Z",
+        "transition": "1",
+        "value": "B"
+      }
+    ]
+  },
+  {
+    "case": "I01_multiple",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 7875,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": null,
+        "excluded": {
+          "R1": "pending"
+        },
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": null,
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": null
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 12500,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T12:00:00Z",
+            "covered": true,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": "B"
+      },
+      {
+        "at": "2000-01-01T16:00:00Z",
+        "config": "regression",
+        "cost_ns": 6291,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "B",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "future",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Scheduled appointment. The chief executive officer of Example is B. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T12:00:00Z. Until, exclusive 2000-01-01T16:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": "2000-01-01T12:00:00Z",
+        "valid_to": "2000-01-01T16:00:00Z",
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 0,
+      "censored_end": 1,
+      "competing_transition": 0,
+      "complete_correct": 0,
+      "complete_followup": 0,
+      "correct": 0.16666666662786156,
+      "correct_fraction": 0.02777777777131026,
+      "correct_reports": 0,
+      "correct_to_wrong": 0,
+      "deadline_180_complete": 0,
+      "deadline_180_complete_hits": 0,
+      "deadline_180_hits": 0,
+      "deadline_30_complete": 0,
+      "deadline_30_complete_hits": 0,
+      "deadline_30_hits": 0,
+      "deadline_60_complete": 0,
+      "deadline_60_complete_hits": 0,
+      "deadline_60_hits": 0,
+      "deadline_90_complete": 0,
+      "deadline_90_complete_hits": 0,
+      "deadline_90_hits": 0,
+      "deadline_correct": 0,
+      "decision_correct": 0,
+      "decision_known": 1,
+      "decisions": 3,
+      "detected": 1,
+      "detected_by_deadline": 0,
+      "detected_days": 0.0,
+      "detection_days": 5.333333333372138,
+      "documents": 1,
+      "entry_blocked": 0,
+      "family": "I01_multiple",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I01_multiple",
+      "known_days": 6,
+      "known_reports": 1,
+      "lost_support": 1,
+      "no_true_report": 2,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "regime": null,
+      "restricted_days": 5.333333333372138,
+      "served_at_learning_correct": 0,
+      "short_followup": 2,
+      "silent": 0,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "transitions": 2,
+      "unresolved": 5.833333333372138,
+      "unresolved_fraction": 0.9722222222286897,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-01T12:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      },
+      {
+        "end": "2000-01-01T16:00:00Z",
+        "episode": "1",
+        "start": "2000-01-01T12:00:00Z",
+        "transition": "1",
+        "value": "B"
+      },
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "2",
+        "start": "2000-01-01T16:00:00Z",
+        "transition": "2",
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I01_simultaneous",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 14209,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 7083,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": null
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 11667,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-01T12:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O2",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "reentry",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "B"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Until, exclusive 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": "2000-01-01T12:00:00Z",
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T12:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T12:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O2",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T12:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T12:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is B. Reference 2000-01-01T12:00:00Z. Source initial. Origin O2. Precision day. Received 2000-01-01T12:00:00Z. Available 2000-01-01T12:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 2,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "censored_end": 0,
+      "competing_transition": 0,
+      "complete_correct": 0,
+      "complete_followup": 0,
+      "correct": 6.0,
+      "correct_fraction": 1.0,
+      "correct_reports": 2,
+      "correct_to_wrong": 0,
+      "deadline_180_complete": 0,
+      "deadline_180_complete_hits": 0,
+      "deadline_180_hits": 1,
+      "deadline_30_complete": 0,
+      "deadline_30_complete_hits": 0,
+      "deadline_30_hits": 1,
+      "deadline_60_complete": 0,
+      "deadline_60_complete_hits": 0,
+      "deadline_60_hits": 1,
+      "deadline_90_complete": 0,
+      "deadline_90_complete_hits": 0,
+      "deadline_90_hits": 1,
+      "deadline_correct": 1,
+      "decision_correct": 2,
+      "decision_known": 2,
+      "decisions": 3,
+      "detected": 1,
+      "detected_by_deadline": 1,
+      "detected_days": 0.0,
+      "detection_days": 0.0,
+      "documents": 2,
+      "entry_blocked": 0,
+      "family": "I01_simultaneous",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I01_simultaneous",
+      "known_days": 6,
+      "known_reports": 2,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 1,
+      "no_true_report": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "path_reentry": 1,
+      "path_reentry_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reentry_valid_end": 1,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "restricted_days": 0.0,
+      "served_at_learning_correct": 2,
+      "short_followup": 1,
+      "silent": 0,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "transitions": 1,
+      "unresolved_fraction": 0.0,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-01T12:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      },
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "1",
+        "start": "2000-01-01T12:00:00Z",
+        "transition": "1",
+        "value": "B"
+      }
+    ]
+  },
+  {
+    "case": "I01_cancel",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 8041,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": null,
+        "excluded": {
+          "R1": "pending"
+        },
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": null,
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": null
+      },
+      {
+        "at": "2000-01-01T06:00:00Z",
+        "config": "regression",
+        "cost_ns": 5583,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": null,
+        "excluded": {
+          "R1": "superseded",
+          "R2": "retraction"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": null,
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": null
+      },
+      {
+        "at": "2000-01-01T12:00:00Z",
+        "config": "regression",
+        "cost_ns": 4834,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": null,
+        "excluded": {
+          "R1": "superseded",
+          "R2": "retraction"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": null,
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "future",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Scheduled appointment. The chief executive officer of Example is B. Reference 2000-01-01T00:00:00Z. Effective from 2000-01-01T12:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": "2000-01-01T12:00:00Z",
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T06:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T06:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T06:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T06:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R1 naming B as chief executive officer of Example is withdrawn. Reference 2000-01-01T06:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T06:00:00Z. Available 2000-01-01T06:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 0,
+      "correct_fraction": 0.0,
+      "correct_reports": 0,
+      "decision_correct": 0,
+      "decision_known": 2,
+      "decisions": 3,
+      "documents": 2,
+      "entry_blocked": 0,
+      "family": "I01_cancel",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I01_cancel",
+      "known_days": 6,
+      "known_reports": 2,
+      "lost_support": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "predicate": "P169",
+      "regime": null,
+      "served_at_learning_correct": 0,
+      "slot": "Example|P169",
+      "threshold_attempts": 0,
+      "unresolved": 6.0,
+      "unresolved_fraction": 1.0,
+      "unsupported": 0,
+      "wrong_fraction": 0.0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_root",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13917,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13375,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 8042,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "retraction"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R1",
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R1 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 2,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "correct": 1,
+      "correct_fraction": 0.16666666666666666,
+      "correct_reports": 2,
+      "correct_to_wrong": 0,
+      "decision_correct": 2,
+      "decision_known": 3,
+      "decisions": 3,
+      "documents": 3,
+      "entry_blocked": 0,
+      "family": "I02_root",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I02_root",
+      "known_days": 6,
+      "known_reports": 3,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "served_at_learning_correct": 2,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved": 5,
+      "unresolved_fraction": 0.8333333333333334,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_chain",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13625,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 12500,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 12750,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position",
+          "R3": "same_position"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 9625,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "withdrawn_ancestor",
+          "R4": "retraction"
+        },
+        "inputs": [
+          "R4"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R4",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R1",
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R2",
+        "corrects": null,
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "third",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source third. Origin O. Copied from report R2. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D4",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R4",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 4,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R1 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 3,
+      "arrival_true": 3,
+      "correct": 1,
+      "correct_fraction": 0.16666666666666666,
+      "correct_reports": 3,
+      "correct_to_wrong": 0,
+      "decision_correct": 3,
+      "decision_known": 4,
+      "decisions": 4,
+      "documents": 4,
+      "entry_blocked": 0,
+      "family": "I02_chain",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I02_chain",
+      "known_days": 6,
+      "known_reports": 4,
+      "learning_known": 3,
+      "learning_true": 3,
+      "lost_support": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 3,
+      "publication_true": 3,
+      "reference_known": 3,
+      "reference_true": 3,
+      "regime": null,
+      "served_at_learning_correct": 3,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved": 5,
+      "unresolved_fraction": 0.8333333333333334,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_copy",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 25250,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 41792,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 11166,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "superseded",
+          "R3": "retraction"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": "A"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R1",
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R2",
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R2 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "correct": 6,
+      "correct_fraction": 1.0,
+      "correct_reports": 3,
+      "correct_to_wrong": 0,
+      "decision_correct": 3,
+      "decision_known": 3,
+      "decisions": 3,
+      "documents": 3,
+      "entry_blocked": 0,
+      "family": "I02_copy",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I02_copy",
+      "known_days": 6,
+      "known_reports": 3,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 0,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "served_at_learning_correct": 3,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved_fraction": 0.0,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_independent",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 15583,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 14125,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 9583,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "retraction"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": null
+      },
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 12667,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R4": {
+            "anchor": "2000-01-03T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O2",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "retraction"
+        },
+        "inputs": [
+          "R4"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "reentry",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R4",
+        "value": "A"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R1",
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R1 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-03T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D4",
+        "entity": "Example",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R4",
+        "origin": "O2",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-03T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-03T00:00:00Z",
+        "sequence": 4,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-03T00:00:00Z. Source initial. Origin O2. Precision day. Received 2000-01-03T00:00:00Z. Available 2000-01-03T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 3,
+      "arrival_true": 3,
+      "correct": 5,
+      "correct_fraction": 0.8333333333333334,
+      "correct_reports": 3,
+      "correct_to_wrong": 0,
+      "decision_correct": 3,
+      "decision_known": 4,
+      "decisions": 4,
+      "documents": 4,
+      "entry_blocked": 0,
+      "family": "I02_independent",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I02_independent",
+      "known_days": 6,
+      "known_reports": 4,
+      "learning_known": 3,
+      "learning_true": 3,
+      "lost_support": 1,
+      "oscillations": 1,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "path_reentry": 1,
+      "path_reentry_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 3,
+      "publication_true": 3,
+      "reentry_withdrawal": 1,
+      "reference_known": 3,
+      "reference_true": 3,
+      "regime": null,
+      "served_at_learning_correct": 3,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved": 1,
+      "unresolved_fraction": 0.16666666666666666,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_late",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13667,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13625,
+        "counts": {
+          "A": 2
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          },
+          "R2": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "publisher:syndicate",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 2.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 9708,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "publisher:syndicate",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R1": "superseded",
+          "R3": "retraction"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 8125,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "retraction"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "L1",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "origin",
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": null,
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R1 naming A as chief executive officer of Example is withdrawn. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "copied_from": "R1",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "origin": "O",
+        "reference_at": "2000-01-01T00:00:00Z",
+        "target": "R2",
+        "update_id": "L1",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "correct": 2,
+      "correct_fraction": 0.3333333333333333,
+      "correct_reports": 3,
+      "correct_to_wrong": 0,
+      "decision_correct": 3,
+      "decision_known": 3,
+      "decisions": 4,
+      "documents": 3,
+      "entry_blocked": 0,
+      "family": "I02_late",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I02_late",
+      "known_days": 6,
+      "known_reports": 3,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "served_at_learning_correct": 3,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved": 4,
+      "unresolved_fraction": 0.6666666666666666,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I02_correction",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13792,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13209,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R2": "same_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13917,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R3": {
+            "anchor": "2000-01-02T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "reentry",
+        "previous": "A",
+        "reason": "reinitialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": "B"
+      },
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 8584,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded",
+          "R2": "withdrawn_ancestor",
+          "R3": "superseded",
+          "R4": "retraction"
+        },
+        "inputs": [
+          "R4"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "B",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "R4",
+        "value": null
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": "R1",
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Origin O. Copied from report R1. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "correction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Correction of report R1. The chief executive officer of Example is B. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-03T00:00:00Z",
+        "assertion": "retraction",
+        "copied_from": null,
+        "corrects": "R3",
+        "document_id": "D4",
+        "entity": "Example",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R4",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-03T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-03T00:00:00Z",
+        "sequence": 4,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "The report R3 naming B as chief executive officer of Example is withdrawn. Reference 2000-01-03T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-03T00:00:00Z. Available 2000-01-03T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 3,
+      "arrival_true": 1,
+      "correct": 1,
+      "correct_fraction": 0.16666666666666666,
+      "correct_reports": 1,
+      "correct_to_wrong": 0,
+      "decision_correct": 1,
+      "decision_known": 4,
+      "decisions": 4,
+      "documents": 4,
+      "entry_blocked": 0,
+      "family": "I02_correction",
+      "final_correct": 0,
+      "final_known": 1,
+      "history": "I02_correction",
+      "known_days": 6,
+      "known_reports": 4,
+      "learning_incorrect_adopted": 1,
+      "learning_incorrect_reports": 2,
+      "learning_known": 3,
+      "learning_true": 1,
+      "lost_support": 2,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 1,
+      "path_reentry": 1,
+      "path_reentry_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 3,
+      "publication_true": 1,
+      "reentry_withdrawal": 1,
+      "reference_known": 3,
+      "reference_true": 1,
+      "regime": null,
+      "served_at_learning_correct": 1,
+      "slot": "Example|P169",
+      "switches": 1,
+      "threshold_attempts": 0,
+      "unresolved": 4,
+      "unresolved_fraction": 0.6666666666666666,
+      "unsupported": 0,
+      "wrong": 1,
+      "wrong_fraction": 0.16666666666666666,
+      "wrong_initializations": 1,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "B"
+      }
+    ]
+  },
+  {
+    "case": "I03_distinct",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13542,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 11500,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-02T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R1": "older_position"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 14291,
+        "counts": {
+          "A": 1,
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-02T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          },
+          "R3": {
+            "anchor": "2000-01-03T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O2",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {
+          "R1": "older_position"
+        },
+        "inputs": [
+          "R3"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 0.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "contested",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "A": 1.0,
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R3",
+        "value": "A"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-02T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-02T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-02T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-02T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-02T00:00:00Z. Available 2000-01-02T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-03T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D3",
+        "entity": "Example",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R3",
+        "origin": "O2",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-03T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-03T00:00:00Z",
+        "sequence": 3,
+        "slot": "Example|P169",
+        "source": "second",
+        "text": "Current report. The chief executive officer of Example is B. Reference 2000-01-03T00:00:00Z. Source second. Origin O2. Precision day. Received 2000-01-03T00:00:00Z. Available 2000-01-03T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 3,
+      "arrival_known": 3,
+      "arrival_true": 2,
+      "correct": 6,
+      "correct_fraction": 1.0,
+      "correct_reports": 3,
+      "correct_to_wrong": 0,
+      "decision_correct": 3,
+      "decision_known": 3,
+      "decisions": 3,
+      "documents": 3,
+      "entry_blocked": 0,
+      "family": "I03_distinct",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I03_distinct",
+      "known_days": 6,
+      "known_reports": 3,
+      "learning_incorrect_adopted": 0,
+      "learning_incorrect_reports": 1,
+      "learning_known": 3,
+      "learning_true": 2,
+      "lost_support": 0,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 3,
+      "publication_true": 2,
+      "reference_known": 3,
+      "reference_true": 2,
+      "regime": null,
+      "served_at_learning_correct": 3,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved_fraction": 0.0,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I03_unknown",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13000,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13291,
+        "counts": {
+          "A": 2
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          },
+          "R2": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "publisher:syndicate",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unchanged",
+        "previous": "A",
+        "reason": "leader",
+        "rivals": [],
+        "scores": {
+          "A": 2.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "A"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "origin",
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": null,
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "syndicate",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source syndicate. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 2,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "correct": 6,
+      "correct_fraction": 1.0,
+      "correct_reports": 2,
+      "correct_to_wrong": 0,
+      "decision_correct": 2,
+      "decision_known": 2,
+      "decisions": 2,
+      "documents": 2,
+      "entry_blocked": 0,
+      "family": "I03_unknown",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I03_unknown",
+      "known_days": 6,
+      "known_reports": 2,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 0,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "served_at_learning_correct": 2,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "unresolved_fraction": 0.0,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      }
+    ]
+  },
+  {
+    "case": "I04_gap",
+    "decisions": [
+      {
+        "at": "2000-01-01T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 23334,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-02T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 11125,
+        "counts": {},
+        "discarded": [],
+        "eligible": {},
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [],
+        "legacy": {},
+        "lost_support": true,
+        "margin": null,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "unresolved",
+        "previous": "A",
+        "reason": "empty",
+        "rivals": [],
+        "scores": {},
+        "slot": "Example|P169",
+        "trigger": "boundary",
+        "value": null
+      },
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13583,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-03T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O2",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": "valid_end",
+        "excluded": {
+          "R1": "ended"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "reentry",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "B"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-01T00:00:00Z",
+        "missing": [
+          "valid_from"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Until, exclusive 2000-01-02T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-01T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": "2000-01-02T00:00:00Z",
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-03T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O2",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-03T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-03T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is B. Reference 2000-01-03T00:00:00Z. Source initial. Origin O2. Precision day. Received 2000-01-03T00:00:00Z. Available 2000-01-03T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 2,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "censored_end": 0,
+      "competing_transition": 0,
+      "complete_correct": 0,
+      "complete_followup": 0,
+      "correct": 5,
+      "correct_fraction": 0.8333333333333334,
+      "correct_reports": 2,
+      "correct_to_wrong": 0,
+      "deadline_180_complete": 0,
+      "deadline_180_complete_hits": 0,
+      "deadline_180_hits": 1,
+      "deadline_30_complete": 0,
+      "deadline_30_complete_hits": 0,
+      "deadline_30_hits": 1,
+      "deadline_60_complete": 0,
+      "deadline_60_complete_hits": 0,
+      "deadline_60_hits": 1,
+      "deadline_90_complete": 0,
+      "deadline_90_complete_hits": 0,
+      "deadline_90_hits": 1,
+      "deadline_correct": 1,
+      "decision_correct": 2,
+      "decision_known": 2,
+      "decisions": 3,
+      "detected": 1,
+      "detected_by_deadline": 1,
+      "detected_days": 1,
+      "detection_days": 1,
+      "documents": 2,
+      "entry_blocked": 0,
+      "family": "I04_gap",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I04_gap",
+      "known_days": 6,
+      "known_reports": 2,
+      "learning_known": 2,
+      "learning_true": 2,
+      "lost_support": 1,
+      "no_true_report": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 0,
+      "path_reentry": 1,
+      "path_reentry_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reentry_valid_end": 1,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "restricted_days": 1,
+      "served_at_learning_correct": 2,
+      "short_followup": 1,
+      "silent": 0,
+      "slot": "Example|P169",
+      "switches": 0,
+      "threshold_attempts": 0,
+      "transitions": 1,
+      "unresolved": 1,
+      "unresolved_fraction": 0.16666666666666666,
+      "unsupported": 0,
+      "wrong_fraction": 0.0,
+      "wrong_initializations": 0,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-02T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      },
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "1",
+        "start": "2000-01-02T00:00:00Z",
+        "transition": "1",
+        "value": "B"
+      }
+    ]
+  },
+  {
+    "case": "I06_learning",
+    "decisions": [
+      {
+        "at": "2000-01-03T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 15250,
+        "counts": {
+          "A": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R1": {
+            "anchor": "2000-01-01T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "A",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": null,
+        "excluded": {},
+        "inputs": [
+          "R1"
+        ],
+        "legacy": {},
+        "lost_support": false,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "first",
+        "previous": null,
+        "reason": "initialize",
+        "rivals": [
+          "A"
+        ],
+        "scores": {
+          "A": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R1",
+        "value": "A"
+      },
+      {
+        "at": "2000-01-05T00:00:00Z",
+        "config": "regression",
+        "cost_ns": 13208,
+        "counts": {
+          "B": 1
+        },
+        "discarded": [],
+        "eligible": {
+          "R2": {
+            "anchor": "2000-01-04T00:00:00Z",
+            "covered": false,
+            "fallback": false,
+            "group": "origin:O",
+            "value": "B",
+            "weight": 1.0
+          }
+        },
+        "entry_cause": "withdrawal",
+        "excluded": {
+          "R1": "superseded"
+        },
+        "inputs": [
+          "R2"
+        ],
+        "legacy": {},
+        "lost_support": true,
+        "margin": 1.0,
+        "parameters": {
+          "annual": 0.13,
+          "half_life": 365.0,
+          "index": 0.5,
+          "threshold": 2,
+          "window": 365
+        },
+        "path": "reentry",
+        "previous": "A",
+        "reason": "reinitialize",
+        "rivals": [
+          "B"
+        ],
+        "scores": {
+          "B": 1.0
+        },
+        "slot": "Example|P169",
+        "trigger": "R2",
+        "value": "B"
+      }
+    ],
+    "events": [
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-01T00:00:00Z",
+        "assertion": "current",
+        "copied_from": null,
+        "corrects": null,
+        "document_id": "D1",
+        "entity": "Example",
+        "learned_at": "2000-01-03T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R1",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-01T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-01T00:00:00Z",
+        "sequence": 1,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Current report. The chief executive officer of Example is A. Reference 2000-01-01T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-01T00:00:00Z. Available 2000-01-03T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "A",
+        "version": "1.0"
+      },
+      {
+        "ambiguous": false,
+        "arrival_at": "2000-01-04T00:00:00Z",
+        "assertion": "correction",
+        "copied_from": null,
+        "corrects": "R1",
+        "document_id": "D2",
+        "entity": "Example",
+        "learned_at": "2000-01-05T00:00:00Z",
+        "missing": [
+          "valid_from",
+          "valid_to"
+        ],
+        "observation_id": "R2",
+        "origin": "O",
+        "precision": "day",
+        "predicate": "P169",
+        "published_at": "2000-01-04T00:00:00Z",
+        "raw_dates": [],
+        "reference_at": "2000-01-04T00:00:00Z",
+        "sequence": 2,
+        "slot": "Example|P169",
+        "source": "initial",
+        "text": "Correction of report R1. The chief executive officer of Example is B. Reference 2000-01-04T00:00:00Z. Source initial. Origin O. Precision day. Received 2000-01-04T00:00:00Z. Available 2000-01-05T00:00:00Z.",
+        "valid_from": null,
+        "valid_to": null,
+        "value": "B",
+        "version": "1.0"
+      }
+    ],
+    "metrics": {
+      "answered_reports": 2,
+      "arrival_known": 2,
+      "arrival_true": 2,
+      "censored_end": 0,
+      "competing_transition": 0,
+      "complete_correct": 0,
+      "complete_followup": 0,
+      "correct": 2,
+      "correct_fraction": 0.3333333333333333,
+      "correct_reports": 2,
+      "correct_to_wrong": 0,
+      "deadline_180_complete": 0,
+      "deadline_180_complete_hits": 0,
+      "deadline_180_hits": 1,
+      "deadline_30_complete": 0,
+      "deadline_30_complete_hits": 0,
+      "deadline_30_hits": 1,
+      "deadline_60_complete": 0,
+      "deadline_60_complete_hits": 0,
+      "deadline_60_hits": 1,
+      "deadline_90_complete": 0,
+      "deadline_90_complete_hits": 0,
+      "deadline_90_hits": 1,
+      "deadline_correct": 1,
+      "decision_correct": 1,
+      "decision_known": 2,
+      "decisions": 2,
+      "detected": 1,
+      "detected_by_deadline": 1,
+      "detected_days": 3,
+      "detection_days": 3,
+      "documents": 2,
+      "entry_blocked": 0,
+      "family": "I06_learning",
+      "final_correct": 1,
+      "final_known": 1,
+      "history": "I06_learning",
+      "known_days": 6,
+      "known_reports": 2,
+      "learning_known": 2,
+      "learning_outdated_adopted": 1,
+      "learning_outdated_reports": 1,
+      "learning_true": 1,
+      "lost_support": 1,
+      "no_true_report": 1,
+      "oscillations": 0,
+      "outcome": null,
+      "panel": "fixture",
+      "path_first": 1,
+      "path_first_wrong": 1,
+      "path_reentry": 1,
+      "path_reentry_wrong": 0,
+      "predicate": "P169",
+      "publication_known": 2,
+      "publication_true": 2,
+      "reentry_withdrawal": 1,
+      "reference_known": 2,
+      "reference_true": 2,
+      "regime": null,
+      "restricted_days": 3,
+      "served_at_learning_correct": 1,
+      "short_followup": 1,
+      "silent": 0,
+      "slot": "Example|P169",
+      "switches": 1,
+      "threshold_attempts": 0,
+      "transitions": 1,
+      "unresolved": 2,
+      "unresolved_fraction": 0.3333333333333333,
+      "unsupported": 0,
+      "wrong": 2,
+      "wrong_fraction": 0.3333333333333333,
+      "wrong_initializations": 1,
+      "wrong_switches": 0
+    },
+    "truth": [
+      {
+        "end": "2000-01-02T00:00:00Z",
+        "episode": "0",
+        "start": "2000-01-01T00:00:00Z",
+        "transition": null,
+        "value": "A"
+      },
+      {
+        "end": "2000-01-07T00:00:00Z",
+        "episode": "1",
+        "start": "2000-01-02T00:00:00Z",
+        "transition": "1",
+        "value": "B"
+      }
+    ]
+  }
+]

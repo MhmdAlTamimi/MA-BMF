@@ -1,0 +1,9 @@
+issue,before,after,status,evidence
+I01,Missed subdaily boundary,Ordered timestamp queue,corrected,"I01_expiry, I01_activation"
+I02,Dependent copy still eligible,Exclude known withdrawn ancestors,corrected for known pure copies,"I02_root, I02_late"
+I03,Mixed provenance and repeated origin,Root positions and origin cap,investigated,"I03_unknown, I03_distinct"
+I04,Re-entry bypassed switching threshold,Track first entry and guard later entry,investigated,I04_gap
+I05,Absolute source paths,Relative hashes and historical Git fallback,corrected,relocated verification
+I06,Arrival truth used for decisions,Separate learning and served-state metrics,corrected,I06_learning
+I07,Wrong duration omitted,Explicit wrong and unresolved axes,corrected,frontier.csv
+I08,Equal evidence assumed,Temporal and margin sensitivities,open,paired.csv

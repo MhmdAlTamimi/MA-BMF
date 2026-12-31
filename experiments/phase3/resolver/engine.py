@@ -1,5 +1,6 @@
 """Observable-prefix replay. This module has no evaluation or dataset-generator imports."""
 from collections import defaultdict
+from heapq import heappop, heappush
 from dataclasses import asdict
 from pathlib import Path
 from time import perf_counter_ns
@@ -37,6 +38,10 @@ class Resolver:
         self.legacy = History() if config.method in ("w1", "annual") else None
         self.by_id = {}
         self.next = defaultdict(set)
+        self.queue = []
+        self.seen_answer = set()
+        self.lapse = {}
+        self.boundary_kind = defaultdict(set)
         self.trace = []
         self.last_wake = None
 
@@ -53,7 +58,18 @@ class Resolver:
         self.by_id[key] = slot
         for t in deadlines(ledger.current[key], self.config, self.params[slot]):
             if t > event.learned_at:
+                if t not in self.next:
+                    heappush(self.queue, t)
                 self.next[t].add(slot)
+                obs = ledger.current[key]
+                kind = (
+                    "valid_end"
+                    if t == obs.valid_to
+                    else "activation"
+                    if t == obs.valid_from
+                    else "window"
+                )
+                self.boundary_kind[t, slot].add(kind)
         return slot
 
     def evaluate(self, slot, now, trigger, incoming=()):
@@ -64,7 +80,15 @@ class Resolver:
         scores, counts, eligible, excluded, latest = positions(
             ledger, now, self.config, params
         )
-        answer = decide(scores, counts, old, self.config, params["threshold"], latest)
+        answer = decide(
+            scores,
+            counts,
+            old,
+            self.config,
+            params["threshold"],
+            latest,
+            slot in self.seen_answer,
+        )
         details = {}
         if self.legacy:
             answer, details = self.legacy.judge(
@@ -79,6 +103,35 @@ class Resolver:
                 eligible,
             )
         value, reason, rivals, margin = answer
+        # I04. Preserve prior acceptance across empty intervals.
+        if old and old not in scores:
+            causes = {
+                excluded.get(key) for key, o in ledger.current.items() if o.value == old
+            }
+            if "superseded" in causes or "withdrawn_ancestor" in causes:
+                self.lapse[slot] = "withdrawal"
+            elif "ended" in causes and "valid_end" in self.boundary_kind.get(
+                (now, slot), ()
+            ):
+                self.lapse[slot] = "valid_end"
+            elif "window" in causes and trigger == "boundary":
+                self.lapse[slot] = "window"
+            else:
+                self.lapse[slot] = "position_change"
+        origin = self.lapse.get(slot)
+        path = "unchanged"
+        if value and value != old:
+            path = (
+                "first"
+                if slot not in self.seen_answer
+                else "switch"
+                if old in scores
+                else "reentry"
+            )
+            self.seen_answer.add(slot)
+            self.lapse.pop(slot, None)
+        elif not value:
+            path = "unresolved"
         self.states[slot] = value
         discarded = []
         if not self.config.reuse:
@@ -95,6 +148,8 @@ class Resolver:
             previous=old,
             value=value,
             reason=reason,
+            path=path,
+            entry_cause=origin,
             lost_support=bool(old and old not in scores),
             eligible=eligible,
             excluded=excluded,
@@ -148,8 +203,11 @@ class Resolver:
         if self.last_wake == now:
             return
         self.last_wake = now
-        for slot in sorted(self.next.pop(now, set())):
-            self.evaluate(slot, now, "boundary")
+        # I01. Drain every due boundary before a same-time observation or query.
+        while self.queue and self.queue[0] <= now:
+            due = heappop(self.queue)
+            for slot in sorted(self.next.pop(due)):
+                self.evaluate(slot, due, "boundary")
         # With only decaying positions every weight scales by the same factor.
         # A positive raw or log lead can only shrink, so no new switch is possible.
         # Recheck mixed interval/snapshot support on each calendar read.

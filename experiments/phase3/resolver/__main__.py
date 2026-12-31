@@ -175,7 +175,7 @@ def run():
         fold_seed=33017,
         bootstrap_draws=5000,
         code={
-            str(p): digest(p)
+            str(p.resolve().relative_to(Path.cwd())): digest(p)
             for p in [*sorted(CODE.glob("*.py")), Path("src/mabmf/belief.py")]
         },
         input_manifests={
@@ -204,16 +204,33 @@ def run():
     )
 
 
+def verify_code(manifest):
+    """I05. Resolve historic absolute paths by their repository suffix and hash."""
+    for path, sha in manifest["code"].items():
+        p = Path(path)
+        if p.is_absolute():
+            require("experiments" in p.parts, "unrecognized historic module")
+            p = Path(*p.parts[p.parts.index("experiments") :])
+        require(not p.is_absolute() and ".." not in p.parts, "unsafe module path")
+        if p.is_file() and digest(p) == sha:
+            continue
+        # Legacy results were committed before the Phase 3.4 fixes.
+        if manifest["run"] not in (
+            "20261231T184526.660858Z",
+            "20261231T184253.665517Z",
+        ):
+            raise ValueError("code drift")
+        blob = subprocess.check_output(["git", "show", "1e7fb55:" + str(p)])
+        require(hashlib.sha256(blob).hexdigest() == sha, "historic code drift")
+
+
 def rescore(out):
     manifest = json.loads((out / "manifest.json").read_text())
     require(
         all(digest(out / path) == sha for path, sha in manifest["artifacts"].items()),
         "artifact integrity",
     )
-    require(
-        all(digest(Path(path)) == sha for path, sha in manifest["code"].items()),
-        "code drift",
-    )
+    verify_code(manifest)
     verify(ROOT / "development")
     stream, days, cache = inputs(ROOT / "development/visible")
     rows = {o.observation_id: o for o in stream if isinstance(o, Observation)}
@@ -236,6 +253,7 @@ def rescore(out):
                 all(
                     (str(v) if v is not None else "") == expected[k]
                     for k, v in actual.items()
+                    if k in expected
                 ),
                 "metric mismatch",
             )
@@ -245,7 +263,12 @@ def rescore(out):
 
             def canonical(records):
                 return [
-                    {k: v for k, v in r.items() if k not in ("cost_ns", "run")}
+                    {
+                        k: v
+                        for k, v in r.items()
+                        if k not in ("cost_ns", "run")
+                        and (k not in ("path", "entry_cause") or "path" in logs[0])
+                    }
                     for r in records
                 ]
 

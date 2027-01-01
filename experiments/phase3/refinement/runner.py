@@ -1,5 +1,5 @@
 """Portable, development-only run and independent re-scoring."""
-import argparse, csv, gzip, hashlib, json, platform, resource, subprocess, sys, time, unittest
+import argparse, csv, json, resource, time, unittest
 from math import isclose
 from collections import defaultdict, Counter
 from datetime import datetime, timezone
@@ -18,6 +18,7 @@ from ..resolver.engine import inputs, decisions
 from ..resolver.metrics import score, strata
 from ..resolver.statistics import frontier
 from ..resolver.policy import Config
+from ..verification.provenance import ARCHIVE, check_archive, snapshot
 from ..schemas import Observation, read_rows, require, encode
 from .design import grid, REFS
 from .analysis import paired, profile, folds, nearest, duplicates
@@ -68,7 +69,6 @@ def canonical(records):
 
 def reference_compare(results, out):
     old = read_csv(OLD / "per_history.csv")
-    old_summary = read_csv(OLD / "aggregate.csv")
     by_method = defaultdict(dict)
     for r in old:
         if r["method"] in REFS:
@@ -271,6 +271,7 @@ def assess(out, rows, cache):
 
 def run():
     start = now()
+    provenance = snapshot("python3.11 -m experiments.phase3.refinement.runner")
     out = OUT / start.strftime("%Y%m%dT%H%M%S.%fZ")
     (out / "decisions").mkdir(parents=True)
     print("Run", out, flush=True)
@@ -304,22 +305,17 @@ def run():
         )
     table(out / "timing.csv", timings)
     assess(out, rows, cache)
-    code = [
-        *Path("experiments/phase3/refinement").glob("*.py"),
-        *Path("experiments/phase3/resolver").glob("*.py"),
-        *Path("experiments/phase3").glob("*.py"),
-        Path("src/mabmf/belief.py"),
-    ]
+    require(
+        all(digest(Path(k)) == v for k, v in provenance["code"].items()),
+        "source changed during run",
+    )
     manifest = dict(
         run=out.name,
-        commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        **provenance,
         start=start.isoformat(),
         end=now().isoformat(),
         seconds=(now() - start).total_seconds(),
         peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-        platform=sys.platform,
-        python=platform.python_version(),
-        dependencies="Python standard library, local MA-BMF modules",
         seed=34017,
         bootstrap_draws=5000,
         configurations=len(configs),
@@ -330,7 +326,6 @@ def run():
             failed=len(tests.failures) + len(tests.errors),
             skipped=len(tests.skipped),
         ),
-        code={str(p): digest(p) for p in sorted(code)},
         inputs={
             str(p): digest(p)
             for p in (
@@ -351,10 +346,15 @@ def run():
 
 
 def verify_run(out):
-    manifest = json.loads((out / "manifest.json").read_text())
+    historical = out.resolve() == ARCHIVE.resolve()
+    manifest = (
+        check_archive()
+        if historical
+        else json.loads((out / "manifest.json").read_text())
+    )
     for base, entries in (
         (out, manifest["artifacts"]),
-        (Path(), manifest["code"]),
+        (Path(), {} if historical else manifest["code"]),
         (Path(), manifest["inputs"]),
     ):
         for key, sha in entries.items():
@@ -366,10 +366,15 @@ def verify_run(out):
                 "integrity: " + key,
             )
     require(digest(SPEC) == manifest["specification"]["sha256"], "specification")
+    saved = json.loads((out / "configurations.json").read_text())
     require(
-        json.loads((out / "configurations.json").read_text())
-        == json.loads(encode([asdict(c) for c in grid()])),
-        "configuration drift",
+        digest(out / "configurations.json") == manifest["config_sha256"],
+        "configuration hash",
+    )
+    for config in saved:
+        config.setdefault("mask_dependencies", None)
+    require(
+        saved == json.loads(encode([asdict(c) for c in grid()])), "configuration drift"
     )
     stream, days, cache, rows = inputs_for_run()
     truth = list(read_rows(ROOT / "development/private/histories.jsonl"))

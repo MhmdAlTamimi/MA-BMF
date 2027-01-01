@@ -23,7 +23,7 @@ class Config:
     unknown: str = "publisher"
     masked: bool = False
     reuse: bool = True
-    minimum: int = 1
+    minimum: int = 1  # Eligible positions per value, before any origin cap.
     abstain_tie: bool = False
     missing: str = "publication"
     honor_interval: bool = True
@@ -31,6 +31,14 @@ class Config:
     entry: str = "D0"
     half_scale: float = 1.0
     exact_expiry: bool = False
+    # masked controls grouping. Older archives used it for both roles.
+    mask_dependencies: bool | None = None
+
+    @property
+    def dependencies_visible(self):
+        return not (
+            self.masked if self.mask_dependencies is None else self.mask_dependencies
+        )
 
     def __post_init__(self):
         for value, choices in (

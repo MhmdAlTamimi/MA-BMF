@@ -167,7 +167,11 @@ def positions(ledger, now, config, params):
     for key, o in ledger.current.items():
         ref = anchor(o, config)
         gid = group(o, config)
-        chain = ledger.lineage(o) if not config.masked else [key]
+        chain = (
+            ledger.lineage(o)
+            if config.dependencies_visible or not config.masked
+            else [key]
+        )
         if (
             config.grouping in ("root", "bounded_root")
             and o.origin
@@ -180,7 +184,9 @@ def positions(ledger, now, config, params):
             excluded[key] = "uncertain_scope"
         elif key in ledger.retracted:
             excluded[key] = "superseded"
-        elif any(parent in ledger.retracted for parent in chain[1:]):
+        elif config.dependencies_visible and any(
+            parent in ledger.retracted for parent in chain[1:]
+        ):
             excluded[key] = "withdrawn_ancestor"
         elif o.valid_from and o.valid_from > now:
             excluded[key] = "pending"
@@ -209,14 +215,18 @@ def positions(ledger, now, config, params):
             continue
         # Prefer the root and explicit continuing coverage, never select a value by ID.
         top.sort(
-            key=lambda o: (not bounded(o, config), bool(o.copied_from), o.sequence)
+            key=lambda o: (
+                not bounded(o, config),
+                not config.masked and bool(o.copied_from),
+                o.sequence,
+            )
         )
         chosen = top[0]
         for o in top[1:]:
             excluded[o.observation_id] = "same_position"
         key = chosen.observation_id
         if key in ledger.discarded or (
-            not config.masked and chosen.copied_from in ledger.discarded
+            config.dependencies_visible and chosen.copied_from in ledger.discarded
         ):
             excluded[key] = "discarded"
             continue
@@ -240,6 +250,7 @@ def positions(ledger, now, config, params):
             covered=bounded(chosen, config),
         )
         scores[chosen.value] += w
+        # One selected evidence position. G3 scales mass, never position counts.
         counts[chosen.value] += 1
         latest[most_recent].add(chosen.value)
     if config.grouping == "bounded_root":

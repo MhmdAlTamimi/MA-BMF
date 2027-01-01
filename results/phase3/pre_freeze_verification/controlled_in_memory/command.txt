@@ -1,0 +1,55 @@
+python3.11 -B - <<'PY'
+import os,sys,hashlib,json,unittest
+from pathlib import Path
+from unittest.mock import patch
+root=Path.cwd()
+data=root/'data'
+v1=data/'phase3/v1'
+pins={'development':'94e648a0a13350ed4abf4771e46fbe962688f2dfc1366f34f738708ec2239b49',
+      'fixtures':'c87c68abd615eff135e9b285d52a8d6381abedae627d4968ef8f3db7be2c9a0d'}
+allowed={v1/s/'manifest.json' for s in pins}
+def guard(event,args):
+    if event in ('os.remove','os.mkdir','os.rmdir','os.rename','os.link','os.symlink','os.truncate','subprocess.Popen','os.system'):
+        raise PermissionError(event)
+    if event=='open' and args[2] & (os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC|os.O_APPEND):
+        raise PermissionError('writes disabled')
+    if event in ('open','os.listdir','os.scandir') and args and isinstance(args[0],(str,bytes)):
+        path=Path(os.path.abspath(os.fsdecode(args[0])))
+        if path.is_relative_to(data) and (path not in allowed or path.resolve()!=path):
+            raise PermissionError('outside permitted dataset files')
+sys.addaudithook(guard)
+def verify(stage):
+    result={}
+    for s,pin in pins.items():
+        folder=v1/s
+        raw=(folder/'manifest.json').read_bytes()
+        assert hashlib.sha256(raw).hexdigest()==pin
+        manifest=json.loads(raw)
+        assert manifest['split']==s
+        for name,expected in manifest['files'].items():
+            f=folder/name
+            assert not Path(name).is_absolute() and '..' not in f.parts
+            allowed.add(f)
+            result[f]=hashlib.sha256(f.read_bytes()).hexdigest()
+            assert result[f]==expected,name
+        print(stage,s,len(manifest['files']),'files matched, manifest SHA-256',pin,flush=True)
+    return result
+before=verify('BEFORE')
+try:
+    from experiments.phase3 import test_data as t
+    assert t.DEV.absolute()==v1/'development' and t.FIX.absolute()==v1/'fixtures'
+    original=t.build
+    for name,seed,label in [('test_reproduce',t.CONFIG['development_seed'],'development'),('test_disjoint',7352,'evaluation')]:
+        calls=[]
+        def guarded_build(actual_seed,actual_label):
+            assert (actual_seed,actual_label)==(seed,label) and not calls
+            calls.append(name)
+            return original(actual_seed,actual_label)
+        with patch.object(t,'build',guarded_build):
+            run=unittest.TextTestRunner(verbosity=2).run(unittest.TestSuite([t.DatasetTests(name)]))
+            assert run.wasSuccessful() and run.testsRun==1 and not run.skipped and calls==[name]
+        print(name,'verified single approved in-memory builder call',flush=True)
+finally:
+    assert before==verify('AFTER')
+    print('All 16 content hashes and both manifest hashes verified unchanged.')
+PY

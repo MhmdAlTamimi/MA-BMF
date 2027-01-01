@@ -4,10 +4,8 @@ import csv
 import gzip
 import hashlib
 import json
-import platform
 import resource
 import subprocess
-import sys
 import time
 import unittest
 from collections import defaultdict
@@ -23,7 +21,6 @@ from ..schemas import Observation, encode, read_rows, require
 
 ROOT = Path("data/phase3/v1")
 OUTPUT = Path("results/phase3/resolver_development")
-CODE = Path(__file__).parent
 
 
 def now():
@@ -75,7 +72,10 @@ def verify(folder):
 
 
 def run():
+    from ..verification.provenance import snapshot
+
     start = now()
+    provenance = snapshot("python3.11 -m experiments.phase3.resolver")
     out = OUTPUT / start.strftime("%Y%m%dT%H%M%S.%fZ")
     out.mkdir(parents=True)
     (out / "decisions").mkdir()
@@ -156,14 +156,12 @@ def run():
     )
     manifest = dict(
         run=out.name,
-        commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
-        python=platform.python_version(),
-        dependencies="standard library plus repository W1 score",
+        **provenance,
+        config_sha256=digest(out / "configurations.json"),
         start=start.isoformat(),
         end=now().isoformat(),
         seconds=(now() - start).total_seconds(),
         peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-        platform=sys.platform,
         tests=dict(
             count=tests.testsRun,
             failures=len(tests.failures),
@@ -174,10 +172,6 @@ def run():
         bootstrap_seed=33017,
         fold_seed=33017,
         bootstrap_draws=5000,
-        code={
-            str(p.resolve().relative_to(Path.cwd())): digest(p)
-            for p in [*sorted(CODE.glob("*.py")), Path("src/mabmf/belief.py")]
-        },
         input_manifests={
             s: digest(ROOT / s / "manifest.json") for s in ("development", "fixtures")
         },

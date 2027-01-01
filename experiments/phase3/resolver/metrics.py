@@ -32,9 +32,16 @@ def score(history, trace, rows):
     dates = sorted(changes)
     values = [changes[t] for t in dates]
 
-    def served(t):
-        index = bisect_right(dates, t) - 1
+    def served(t, *, before=False):
+        # For a half-open endpoint exclude every action at that timestamp.
+        index = (bisect_left if before else bisect_right)(dates, t) - 1
         return values[index] if index >= 0 else None
+
+    def deadline_state(start, stop, days):
+        deadline = start + days
+        if deadline >= stop:
+            return served(stop, before=True)
+        return served(deadline)
 
     def segments(a, b):
         cuts = [a, *dates[bisect_right(dates, a) : bisect_left(dates, b)], b]
@@ -125,6 +132,8 @@ def score(history, trace, rows):
             stats["corrected_reports"] += v == truth
     for rec in trace:
         now = day(rec["at"])
+        if now == end:
+            continue
         p = next(p for p in periods if day(p["start"]) <= now < day(p["end"]))
         v, old = rec["value"], rec["previous"]
         stats["unsupported"] += bool(v and v not in rec["scores"])
@@ -149,24 +158,25 @@ def score(history, trace, rows):
         a = day(event["at"])
         p = next(p for p in periods if p["transition"] == event["id"])
         b = day(p["end"])
-        until = min(a + 90, b - 1)
         target = event["destination"]
         stats["transitions"] += 1
         stats["silent"] += event["silent"]
         stats["no_true_report"] += not event["first_report"]
-        stats["deadline_correct"] += served(until) == target
+        correct_90 = deadline_state(a, b, 90) == target
+        stats["deadline_correct"] += correct_90
         for n in (30, 60, 90, 180):
             name = f"deadline_{n}"
-            success = served(min(a + n, b - 1)) == target
+            success = deadline_state(a, b, n) == target
             stats[name + "_hits"] += success
             stats[name + "_complete"] += b > a + n
             stats[name + "_complete_hits"] += success and b > a + n
         stats["short_followup"] += b <= a + 90
         stats["complete_followup"] += b > a + 90
-        stats["complete_correct"] += b > a + 90 and served(until) == target
+        stats["complete_correct"] += b > a + 90 and correct_90
         detected = next((left for left, _, v in segments(a, b) if v == target), None)
         stats["detected"] += detected is not None
-        stats["detected_by_deadline"] += detected is not None and detected <= until
+        # segments already excludes b, even when b is the nominal deadline.
+        stats["detected_by_deadline"] += detected is not None and detected <= a + 90
         stats["censored_end"] += detected is None and b == end
         stats["competing_transition"] += detected is None and b < end
         stats["detection_days"] += detected - a if detected is not None else b - a
@@ -207,7 +217,8 @@ def score(history, trace, rows):
             == next(p["value"] for p in periods if day(p["start"]) <= b < day(p["end"]))
         )
     stats["final_correct"] = int(
-        periods[-1]["value"] is not None and served(end - 1) == periods[-1]["value"]
+        periods[-1]["value"] is not None
+        and served(end, before=True) == periods[-1]["value"]
     )
     stats["final_known"] = int(periods[-1]["value"] is not None)
     stats["known_days"] = end - start - stats["unknown"]

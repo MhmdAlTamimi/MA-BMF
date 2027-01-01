@@ -285,6 +285,7 @@ def duplicates(h, records):
         for key in ("root", "origin", "cause"):
             values = [lookup[i][key] for i in ids if lookup[i][key]]
             count[key + "_duplicate"] += len(set(values)) < len(values)
-        count["known_copy_positions"] += sum(lookup[i]["root"] != i for i in ids)
+        # Includes hidden copying, even when no public link exists.
+        count["evaluator_copy_positions"] += sum(lookup[i]["root"] != i for i in ids)
         count["multiple_positions"] += len(ids) > 1
     return dict(history=h["history_id"], slot=h["slot"], **count)

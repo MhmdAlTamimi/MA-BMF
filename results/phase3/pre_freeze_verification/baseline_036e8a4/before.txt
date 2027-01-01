@@ -1,0 +1,15 @@
+macOS-27.2.1-arm64-arm-64bit 3.11.9 (main, Apr  2 2024, 08:25:04) [Clang 15.0.0 (clang-1500.3.9.4)]
+code 26 matched
+inputs 4 matched
+artifacts 95 matched
+archived grid, specification and datasets 3051
+I01_multiple True [('2000-01-01T00:00:00Z', None, {}), ('2000-01-01T12:00:00Z', 'B', {'B': 1.0}), ('2000-01-01T16:00:00Z', None, {})] 0 0
+I01_multiple False [('2000-01-01T00:00:00Z', None, {}), ('2000-01-01T12:00:00Z', 'B', {'B': 1.0}), ('2000-01-01T16:00:00Z', None, {})] 0 0
+I01_activation True [('2000-01-01T00:00:00Z', None, {}), ('2000-01-01T12:00:00Z', 'B', {'B': 1.0})] 1 1
+I01_activation False [('2000-01-01T00:00:00Z', None, {}), ('2000-01-01T12:00:00Z', 'B', {'B': 1.0})] 1 1
+I02_root True [('2000-01-01T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-01T00:00:00Z', 'A', {'A': 2.0}), ('2000-01-02T00:00:00Z', 'A', {'A': 1.0})] None None
+I02_root False [('2000-01-01T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-01T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-02T00:00:00Z', None, {})] None None
+I02_late True [('2000-01-01T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-01T00:00:00Z', 'A', {'A': 2.0}), ('2000-01-02T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-03T00:00:00Z', 'A', {'A': 1.0})] None None
+I02_late False [('2000-01-01T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-01T00:00:00Z', 'A', {'A': 2.0}), ('2000-01-02T00:00:00Z', 'A', {'A': 1.0}), ('2000-01-03T00:00:00Z', None, {})] None None
+six-hour
+{'deadline_correct': 0, 'detected': 1, 'detected_by_deadline': 0, 'correct': 0.25, 'transitions': 2}

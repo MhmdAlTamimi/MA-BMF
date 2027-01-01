@@ -1,0 +1,67 @@
+{
+  "scope": "Researcher-approved exception for two in-memory tests only",
+  "record_type": "Retrospective transcription of the accepted controlled verification",
+  "command_file": "command.txt",
+  "python": "3.11.9",
+  "python_bytecode_writes": false,
+  "checks": [
+    "Restricted data reads to the two pinned manifests and their listed files",
+    "Blocked Python write opens, selected filesystem mutations and process launches",
+    "Checked the builder argument pair and exactly one call per test",
+    "Matched the manifest and file digests before and after execution",
+    "Compared both file digest maps for equality in a finally block"
+  ],
+  "initial_attempt": {
+    "status": "harness error",
+    "cause": "Direct invocation omitted setUpClass, leaving self.dev unset",
+    "builder_calls": 0,
+    "hashes_unchanged": true
+  },
+  "accepted_run": {
+    "tests": [
+      {
+        "name": "experiments.phase3.test_data.DatasetTests.test_reproduce",
+        "seed_source": "CONFIG['development_seed']",
+        "split": "development",
+        "builder_calls": 1,
+        "seconds": 0.787,
+        "passed": true
+      },
+      {
+        "name": "experiments.phase3.test_data.DatasetTests.test_disjoint",
+        "dummy_seed": 7352,
+        "split": "artificial dummy",
+        "builder_label": "evaluation",
+        "builder_offset": 7,
+        "builder_calls": 1,
+        "seconds": 1.574,
+        "passed": true
+      }
+    ],
+    "hashes": [
+      {
+        "split": "development",
+        "manifest": "data/phase3/v1/development/manifest.json",
+        "manifest_sha256_before": "94e648a0a13350ed4abf4771e46fbe962688f2dfc1366f34f738708ec2239b49",
+        "manifest_sha256_after": "94e648a0a13350ed4abf4771e46fbe962688f2dfc1366f34f738708ec2239b49",
+        "listed_files": 9,
+        "matched_before": 9,
+        "matched_after": 9,
+        "file_digest_maps_equal": true
+      },
+      {
+        "split": "fixtures",
+        "manifest": "data/phase3/v1/fixtures/manifest.json",
+        "manifest_sha256_before": "c87c68abd615eff135e9b285d52a8d6381abedae627d4968ef8f3db7be2c9a0d",
+        "manifest_sha256_after": "c87c68abd615eff135e9b285d52a8d6381abedae627d4968ef8f3db7be2c9a0d",
+        "listed_files": 7,
+        "matched_before": 7,
+        "matched_after": 7,
+        "file_digest_maps_equal": true
+      }
+    ],
+    "dataset_writes": 0,
+    "protected_seed_accessed": false,
+    "protected_dataset_accessed": false
+  }
+}

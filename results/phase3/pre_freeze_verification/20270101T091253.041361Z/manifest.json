@@ -1,0 +1,118 @@
+{
+  "archive_manifest_sha256": "188f68737b301f456972615b6683cacd26f9c820fd82bd7c3fc061c3d70075a9",
+  "archived_run": "results/phase3/refinement_development/20261231T220027.989625Z",
+  "artifacts": {
+    "authored.json": "f737c805dff2f78b958aae448530f374e35cb7140fd21a5acd14631901b5181c",
+    "differences.json": "30b7094539a77a95b82dedc58da153b1bd18ee779c06a2696e869555e4117ff4",
+    "evidence_positions.csv": "df6d63328b07439eca69a607cdea6085ef756ec205b2b5176dbe13e2c79c5333",
+    "examples.json": "77c2150fec08be82d4ebe8bfb69e83d3c8af907e37a89cc74530e4f36a494c82",
+    "factorial.json": "c8610a5c3e39ad80bbc4d8e5c00594f6dbc18332c129a5f9081923302609fce5",
+    "joint_opportunities.csv": "a32c5f0f1855fa7eeb5c6da611c417214e806137ed55ced65d28a9dc7152e1ec",
+    "paired.csv": "b7716fe9666c465cb71622abfb75c36b02bd6ba119b52b8b4a319e2c01df9d7d",
+    "rates.csv": "ffe27f045d84723d1392cf3f1a802e6351fac59fbe2d309f9b0ac516a40d195b",
+    "replay.csv": "7c9831a34a9b42e0db51f872894df59e23160ea5a9b80baa4d330bf167bde439",
+    "rounding.json": "f80a4e7c83c58343e47003cde7f76d23d17c56a3372fb3ddf73ad2e79c2f73d5",
+    "tables.csv": "c86cfc1300403e9c150c01ab0eb39f840ab010fa790abfb210fdfeb5cdd726ba",
+    "tests.log": "4acfc68a5b2c1e14f51b037d1f963edd51d914713ca5d64f6082a9bdd4496951",
+    "transitions.csv": "9ed06966eb09dd38a08547d98440e415c50f34aa393da4e54c382cac595ddc58"
+  },
+  "baseline_commit": "036e8a4e72e1999aa240d6d6125c8132a010bdff",
+  "bootstrap_draws": 5000,
+  "branch": "phase3-evidence-resolution",
+  "code": {
+    "experiments/phase3/__main__.py": "eab12943e8d8584fc9b45c0164aa74b3e6375e2286f2ed5bd1a03bea33e4971d",
+    "experiments/phase3/adapters.py": "2993c168ab16eaff6a8ea88416ec57c149d2fa74554302cd859f6b2f47e7030b",
+    "experiments/phase3/audit.py": "c55a1eaa48ebe2c88e496cb93d7c0459ff69193078b0450f0e21a811e87c4835",
+    "experiments/phase3/fixtures.py": "0583950e5c229da19ad8d2c06f4a7ed7c54785b724871d2a032e5d9daa0cd670",
+    "experiments/phase3/generator.py": "ef040ba3bfb8d3fd2e9d97b76d666847093ffeec89c2fac120f4e58af1d57804",
+    "experiments/phase3/historical.py": "7fe978e6cc1aa22ba525c1b3b50b3802f488c138f4e8632e33181d2d8b7b4378",
+    "experiments/phase3/refinement/analysis.py": "5ed8cc71bb52c136f8c14ae3676a622e6c8e36050305110bb73af560d5ec4361",
+    "experiments/phase3/refinement/design.py": "84ac832242066df121937fb2f77a9071c0eb00a150cc3a54dcd0fc4924698729",
+    "experiments/phase3/refinement/fixtures.py": "f549ef1622f601beae7617ee77849c134b9ce72198bad6a56875f342c8c26cbc",
+    "experiments/phase3/refinement/runner.py": "8ec2dbfb4550befd9dfe13d5681a6607d4d6d28dcce037c8139ddb0d65b7252f",
+    "experiments/phase3/refinement/test_refinement.py": "b27fe03e189f429c39a2216757cd297fcfd0df86033e2eca7c5c4a40beb2b414",
+    "experiments/phase3/resolver/__main__.py": "0611d5f6a303fd6ede9442baa3f98a50d2ddbc00c38157095952c298ecb580cb",
+    "experiments/phase3/resolver/design.py": "64b13db09f67288f3113e5f337945214f02f9014cc6a917ac0c2be63d7d3d4b5",
+    "experiments/phase3/resolver/diagnostics.py": "434d2ef453c71f7751caf8bbc4050af7754fcb6b594cc3aea90c1d1428636503",
+    "experiments/phase3/resolver/engine.py": "7a44ff173f3ca034118e36aae1e41288197b30c9f18934937ae7cf8234db5e27",
+    "experiments/phase3/resolver/ledger.py": "efe3db8d7abbd4e17d7c718a5460d2aed2df516a749063bc174128f824de1032",
+    "experiments/phase3/resolver/legacy.py": "bc7ef2e5bb5b628dbe9deb24dd26029800d9d153590c76d4571bff9b9f212a6e",
+    "experiments/phase3/resolver/metrics.py": "649ffe09441c8f72df134ebd25d28c7fd141f3941487bf41408c5e472c9e28cb",
+    "experiments/phase3/resolver/plot.py": "0c49f8a4229fa26c22cf7960e79b81ed97d96f4aa857ce8d3056779dac5399d0",
+    "experiments/phase3/resolver/policy.py": "0598ee2c0bd66de3bc2b4b96c0d78f2fb9a8966c6c799eebecb6318c926e5a14",
+    "experiments/phase3/resolver/statistics.py": "072a21785132d633c50a196cedd2968359895078e16e4e9360586d69c77594f8",
+    "experiments/phase3/resolver/test_resolver.py": "133d3a9805c8d5d5495fb7d5e8906be9dfeef5adac7e9bac1e4b5deb77500f3c",
+    "experiments/phase3/schemas.py": "81d63139885d0e589fab12af56f8fdbdeaba6349fb6d95fec18ba8be01b1ade5",
+    "experiments/phase3/test_data.py": "653535e05ed8bece283c3a96c74a54bb918ba50a3e73c74d5aaba36141fc40ac",
+    "experiments/phase3/validation.py": "794a8abd913a72690c6b50c912f4778e9b58103251977fc08ee5d4ee76884107",
+    "experiments/phase3/verification/__main__.py": "cddc688085b29db0e4dfca7c4a67f5a4468ba3533f455f3e79bfcde8e8d51691",
+    "experiments/phase3/verification/mechanisms.py": "fb710722adab734c0d1d902a2c32cc6d0f795de7af658d2e4b044f2d9c0d20d8",
+    "experiments/phase3/verification/provenance.py": "138dda4e9147767f05a6597a708b182523231a6ae4ea3509cab236cd20907463",
+    "experiments/phase3/verification/recognition.py": "b10e6585e7f271b89dedc28c2f8fda2583092fa368579ad1608beb3d98c592c4",
+    "experiments/phase3/verification/replay.py": "474137f3b3c4b3132f34730230e396df1a5e1d7e642d1a8e7dd97a572d92199b",
+    "experiments/phase3/verification/test_verification.py": "a01c0010f18e350f0516b987a90f74000d7cf721c0668a8be8d498d77b9d2ceb",
+    "src/mabmf/belief.py": "e2398e895139c2eb9d0cca2ff433b6a5d364696ddbefb86aeb7e19f5f94b592b"
+  },
+  "commands": [
+    "python3.11 -m experiments.phase3.verification"
+  ],
+  "config_sha256": "deb651303b10f539e4a9e84962edcbb385a76f9da6ee93ec48a5b34694ea33e7",
+  "configurations": 80,
+  "dependencies": {
+    "python_standard_library": "3.11.9"
+  },
+  "end": "2027-01-01T09:14:25.801872+00:00",
+  "executed_commit": null,
+  "implementation": "uncommitted",
+  "inputs": {
+    "data/phase3/v1/development/manifest.json": "94e648a0a13350ed4abf4771e46fbe962688f2dfc1366f34f738708ec2239b49",
+    "data/phase3/v1/fixtures/manifest.json": "c87c68abd615eff135e9b285d52a8d6381abedae627d4968ef8f3db7be2c9a0d",
+    "results/phase3/resolver_development/20261231T184526.660858Z/manifest.json": "61f83dcdf7e4fb96bb3d75e531d93703dbe1635be4c1efe87d87534403e977ff",
+    "results/phase3/resolver_development/20261231T184526.660858Z/per_history.csv": "1b88566841aaca4e73764a095b56ac3391edd477c9c0a1da9f0f42bf18dd8416"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.9",
+  "seeds": {
+    "folds": 34017,
+    "paired": 34017
+  },
+  "specification": {
+    "created_utc": "2026-12-31T21:23:46.064119+00:00",
+    "sha256": "4aaf62e9b42aee11b516a15d02099ab90d69d895d97e6fe70e9e6b7afef48c44",
+    "specification": "docs/MA-BMF_Phase_3_4_Experimental_Specification.md",
+    "starting_commit": "1e7fb55cdcfd5942e03a00edf7b1e3fccf0bbc8e"
+  },
+  "start": "2027-01-01T09:12:53.041811+00:00",
+  "starting_commit": "036e8a4e72e1999aa240d6d6125c8132a010bdff",
+  "tests": {
+    "count": 85,
+    "failed": 0,
+    "skipped": 0,
+    "suites": [
+      "experiments.phase3.test_data",
+      "experiments.phase3.resolver.test_resolver",
+      "experiments.phase3.refinement.test_refinement",
+      "experiments.phase3.verification.test_verification"
+    ]
+  },
+  "working_tree": [
+    " M experiments/phase3/refinement/analysis.py",
+    " M experiments/phase3/refinement/runner.py",
+    " M experiments/phase3/resolver/__main__.py",
+    " M experiments/phase3/resolver/ledger.py",
+    " M experiments/phase3/resolver/metrics.py",
+    " M experiments/phase3/resolver/policy.py",
+    "?? docs/MA-BMF_Phase_3_5_Audit_Corrections_and_Verification.md",
+    "?? docs/MA-BMF_Phase_3_5_Genuine_Change_and_False_Adoption_Analysis.md",
+    "?? experiments/phase3/verification/__main__.py",
+    "?? experiments/phase3/verification/mechanisms.py",
+    "?? experiments/phase3/verification/provenance.py",
+    "?? experiments/phase3/verification/recognition.py",
+    "?? experiments/phase3/verification/replay.py",
+    "?? experiments/phase3/verification/test_verification.py",
+    "?? results/phase3/pre_freeze_verification/baseline_036e8a4/baseline.log",
+    "?? results/phase3/pre_freeze_verification/baseline_036e8a4/before.txt",
+    "?? results/phase3/pre_freeze_verification/baseline_036e8a4/manifest.json",
+    "?? results/phase3/pre_freeze_verification/baseline_036e8a4/original66.log"
+  ]
+}

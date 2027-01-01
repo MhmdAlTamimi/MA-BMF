@@ -4,7 +4,13 @@ Mutability-Aware Belief Maintenance Framework: research code for the Phase 2 pro
 
 **Start with [NOTES.md](NOTES.md).** It has the layout, every dataset and method, the results so far, the decisions and why they were made, and the open questions.
 
-## What is in this repository
+## Phase 3 evidence resolution
+
+The [Phase 3.2 dataset](docs/MA-BMF_Phase_3_2_Dataset_Report.md), [Phase 3.3 resolver](docs/MA-BMF_Phase_3_3_Resolver_Methodology.md) and [Phase 3.4 comparison](docs/MA-BMF_Phase_3_4_Comparative_Development_Report.md) lead to the Phase 3.5 development audit. It corrects subdaily scoring and separates evidence grouping from withdrawal propagation. G3 adopted fewer false reports and missed more genuine changes. The methodology remains open for review.
+
+[Audit corrections](docs/MA-BMF_Phase_3_5_Audit_Corrections_and_Verification.md) · [Genuine change and false adoption](docs/MA-BMF_Phase_3_5_Genuine_Change_and_False_Adoption_Analysis.md) · [Reproduction commands and results](docs/MA-BMF_Phase_3_5_Reproducibility_Report.md) · [Pre-freeze decisions](docs/MA-BMF_Phase_3_5_Pre_Freeze_Readiness_Report.md)
+
+## Phase 2 repository contents
 
 | Included | Not included |
 |---|---|

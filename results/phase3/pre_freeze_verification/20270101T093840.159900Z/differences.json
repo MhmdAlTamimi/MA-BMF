@@ -1,0 +1,56 @@
+[
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "deadline_180_hits",
+    "old": 0
+  },
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "deadline_30_hits",
+    "old": 0
+  },
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "deadline_60_hits",
+    "old": 0
+  },
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "deadline_90_hits",
+    "old": 0
+  },
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "deadline_correct",
+    "old": 0
+  },
+  {
+    "cause": "exclusive endpoint uses the last state strictly before it",
+    "classification": "implementation correction",
+    "corrected": 1,
+    "history": "I01_multiple",
+    "method": "regression",
+    "metric": "detected_by_deadline",
+    "old": 0
+  }
+]

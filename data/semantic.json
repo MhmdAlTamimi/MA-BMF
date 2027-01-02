@@ -1,0 +1,50 @@
+{
+  "source": "MA-BMF repository, branch ma-bmf, commit faf8e12, results/wikidata-synthetic-v2/dev/mabmf-graphiti-t0.25/mutability_cache.jsonl",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "system": "You estimate how often a kind of fact changes. Judge the kind of fact, not whether any particular value is correct. Give the probability that the value of a fact of this kind changes at least once within the next year, as a number between 0 and 1, and a one-sentence explanation.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "score": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "score",
+      "explanation"
+    ]
+  },
+  "replies": {
+    "P169": {
+      "prompt": "Fact: the chief executive officer (CEO) of the organization.",
+      "score": 0.13,
+      "explanation": "CEOs usually stay about 7 to 10 years, so in any given year roughly 10–15% of organizations get a new one."
+    },
+    "P286": {
+      "prompt": "Fact: the head coach of the sports team.",
+      "score": 0.33,
+      "explanation": "Head coaches of sports teams usually stay about 2–4 years before being fired, resigning or being replaced, so roughly a third of teams change coach in any given year."
+    },
+    "P35": {
+      "prompt": "Fact: the head of state of the country.",
+      "score": 0.12,
+      "explanation": "The country isn't named, so this is a general estimate: with fixed terms of several years and long-reigning monarchs, only about 10–15% of countries change their head of state in a typical year."
+    },
+    "P488": {
+      "prompt": "Fact: the chairperson of the organization.",
+      "score": 0.22,
+      "explanation": "Chairs of organizations usually serve terms of several years, so in any given year there's roughly a one-in-four to one-in-five chance the chair changes."
+    },
+    "P6": {
+      "prompt": "Fact: the head of government of the country.",
+      "score": 0.25,
+      "explanation": "Heads of government usually serve several years, but elections, resignations and coalition collapses mean roughly one in four countries gets a new one in any given year."
+    }
+  }
+}

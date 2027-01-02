@@ -1,0 +1,17 @@
+used,outcome,condition,cases,brier
+both labels,persistence,historical,8103,0.17671999601623556
+both labels,persistence,entity_history,8103,0.15695660191763677
+both labels,persistence,tenure,8103,0.17690625204085997
+both labels,persistence,both,8103,0.15750470532726144
+both labels,validity,historical,8103,0.17643516023542105
+both labels,validity,entity_history,8103,0.15671885709082906
+both labels,validity,tenure,8103,0.17642913346705388
+both labels,validity,both,8103,0.15719258115027157
+persistence known,persistence,historical,9011,0.1989828905247208
+persistence known,persistence,entity_history,9011,0.19058634766834606
+persistence known,persistence,tenure,9011,0.19851378434590122
+persistence known,persistence,both,9011,0.19095666748638476
+"test, ended terms as changes",persistence,historical,10139,0.22793273065270453
+"test, ended terms as changes",persistence,entity_history,10139,0.23061403791821555
+"test, ended terms as changes",persistence,tenure,10139,0.2270893192287668
+"test, ended terms as changes",persistence,both,10139,0.23053522660818693

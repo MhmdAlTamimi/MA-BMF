@@ -1,0 +1,6 @@
+[project]
+name = "mabmf-benchmark"
+version = "0.1.0"
+description = "MA-BMF benchmark and mutability experiments"
+requires-python = ">=3.11,<3.12"
+dependencies = ["matplotlib>=3.10"]

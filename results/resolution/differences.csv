@@ -1,0 +1,13 @@
+dataset,comparison,difference,low,high
+Flight,Soft individual - Evidence only,-0.06983932441906404,-0.20977358105563865,0.0885787735984401
+Flight,Soft individual - Hard individual,1.019647667944966,0.4961419565080991,1.5628478968061834
+Flight,Soft individual - Soft property,0.0912845919834524,0.018075976102330315,0.1704914295919277
+Flight,Soft property - Evidence only,-0.16112391640251644,-0.33436043474368804,0.03995332712288011
+Stock,Soft individual - Evidence only,-1.2626436418187126,-2.029985161612682,-0.5428874606554022
+Stock,Soft individual - Hard individual,0.8394008312898364,0.46146844437608364,1.2457351842554842
+Stock,Soft individual - Soft property,0.0,0.0,0.0
+Stock,Soft property - Evidence only,-1.2626436418187126,-2.029985161612682,-0.5428874606554022
+Stock without Nasdaq,Soft individual - Evidence only,-0.43300968380987115,-0.8496012120347839,-0.1029562539966257
+Stock without Nasdaq,Soft individual - Hard individual,0.6201735285557817,0.3036095590757203,0.9869444956697727
+Stock without Nasdaq,Soft individual - Soft property,0.0,0.0,0.0
+Stock without Nasdaq,Soft property - Evidence only,-0.43300968380987115,-0.8496012120347839,-0.1029562539966257

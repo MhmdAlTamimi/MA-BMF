@@ -1,2 +1,13 @@
 *.docx
 *.pdf
+
+.env
+.tools/
+.venv/
+.venvs/
+__pycache__/
+data/raw/*
+!data/raw/wikidata-2026-12-14.zip
+data/processed/
+outputs/
+claude-code-chat-log.txt

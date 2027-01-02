@@ -1,0 +1,7 @@
+dataset,baseline,initially_right,initially_wrong,unknown
+Flight,Evidence only,19,4,0
+Flight,Evidence + trust,8,0,0
+Stock,Evidence only,19,101,0
+Stock,Evidence + trust,29,3,0
+Stock without Nasdaq,Evidence only,24,30,0
+Stock without Nasdaq,Evidence + trust,27,7,0
